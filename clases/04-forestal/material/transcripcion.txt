@@ -1,0 +1,453 @@
+nov 10, 2026
+Agricultura Digital (4/8) - a255b26 - Transcripción
+00:00:01
+
+lse posgrados: Hola, perdón que tardé, no podía entrar y estaba desesperada, así que perdón que tardé 7 minutos tarde, pero bueno, me ayudaron. A ver, eh, perdón, perdón a todos, eh, estas cosas de la tecnología que me ponen. Bueno, bajo mis nervios. Bienvenidos. Eh, les voy a pasar el examen. Ahora voy a tener que hacer todo rápido. Esperen que le agradezco a los chicos que me ayudaron y acá vuelvo. Bueno, les paso el examen de em el último de fruti. Y les cuento que hoy tenemos a Santiago Ferr, empezamos con los extensivos Forestal y él es un experto de Uruguay y allá hay mucho más forestal que acá en Argentina, así que como él tiene una empresa relacionado a eso, él va a dar toda la clase. mitad la va a dar contando de qué se trata y la otra va a contar e lo que hace su empresa, que es como muy interesante. Bueno, él igual entra en un ratito. Ahí les mando el examen para que lo vayamos viendo.
+
+
+00:02:17
+
+lse posgrados: Yo mientras voy a ir abriendo el archivo para ver los resultados, pero bueno, espero que todos este lo puedan van ir completando. Solo tengo que tres están contestando y de paso vi ahí, Carlos, que me mandaste un mail, es que estaba en este tema de que no sé por qué me pidió todas las credenciales de nuevo para entrar. Fue algo raro, ¿eh? Pero bueno, a ver, cuatro. A ver si se suma alguno más para hacer el examen. Amen. Bueno, ahí tenemos siete, así que comparto porque está por venir Santiago y así vemos el examen. Eh, ahí lo ven, ¿no? Sí. Okay. Bueno, eh dio como superb, así que hoy no tenemos ningún tipo de dudas, van a zafar de participar, pero digo, ¿alguien tiene ganas de seguir participando, digamos, con este decir algo de la clase fruticultura o no sé? Si no lo dejamos ahí. A ver, ahí justo está entrando Santiago. Perfecto. Hola, Santiago. Buenas, ¿cómo estás? Bienvenido una vez más.
+
+
+00:08:30
+
+Santiago Ferrando: Muchas gracias.
+lse posgrados: Justo y 15 hicieron el examen, lo hicieron perfecto, así que ni tuvimos que comentar, así que entramos con vos. Y como siempre voy a poner primero terminología antes de que arranques, ¿te parece?
+Santiago Ferrando: Dale.
+lse posgrados: Listo, ahí les pasé terminología y Compartimos para que vean todos, para ver cómo andan con este tema. Les fui contando que la clase hoy la das toda, pero bueno, hacemos un break, eh, no sé, más o menos a la hora o vos fíjate porque tal vez eh si te falta un poquito de la primer parte no lo hacemos rajatabla, pero vos fíjate. si te da en más o menos una hora terminar lo que es teoría para que después pases. Les conté eh que vos sos el expositor y tener ese recreo en el medio.
+Santiago Ferrando: Bien, bien. Eh, de teoría no va a haber mucho, pero bueno,
+lse posgrados: Y yo ya les dije que está bueno lo que hacías vos, así que no me bajes la vara siempre.
+Santiago Ferrando: ya me vendiste, ya me vendiste. Está muy bien.
+
+
+00:10:20
+
+Santiago Ferrando: Está muy bien. Sí.
+lse posgrados: Es que sí y aparte en esto que siempre contamos, ¿no? Que no hay tanto de forestal acá y allá sí. Entonces está bueno que vos seas el docente de esta materia. Bueno, ahí les comparto, tenemos más o menos seis que están bueno. Eh, sí, azul, rojo, no estoy seguro. Y el anaranjado es no. Así estamos. Voy a agrandar. para que puedas ver vos y también los alumnos. Bueno, hay de todo, ¿no? Como que está medio parejo.
+Santiago Ferrando: Bien, buenas
+lse posgrados: Bueno,
+Santiago Ferrando: Bueno, cuando eh si querés comienzo.
+lse posgrados: cuando quieras, cuando quieras. Sí, sí, sí. Arranca.
+Santiago Ferrando: Bueno, primero que nada, bueno, un gusto a todos. Eh, no sé, ya si ya me presentaste, ni ni me presento y ya voy directo.
+lse posgrados: No, no dije, dije viene Santiago. No, no, no, así que no. Todo presentate vos.
+Santiago Ferrando: Ah, bueno.
+lse posgrados: M. Yeah.
+Santiago Ferrando: Eh, bueno, mucho gusto.
+
+
+00:11:48
+
+Santiago Ferrando: Bueno, ya saben que soy de Uruguay. Eh, eh, bueno, soy ingeniero agrónomo de formación de base, pero como todos cuando regresamos, yo ya tengo 47 años. me fui eh digamos cambiando, sumando cosas de la parte de gestión de calidad. Eh, lo último que hice fue ciencia de datos. Es una una maestría en eso y bueno, eh es como que que lo que trabajo más hoy vinculado al área de ciencia datos. E y bueno, eh tengo la suerte de de además trabajar en Uruguay, trabajar en otras partes del mundo. Eh, bueno, Argentina es un país que obviamente hace poco estuvo en unas jornadas forestales que fueron ahí en en la ciudad Ríos, eh, que bueno, no sé si saben, pero bueno, Argentina tiene forestación en todo su territorio muy diversa, obviamente porque el norte es una cosa y dentro del norte a su vez hay diferencias, ¿no? más selváticos en misiones, después más para estero como más más seco, llamémosle más árido y bueno, el sur, eh la Patagoña, eh o sea, no tiene nada que es un país que es tan diverso que su propia forestación no tiene eh no está tan relacionada, hay muchos ecosistemas.
+
+
+00:13:06
+
+Santiago Ferrando: Eh, pero bueno, estuve ahí Entre Ríos que que no sé si saben, pero hay corrientes, son dos polos importantes de todo corriente en la parte forestal de producción para biomasa, para madera cerrado, o sea, todo lo que son tablas para construcción cuando hace un edificio en Buenos Aires viene de ahí de los de la madera de esa zona. Así que bueno, eh yo yo un poco lo que les voy a contar hoy es el a ver si les voy compartiendo, pero a ver acá va a ser mejor que eh a si están viendo ahí, deberían estar viendo ahí.
+lse posgrados: Sí,
+Carlos Villalobos: Sí, sí, ahí
+lse posgrados: se ve,
+Gabriel Quiroga: Sí,
+Santiago Ferrando: Perfecto.
+Gabriel Quiroga: se ve.
+lse posgrados: se ve, se ve.
+Santiago Ferrando: Bueno, lo interesante de esto es que, bueno, desde la primera vez que presentéa hoy es una presentación que en ciertas cosas de base son las mismas, llamémosle conceptualmente, pero ha habido cambios importantes de que comenzamos. ¿En qué año? Yo ya no hace 3 años atrás, más o menos cuatro, ¿viste? Que est ya el tiempo pasado,
+
+
+00:14:15
+
+lse posgrados: Sí, muy rápido,
+Santiago Ferrando: pero 3 años.
+lse posgrados: pero sí, tres, tres.
+Santiago Ferrando: Bueno,
+lse posgrados: Mientras aprovecho decirle a todos los alumnos que que nada,
+Santiago Ferrando: sí.
+lse posgrados: que interactúen como siempre, saben que tienen abierto el micrófono, preguntas porque este es un tema que yo siento de todos los que damos que es el que es un poco más distinto por esto que vos contás del desarrollo que hay en Uruguay, No.
+Santiago Ferrando: Sí, sí. Yo yo otra cosa que no no les dije, pero yo soy emprendedor, soy empresario desde 2019. Antes trabajé en el sector forestal como en empresas y de 2019 soy emprendedor. recibiendo clases en la universidad acá en tacuarembó, que donde vivo yo, que es en el centro dentro Uruguay. Eh, no, mi perfil es más de del del mundo privado. De hecho, yo en la universidad doy doy dos materias, pero siempre muy vinculado a lo que es la producción. Entonces, bueno, todo lo que les voy a contar hoy básicamente son cosas que o aplicamos nosotros desde mi emprendimiento o bueno, o son cosas que he tenido que ir a buscar otras partes del mundo para implementar acá en el sector.
+
+
+00:15:25
+
+Santiago Ferrando: Uruguay es chico como país, ya lo saben, pero en términos forestales un país relevante gracias a que, bueno, tenemos una inversión extranjera muy importante que nos ha permitido tecnificarnos mucho y en algunos temas somos es un país referente, sobre todo en implementación de tecnologías. Entonces, eh está muy vinculados, sobre todo con Brasil, que es el líder mundial en producción de celulosa, que ahí decían que no, algunos no sabían que era, pero bueno, es importante que lo sepan. La celulosa hoy por hoy es una fibra que se saca de la madera, forma parte de la madera y con eso se hace el papel, se hacen hoy se hace ropa. Los que tengan hijos, eh, los pañales básicamente adentro tienen celulosa, que es la que absorbe todo. O sea, que la celulosa es un componente central. en lo que es la vida de los seres humanos. Eh, y bueno, la madera acá, o sea, ya saben para que eso sí lo sabemos todos, pero la celulosa es muy importante hoy en en el mundo van a ver que cada vez hay más fábrica celulosa, pero no es solo para hacer papel, sino para montón de usos cotidianos que tiene esa fibra de la madera.
+
+
+00:16:34
+
+Santiago Ferrando: Y y bueno, la presentación eh se se llama el sensor a la decisión, porque desde que empezamos a hablar de esto a hoy ha habido cambios muy importantes, sobre todo la la inclusión de la inteligencia artificial de tipo generativo, eh muy implicada hoy en procesos y que lo lo que ha permitido sobre todo asociado lo que es el desarrollo de la industria de de chips de microchips llamémosle Nvidia and Company, es que ciertos sensores que antes de repente tenían mucho limitado hoy están teniendo un uso mucho más importante en el sector forestal y en la agricultura en general, ¿no? Eh, les voy a les voy a hablar del sector forestal y y voy a comenzar con un estudio que salió el año pasado, que ustedes lo deben conocer de del MIT, donde se empezó a hablar de de de la implementación real de la de la inteligencia artificial generativa en las compañías, en las organizaciones. Bueno, estud interesante porque hablaba que un 95% de esas organizaciones que han invertido mucho dinero en esto no están obteniendo resultados de tipo medible con la inteligencia generativa, o sea, invierten un dinero, pero después los resultados no son lo que Entonces esto, ¿por qué es interesante en el sector forestal?
+
+
+00:17:49
+
+Santiago Ferrando: Eh, porque porque es algo que que el sector forestal genera muchos datos, pero entonces a veces con la inteligencia generativa pensamos que bueno, van a explotar, vamos a poder explotar Pero muchas veces ahí hay un gap entre lo que tenemos como herramientas, como la inteligencia generativa, los datos y la y la operación. O sea, llevar eso después a mejora de decisiones es bastante complejo, eh, y eso pasa en todos los sectores de la economía y el sector forestal no es ajeno a eso, ¿no? Así que, bueno, yo les voy a ir hablando un poco, voy a arrancar con una breve definición de lo que es la forestación 4.0 versus la 5, que esto se aplica a agricultura, se aplica a muchos sectores, escuchamos siempre las el tanto 4.0, ahora estamos 5.0, bueno, vamos a llegarnos al 10.0, cero. Eh, pero vamos a hablar un poco de esas diferencias que que que no son menores por hoy del ciclo forestal. Les voy a contar para para creo que algunas palabras quedan medias raras. Ahí les voy a hablar del vivero, que es el primer eslabón en la producción forcal que es donde se producen las plantas para que se transformen en árboles.
+
+
+00:18:52
+
+Santiago Ferrando: Y van a ver que es muy importante ahí que hay mucha tecnología aplicada ahí. lo que es la civilicultura, que básicamente es poner ese árbol en el campo y hacer que crezca y que se transforme en madera, en un bosque. Eso es la cicultura, nada más que eso, que es mucho cosecharlo, después los árboles hay que cortarlos para transformarlos y después hay toda un área que que está ahí metida, que es la la parte de planificación y eso le llamamos inventario, que es básicamente cuantificar cómo el bosque viene creciendo y proyectar a largo plazo. Ustedes saben que la forestación mínimo tiene 7 8 años en un ciclo corto, llamémosle. Un árbol a los 7 años puede ser cortado para algunos destinos, pero en general podemos hablar en en el cono sur de 20, 25, hasta 30 años. Hay que hacer una planificación. Eh, vamos a hablar un poco de monitoreo y protección forestal porque esos dos que mientras crecen tienen ataques, reciben ataques, tienen incendios de un montón de cosas. y les voy a contar un poquito ahí del uso de agentes de inteligencia artificial y y este tipo de herramientas para control de procesos que está metida en todo esto, está y hacemos una breve síntesis.
+
+
+00:19:58
+
+Santiago Ferrando: Eh, así que bueno, ustedes ahí deténganme. La idea es ir desarrollando todos estos conceptos. El primero es de la forestación 4.0. Básicamente esta forestación que ya tiene unos cuantos años, eh cuando digo cuántos unos cuantos años estamos hablando de una década que básicamente lo que se habla de este tipo de frestación cuando hablamos de una gestión basada en digitalización de las operaciones, eh lo que es ya ya procesos de automatización, contar con datos en tiempo real, integrar las máquinas con los sistemas, o sea, la forestación, no sé si sí saben, pero un árbol lo corta una máquina, un camión transporta la madera. Hay hay equipos que preparan la tierra, o sea, hay maquinaria muy integrada y sobre todo lo que
+lse posgrados: Santiago,
+Santiago Ferrando: sí, decimos,
+lse posgrados: ¿sabes que no estamos viendo eh vos estás moviendo las slides?
+Santiago Ferrando: moví ahí cu en lación 4.0, no se ve ahí.
+lse posgrados: A ver, no, porque quedó como en la primera.
+Santiago Ferrando: Yeah.
+lse posgrados: era.
+Santiago Ferrando: A ver, para que yo me voy a darían ahí.
+
+
+00:21:06
+
+Santiago Ferrando: Coméntenme si se movió.
+lse posgrados: No, por ahora no.
+Santiago Ferrando: No, qué raro. Bueno, para si no lo que puedo hacer es como
+lse posgrados: O sea, vi que hiciste algún tipo de refresh porque como que las del costadito hicieron como un movimiento, pero sigue estando la primera nada más.
+Santiago Ferrando: Bueno, a ver, a ver. E dejamos de presentar, dejo de compartir y vuelvo a compartir.
+lse posgrados: Dale, dale.
+Santiago Ferrando: Eh, esto es lo que tiene las presentaciones a veces en vivo. A ver, acá vamos de vuelta, eh, ventana y acá de vuelta compartir. Ahí están viendo.
+lse posgrados: A ver, para que todavía no.
+Santiago Ferrando: Ahí sí capaz. No,
+lse posgrados: para eh porque ahí síestación 4.0
+Santiago Ferrando: bueno,
+lse posgrados: Sá.
+Santiago Ferrando: ahí está un poco resumida lo que les fui contando y la forestación 5.0 que no es muy distinta de de la cuatro, solo que es muy distinta en el fondo igual porque tiene el componente de inteligencia artificial integrado, ¿no? Cuando hablamos de inteligencia artificial, no solo hablamos de de guía generativa, sino que hablamos Dale,
+
+
+00:22:30
+
+lse posgrados: para que ahí Gabriel levantó la mano.
+Santiago Ferrando: dale.
+Gabriel Quiroga: No, para decir que estamos viendo la interfaz del PowerPoint, no la presentación en sí.
+lse posgrados: Claro,
+Santiago Ferrando: Está está.
+Gabriel Quiroga: Ahora seguimos en Forestación 4.0.
+lse posgrados: eso sí podés si lo si lo pones en presentación.
+Santiago Ferrando: Sí,
+Gabriel Quiroga: Ş.
+Santiago Ferrando: dale dale. Mira, vamos a hacer así. Yo lo tengo en presentación, pero eh para a ver ahí.
+lse posgrados: Entonces, no sé qué pasa.
+Santiago Ferrando: No mostrar. Voy a finalizar. Arranco de vuelta. No,
+lse posgrados: Dale.
+Santiago Ferrando: esto sabes qué es que la estoy compartiendo desde ventana. Voy a compartirla de pantalla. Así que ahí vamos a ver.
+lse posgrados: Ah, okay. Vale.
+Santiago Ferrando: Ahí deberíamos ver eh toda la pantalla. Cuando me deje acá es perfecto. Y ahora sí deberíamos ver. Ahora sí, ¿no?
+lse posgrados: A ver, para. Sí,
+Santiago Ferrando: Ahora sí. Perfecto,
+lse posgrados: ahí dice 5.0.
+Santiago Ferrando: perfecto.
+lse posgrados: Okay.
+
+
+00:23:41
+
+Santiago Ferrando: Bueno, eh 5.0, eso, la integración de la inteligencia artificial. Eh, básicamente empiezan a entrar otras cosas, el uso de agentes, eh, bueno, ahí realmente empieza como la integración Yeah. eh ya de la de las de las diferentes partes del proceso y sobre todo el feedback que viene de un área. Cuando les digo eso es, imagínense si si no sé, hoy hoy hablamos de una estación meteorológica que me está indicando que está faltando agua en una plantación y y eso me manda una señal para que no tome la decisión de plantar o o bueno, eso es un ejemplo, digamos, ¿no? Eso esto es lo que está pasando hoy y esa es la forestación. Yo no les voy a decir que hoy eso ya está. Pero es lo que se está tratando de hacer. Por ejemplo, í en Brasil ya hay algunas máquinas que se están operando a distancia. Eso en minería de repente la común, ¿no? Que una persona esté en la ciudad, la máquina esté sola trabajando dentro de una mina. Bueno, hoy en forestación ya empezaron a ver algunas máquinas que están cortando un árbol solas en el bosque y una persona está en una ciudad eh, manejándola desde un simulador, digamos.
+
+
+00:24:51
+
+Santiago Ferrando: Bueno, eso es un poco la forestación 5.0. Entonces, yo lo que le voy a ir mostrando son cosas que que hoy son de esa de esa forestación. Quizás no hay ninguna empresa que tenga todo esto junto, pero sí ya hay muchas empresas que tienen varias de estas cosas. Entonces, es un poco la forestación que se está tratando de de implementar, ¿no? Eh, acá hice como un un una caracterización un poco de lo que es el foco el foco de cada una y sobre todo el rol de la IA. Es interesante como en la 4.0 había había un poco de análisis de datos, los no sé, los análisis exploratorios de datos, eh hacer algún dashboard, bueno, herramientas como Power BI integradas con códigos de Python atrás. Bueno, hoy ya la IA ya no tiene ese rol, sino que tiene más un rol de interpretación y de propuesta y sobre todo de copilotaje o copiloto con las personas, ¿no? Y y bueno, hoy ya en esa forestación ya hablamos de personas que que trabajan con asistentes y y bueno, desarrollan modelos y bueno, un montón de cosas, pero bueno, es interesante, es una es una sutileza, parece esa diferencia, pero lo que estamos viendo es que está generando cambios importantes y bueno, para hablar un poco del ciclo forestal, eh acá tenemos la primer parte, como vamos a ver ahora, es Nursery, que vendría a ser vivero, que acuerden Ahí es donde es como la guardería o o la maternidad en un hospital dentro de un
+
+
+00:26:19
+
+Santiago Ferrando: bosque ahí donde donde tenemos los arbolitos para llevarlos a al al campo. La civicultura, como le dije, es plantar esa ese bosque y hacer que crezca. Ese plantín lo plantamos y queremos que crezca y lo podemos cortar. Harvesting es cuando lo cortamos y logística es cuando lo transportamos a subestino. Ese es como el ciclo de una empresa forestal típica en cualquier parte del mundo. Eh, y ahí les voy a hablar un poco de vivero y les voy a ir contando algunas herramientas eh y de esa de esa forestación de 5.0. Acá les pongo un ejemplo que es todo lo que son aplicaciones. aplicaciones. Imagínense, o sea, hoy antes lo que vos hacías era recorrías un un vivero, ibas mirando cosas, ¿no? Personas que ya tenían muchos años iban mirando y tomando decisiones y no sé, plantas enfermas, le aplicaban un producto, plantas con poco riesgo, echarle más agua, bueno, iban era muy muy control humano. Lo que está pasando ahora es que con la posibilidad de usar celulares y sobre todo de que los celulares tengan modelos embebidos, se llaman.
+
+
+00:27:21
+
+Santiago Ferrando: Yo yo como ustedes están haciendo esta maestría, todo estos temas la parte técnica ya la dominan, así que no me voy a tener ahí, pero pero este es un ejemplo donde un celular tiene modelos que le permiten con imágenes ir determinando si hay una infección, por ejemplo, eh incluso se le pueden agregar, se le están cámaras térmicas para ver si fisiológicamente una planta está mostrando un estrés. Eh, eso hoy eh en tiempo real, ¿no? Eh, y ahí sobre todo entran todo lo que son las alertas. Esto se integra modelos de lenguaje que también están embebidos en celulares, conectados aplicativos como WhatsApp, como Telviando modelo ven y tomar decisiones rápido y sobre todo lo que sí está dando hoy la posibilidad de contar con esto visualizado en un dashboard, ¿no? O sea, vos ir viendo esto en el día a día, en la semana. Entonces, bueno, es como que que esto es un poco lo que está pasando hoy en los viveros forestales que están tendiendo a esta forestación 5.0. Cuando les digo esto, eso está pasando en Uruguay, está pasando en Brasil, está pasando en Chile, eh en estos países que que en la parte forestal están muy avanzados, ya está ocurriendo esto, ¿no?
+
+
+00:28:35
+
+Santiago Ferrando: Eh, y bueno, acá hay un ejemplo, ¿no? Eh, como ven ahí a la izquierda tenemos imágenes de imágenes y un modelo básicamente lo que determina es el porcentaje de afectación de de una hoja, en este caso frente a un hongo. Y a la derecha lo que lo que se ve, eh, ahí vamos a ver si lo corro. No sé si lo van a ver porque es básicamente un video de una persona que va caminando y el modelo va determinando un ratio de severidad eh frente a un problema y eso dispara alertas, ¿no? Entonces, acá lo que estamos viendo son modelos de inteligencia artificial de tipo de visión por computador integrados a lo que es el monitoreo, seguimiento de la sanidad y el estrés de plantiles. Acá acá lo interesante se me fue ahí la la que que bueno lo que estos modelos ven ahí ahí para que ustedes tengan una idea, eh estas son cantidad de imágenes tomadas para determinados tipos de para para entrenar un modelo eh para que determine aprenda lo que son diferentes problemas, ¿no? El lagartos no importa los problemas.
+
+
+00:29:42
+
+Santiago Ferrando: interesante es que uno en la medida que va cargándole imágenes y va validando con un experto, eh lo que puede hacer es entrenar a a estas redes. Son básicamente modelos de redes neuronales para que clasifiquen. Son modelos distintos, obviamente. Generalmente, hablamos de varios modos de varios modelos, uno que que primero determina lo que separa lo que es una hoja, un tallo de un síntoma y después otros modelos que se van trabajando en los determinados síntomas. Y bueno, ahí hay un montón de de clases de cosas. Interesante que vean acá estos muy técnicos del vivero, pero que bueno, si uno lo entrena, si uno sabe el problema cuál es, uno puede generar estos modelos después para que nos ayuden a detectar las cosas en tiempo real, ¿está? Eh eh cuando hablamos de hongos, hablamos de enfermedades, hablamos también de de insectos. ahí hay, pero bueno, esto ya está funcionando y es es algo que cada vez va a ser más generalizado en en lo que son invernáculos, ¿no? Eh, también les comento esto no es que viene de la forestación, esto ya se usaba, por ejemplo, en cannabis hace un año atrás, 2 años atrás.
+
+
+00:30:52
+
+Santiago Ferrando: O sea, generalmente estos modelos o este tipo de usos no es que vienen de la industria forestal. Forestal generalmente toma estas iniciativas de otros sectores que vienen de repente más avanzados porque tienen más inversión por cuadrado, pero bueno, el seor de adaptar, de tomar eso y y llevarlo a su a sus problemas, ¿no? Eh, esto ahora voy a entrar en civicultura, que es como les dije el momento en que nosotros es ese plantín que es alevero lo ponemos en campo. Una tecnología que que ya desde hace unos cuantos años, 2019 sobre todo, está muy fuerte, es la de los drones. Y cuando hablo de drones, no hablo solo de drones tomando imágenes, eh, sino de drones que están aplicando productos químicos, fertilizando, imagínense, o sea, haciendo cosas que antes solo se hacían con un tractor o con una persona. Drones que comenzaron cargando 10 kg de un producto y hoy están cargando 100, o sea, 10 veces más. Eh, 2016 había un dron de 10, hoy ya tenemos en 2026, 10 años después uno de 100. O sea, como que en 10 años
+
+
+00:32:03
+
+lse posgrados: Se se corta para ustedes también se corta el sonido.
+Gabriel Quiroga: Sí, para mí también.
+lse posgrados: Ah, Santiago, como que se te cortó el sonido de repente.
+Santiago Ferrando: ahí me escuchan,
+lse posgrados: Ahora sí.
+Santiago Ferrando: eh, no sé dónde se cortó, pero les contaba es presenta
+lse posgrados: No, recién, eh. Sí,
+Santiago Ferrando: que bueno que que los drones eh no soloamos drones
+lse posgrados: sí, dos antes.
+Santiago Ferrando: que hacen ese tipo de actividades, sino que hoy tenés Eh, hace ya más tiempo quizás los drones estaban con las imágenes y y bueno, un dron de imagen era tomar fotos. Hoy por hoy ya los drones están en campo tomando imágenes lo que se llama multiespectrales, o sea, que que es lo ven más allá del ojo, ven otras bandas, ¿eh? Y eso está. antes que se han encontrado correlaciones entre severidad de enfermedades o severidad de déficit de nutrientes con estos índices que se pueden determinar con estos tipos de sensores que van arriba de los drones. con digo sensores aotérmicos, o sea, cámaras térmicas, cámaras multipectrales y eso es interesante porque la gente que trabaja con datos hoy puede tomar esos esos sensores que generan y entrenar modelos modelos de machine learning clásico eh como estoy mostrando acá con regresiones o modelos de de decisión y entrenar modelos para que con esos datos después puedan predecirnos o decirnos cómo está en una plantación.
+
+
+00:33:40
+
+Santiago Ferrando: Y y lo interesante de los drones, que yo quiero que se queden con esa tecnología del dron, es que le estamos poniendo cualquier cosa arriba. Este dron, por ejemplo, tiene un un radar. Eh, bueno, esto es en Brasil, es una empresa brasileña que hoy ya le pone un radar al dron y te dice, encuentra en profundidad zonas con mucha humedad, humedad de suelo. Te puede encontrar incluso hormigueros. Eh, acá esto es un un caso donde ellos incluso el radar, no sé si saben, pero el radar es una que permite trasvasar lo que es el suelo, o sea, puede ver en profundidad, puede traspasar el el el dosel de un B, o sea, y lo que te permite es entrenarlo para ver cosas por debajo y ellos encontraron que podían con esta tecnología, ¿no? Encontrar los hornilleros subterráneos. Entonces, lo interesante acá, esto es un caso donde se se buscan manualmente los hormigueros y después se ve con este dron con radar si hay una correlación entre le invocó en uno el error. Pero lo interesante es eso, ¿no?
+
+
+00:34:42
+
+Santiago Ferrando: Que el dron hoy permite eh incorporar un montón de sensores que que hace 10 años atrás no era posible, no tenían esa capacidad de de integración. Entonces, el dron se ha transformado en una tecnología muy importante para el seguimiento de una plantación forestal. Eh, después otra cosa que que en las civiculturas ha sido muy importante, les hablé de los drones, son las computadoras a bordo. Antes un tractor deción era un tractor convencional, imagínense, no llevaba computadoras. Hoy no te no te puedes imaginar un tractor que no tenga una computadora a bordo. Cuando digo una computadora a bordo es toda la información de lo que está haciendo, ser guiado por esa computadora. Incluso ya hay tractores hoy en el centro forestal que funcionan sol arriba, pero la computadora tiene precargado lo que hay que hacer y el tractor va siguiendo una prescripción previa. Entonces, eh la civicultura, como le decía, que antes era muy manual, hoy tiene drones y sobre todo los equipos que están arriba del campo están con computadoras. Eh, esto es un caso que es interesante, que les pongo que es de agricultura, pero hoy se está haciendo enfrentación, que es de Argentina.
+
+
+00:35:52
+
+Santiago Ferrando: Esto es en un congreso muy importante, se llama Presid Argentina, donde estos trastores que ustedes ven que ustedes ven acá, eh, uno le le camino al siguiente, ¿no? O sea, el que cosecha le marca el camino el que junta la cosecha, eh, para que están cuidando el suelo, entonces solo transitan por esas huellas que ven ahí y eso es gracias a que los tractores tienen estas computadoras y se van comunicando entre sí y y un tractor sigue al otro, digamos. Esto hoy se está haciendo en forestación, pero les pongo este caso porque es de Argentina y lo que yo les dije antes, viene de la agricultura. La frustración no es la primera en innovar, trae de otros sectores. Este es un caso agrícola que hoy se lo
+lse posgrados: Ay, como que se te corta la voz, Santiago.
+Santiago Ferrando: corta.
+lse posgrados: No sé por qué es.
+Santiago Ferrando: Es raro porque yo estoy acá tengo, viste, buena señal.
+lse posgrados: Tenés buena señal. No sé. Bueno, es cada tanto que hac un Pero dale vos. Seguí.
+
+
+00:36:55
+
+lse posgrados: Si se llega a cortar mucho te aviso.
+Santiago Ferrando: Capaz que si querés yo lo que puedo hacer es apagar mi cámara.
+lse posgrados: Sí,
+Santiago Ferrando: eh que nos suma nos suma,
+lse posgrados: sí. Ahí Tomás estaba diciendo lo mismo. Dale,
+Santiago Ferrando: nos suma mucho y eso va ayudar sin
+lse posgrados: dale.
+Santiago Ferrando: duda. Eh,
+lse posgrados: Buenísimo.
+Santiago Ferrando: acá vamos a apagarla.
+lse posgrados: Dale. Gracias.
+Santiago Ferrando: No, no, ustedes ahí me dicen. Sí, a ver, cuéntenme si siguen viendo.
+lse posgrados: Sí, se sigue viendo
+Santiago Ferrando: Perfecto. Bueno, esto es un es un árbol de decisión. Básicamente lo interesante de acá es ver que la agricultura en muchas cosas va adelante y nosotros los forestales, yo fui a este congreso, por decir no saben, yo no soy agrícola, fimos a este congreso porque yo sé que lo que ellos están haciendo yo en 3 años lo voy a tener que hacer en forestal. Como digo yo, es cualquier técnico que trabaje en el sector sabe que la agricultura le va a marcar el camino.
+
+
+00:37:48
+
+Santiago Ferrando: Y en el caso de la agricultura, además, generalmente hacen algunas macanas, son de aprender rápido y hacen que nosotros algunas macanas no las hagamos gracias a ello. Bueno, acá gracias a un montón de problemas que han tenido con los suelos, tecnología para evitar pactar el suelo, eso nos ayuda mucho. Y y bueno, y dentro de esos problemas, por ejemplo, no sé si saben, pero los árboles cuando se plantan, antes nosotros no sabíamos dónde se plantaba o sabíamos pero no teníamos una geolocalización. Cuando digo geolocalizar es saber con una precisión centímetro a centímetro en qué lugar quedó el árbol. Un árbol puede andar en torno del medio dólar. Imagínense que un plantín, ¿no? Yo planto entre 1000 plantines. O sea, es una inversión importante la de los arbolitos. No lo ve chiquito, pero al final cuando suma son un montón de dólares. Y el el tema de tener trazabilidad era un problema acá en Uruguay y nosotros ahí trabajamos con una tecnología. Acá, acá les muestro estos chicos que están acá a la izquierda.
+
+
+00:38:52
+
+Santiago Ferrando: Esta es la herramienta que usan. Vieron que es como un tubo e adentro de ese tubo ponen la planta y lo clavan en el piso. es un trabajo manual, pero le colocamos un una tecnología para que cuando hacen ese proceso genere un punto de referencia que yo después lo pueda enviar a la nube y básicamente verlo en un mapa. Está eh acá si se fijan, esto es un análisis que hicimos de de todos esos datos de de todos esos puntitos. Empezamos a a cruzarlos con datos de clima, con datos de suelo, con un montón de información para ver si había alguna correlación. por ejemplo, entre árboles que se morían, eh, que eran bien plantados, pero se morían, por ejemplo. Bueno, eso es lo que permite este esta tecnología, cruzar tu información con otro montón de información que está disponible. Bueno, acá ven a la derecha hicimos mapas. Esos colorcitos son eh análisis estadístico que hicimos de zonas donde los rojos donde murieron muchos, los naranjas donde murieron menos pero murieron y empezar a a buscar una explicación y buscar si había patrones.
+
+
+00:39:58
+
+Santiago Ferrando: Ahí un poco, esto es un dato interesante, empezamos a analizar la precisión promedio de geolocalización, es submétrica. Empezamos a ver también que se podía mejorar la precisión entre versiones. El equipo original, la primera versión, la cuó 35% de la precisión. empezamos a ver que podíamos, ya les digo, utilizar algoritmos clásicos de machine learning como de clasterización, PCA, o sea, algoritmos clásicos para determinar patrones y y bueno, y eso ahí no me quiero ir, pero pero toda esta información de vuelta que antes no la teníamos empieza a generar posibilidad de hacer tomar decisiones, mejorar laicultura y acá un poco voy aarco de generativ Lo que empezó a pasar ahora recientemente con la idea genativa es que las personas empezaron a tener como eh soporte también de cuando hacen el control de estas cosas poder saber cuándo hay que ir a controlar, cuándo no. Gracias a modelos que se fu desarrollando con estos datos, ¿no? Este es un caso, por ejemplo, que ¿por qué les quiero contar esto? Porque antes hacer un sistema para que lo usaran 10 personas no era posible.
+
+
+00:41:12
+
+Santiago Ferrando: Hoy por hoy con la idea generativa es posible. Este caso, por ejemplo, que se llama Planifiker es una aplicación web que se hizo con inteligencia generativa. Básicamente el problema era que estas personas que están trabajando en el campo, todo lo que es planificación mensual semanal de controles lo hacían manualmente y generalmente llegaban tarde cuando había que controlar si murió una planta, si no murió, no se cruzaba mucho lo planificado y lo ejecutado. Los desvíos siempre se detectaban tarde. Entonces, con modelos generativos, básicamente lo que se hizo fue empezar a hacer aplicaciones planificación, procesamiento. Se cargaron en estos modelos generativos. con nativo. Estoy hablando hablando de eh chat GPT, cloud, Gemini, o sea, con herramientas de este tipo, eh, y se van haciendo aplicaciones ahí por ahí que son para casos muy puntuales, pero pero están solucionando cosas que antes no eran solucionables, ¿está? Entonces, por ejemplo, gente que pasaba horas planificando y pasa minutos, eh, gente que quería tener proyección de metas y está en uso, te diré que en casi todas las empresas de servicios, por lo menos de Uruguay.
+
+
+00:42:30
+
+Santiago Ferrando: Eh, súmenle a esto la trazabilidad, lo que les decía, estos son mapas, por ejemplo, de trazabilidad de plantación. Hoy también tenés la posibilidad de tener un QR, como le digo, cuando yo vi viene la planta del libero un QR y saber qué genética estoy plantando en qué lugar y todo esto gracias un poco a la capacidad de integrar estas estas tecnologías, ¿no? Ahí me voy un poco a les hablé de generativa, los modelos de deep learning, o sea, de visión por computador, hoy con mucho menos imágenes se entrena muy bien. Esto es una máquina que está trabajando en en la región, ya no solo en Uruguay, que lo que hace es regar a los arbolitos. No sé si ustedes saben, pero los arbolitos se plantan, no se plantan, se planta uno cada 2 m en entre filas de 4 m. O sea, están plantados, pero no no es de corrido. Entonces, no puedes regar como regarías la agricultura que se arriga todo el campo. Hay que regar el arbol. Si ustedes se fijan, tiene una especie de blanquito que lo que hace es cuando detecta una planta, le manda una señal y le dice regar.
+
+
+00:43:37
+
+Santiago Ferrando: Entonces, el agua solo cae arriba de la planta. Esto es la integración de vuelta de llamémosle robótica, pues son brazos más que se mueven, que se ajustan justamente por la detección y inteligencia artificial en el lugar, lo que se llama computing, ¿no? O sea, el procesamiento se hace en el lugar. Acá acá un poco una configuración también esto aplicado control de malas. Hay empresas argentina varias que trabajan esto hoy que básicamente este es el esquema de un tractor con camas. también están detectando, por ejemplo, los diferentes tipos de malezas gracias a modelos de visión por computador. Y bueno, súmenle a esto lo que es la integración de esto es una estación metrológica los que no conocen. Acá tenemos datos de viento, de humedad relativa, de lluvia, de todo lo que ustedes imaginen. Esto hoy está enviando y está conectada a estos tractores y hoy se pueden y se están haciendo modelos que le digan a esto cuándo regar, cuándo no regar. ¿Cuándo entrará campo y cuándo no entrará a campo?
+Francisco Facchini Strohmayer: M. Yeah.
+
+
+00:44:39
+
+Santiago Ferrando: Eh, obviamente esto funciona con internet. No sé si en Uruguay hoy hay internet por anten a su vez ahora se sumola lo que es el internet satelital, entonces tenemos una conexión 100% del país y esto funciona gracias a cada internet, ¿no? Sin duda, esto y y ya ahí les voy metiendo también, eh, a ver, no la idea no es que se acuerden de toda esta tecnología, no. Yo lo que les quiero mostrar es que teías hoy que no tienen cosas nuevas, llamémosle, ¿no? Porque una estación meteorológica tiene décadas, eh, deep learning décadas, pero no era implementable, no era posible tener el campo, ¿se entiende? No era posible integrarlo a otras tecnologías. Esto, por ejemplo, es una trampa que captura insectos. Acá el insecto se posa. Cuando se posa, acá hay un sensor infrarrojo que le dice una cámara sacar una foto. Cuando le saca una foto, esto se mueve y lo captura acá y queda guardadito el bicho. No sé si ven. Acá se se mueve, tac, el bicho queda guardado, queda en este vaso.
+
+
+00:45:45
+
+Santiago Ferrando: Pero acá hubo un procesamiento de imagen, un reconocimiento automático y un envío de información para modelos que te van diciendo cuando una plaga está ocasionando problemas y cuándo no. Esto está en el campo solo, se entiende, no hay nadie que vaya a controlar esto. Esto hace 10 años no era posible, no tenías internet, no tenías la capacidad de tener un chip que esté haciendo un procesamiento en tiempo real. Hoy es posible. Entonces, creo que acá es lo interesante que hoy las tecnologías tienen aplicación que hace de vuelta 10 años atrás la tecnología estaba, pero no se podía integrar. hoy se está integrando y ahí me voy a la cosecha, que es la segunda parte, la más importante para mí de porque al final si yo no tengo un bosque y no puedo cosechar. Entonces hice todo lo que les mostré antes para llegar a un bosque y hoy de vuelta no sé si conocen, pero son máquinas las que cortan los árboles. No hay más personas con una motosierra, con un hacha, son máquinas de vuelta, máquinas que tienen computadoras, máquinas que generan toda la información que se les ocurra de un árbol a la hora que empezó, a la hora que terminó, cuántas maderas sacó, cuántos cortes que quieran, dónde lo cortó.
+
+
+00:47:02
+
+Santiago Ferrando: Bueno, todo eso está en las computadoras, todo eso. Ninguna empresa del mundo hoy no tiene para ver, o sea, todas tienen dashboard para ver esto. Está acá hoy ya también de vuelta hay tableros de este es un caso llama Smart Harvest porque es cosecha inteligente, pero todo lo que es el análisis de la producción de una máquina que antes era manual, que antes había que procesar es automático. que se envían, agentes que procesan, con los datos a través de un chatbot, eh, está hoy en tiempo real. Entonces, hoy hoy este tipo de información ya accesible para cualquier persona. Un operador hoy puede saber cuánto está produciendo, puede compararse con los en el mismo en el mismo día y incluso esta esto es de agricultura típico. agricultura, una máquina que cosechaba. Vos sabías lo que estaba y le podías mandar esa información en forestación, ¿no? Hoy ya lo puedes hacer. Esto acá en colores es un mapa de este árboles que está cortando por hectárea. Eh, bueno, no sé si estoy yendo muy rápido.
+
+
+00:48:18
+
+Santiago Ferrando: Eh,
+lse posgrados: Por mí vas bien.
+Santiago Ferrando: cuéntame.
+lse posgrados: No sé qué dicen para mí.
+Santiago Ferrando: Muy bien.
+lse posgrados: Sí. Si yo sí,
+Santiago Ferrando: Vos ya me escuchaste varias veces,
+lse posgrados: acá están todos diciendo,
+Santiago Ferrando: pero no vamos a dale.
+lse posgrados: "Okay, vamos, vas bien, vas bien,
+Santiago Ferrando: Bueno,
+lse posgrados: dale, dale.
+Santiago Ferrando: eh y ahí yo les hablé un poco de que había explicar esto que hay equipos que solo trabajan en planificación táctica estratégica de un bosque, acuérdense 20 años, 30 años. Bueno, toda esta información hoy para que planifiques una enormidad. Antes era improcesable, o sea, tenías que tener a cinco personas. Hoy con la generativa esto se hace mucho más integrado, ¿no? O sea, hoy yo si yo tengo un sistema de información geográfica con mapas, por ejemplo, y yo recibo esta información, hoy con inteligencia generativa podemos estar integrando eso y prohibiendo tomar decisiones en base a esa información rápido. Como estoy hablando rápido es en la semana antes de que de que la cosa se complique, digamos, está y lo interesante de esto es que la asignativa también antes de repente había como le llaman incumbentes, no sé, bueno, empresas como que tenían mucha trayectoria en ciertos campos, ¿no?
+
+
+00:49:30
+
+Santiago Ferrando: Como los mapas, como los GPS. Hoy de repente sistemas que no existían con inteligencia generativa integrada están poniéndose al mismo nivel. que sistemas que tienen años, ¿entiendes? o empresas están haciendo sus propios sistemas con inteligencia generativa. Entonces, digo, eso es interesante verlo porque también marca de que es como que hay una nueva línea de largada, ¿no? O sea, antes era impensable hacer ciertas cosas, hoy las podés hacer con tu equipo que sabe mucho del negocio. Y bueno, creo que eso es es lo buenísimo que que ha ocurrido con el despliegue de este tipo de tecnologías y llamémosle la democratización. Obviamente siempre hay que es es relativo porque hay que pagarla. Bueno, todo lo sabemos, pero lo que quiero es que hoy no hay ciertas barreras a la entrada que había para este tipo de cosas. Y acá me voy a un a un punto que es esto. Los celulares es mágico. Eh, por ejemplo, ustedes no s saben, pero la madera cuando se saca al borde de camino hay que medirla.
+
+
+00:50:34
+
+Santiago Ferrando: Vas la madera, la pilas para que venga un camino y se la lleve y no sabes cuánto salió. Vos tenés que saber cuánta madera salió. Eso que ven ahí es un celular tomando una imagen y teniendo una medición en tiempo real cuánta madera hay ahí. Como ustedes se fijan, son un montón de troncos apilados. En el medio de los troncos hay aire, o sea, que no no hay madera. Entonces, había que generar tecnologías para que vean cuánta madera hay ahí adentro. En eso ya hoy está. Yeah. Eh, ha hay son modelos que hoy hay de deep learning, pero también iPhone, no sé si saben todos, ya hace unos años incluyó un sensor en sus teléfonos llama liher, que es un rayo laster, llamémosle lo a decir que que básicamente el celular y rebota contra una superficie en 3D o realidad aumentada, los iPad también, sobre todo es la línea pro que tiene esto, pero bueno, es que con un celular en realidad aumentada podamos emos tener estimaciones de de volumen en tiempo real, ¿no? O sea, no es solo imagen y procesamiento con redes neuronales, sino realidad aumentada con un sensor que viene en un celular, que dudo que las personas que le pusieron ese sensor ahí se hubiesen imaginado todo lo que se iba a generar alrededor de ese sensor, pero bueno, lo pusieron y lo disponibilizaron y ahí está.
+
+
+00:51:52
+
+Santiago Ferrando: Esto, por ejemplo, es un problema que tenemos en sector forestal, la manera que se raja en el caso del eucalipsus. Bueno, hoy también esta foto de la izquierda es foto real, foto de la derecha red neuronal, determinando el porcentaje rajado y determinando que con una imagen uno pueda decir si una madera se puede mandar a una industria. Antes esto quedaba criterio del ojo de la persona. Hoy por hoy con imágenes automáticas se puede calcular esto gracias a Ahí ven también un camión, no sé si a la izquierda esos en azules pedazos de corteza, que eso no queremos que haya en industria. Eso es una imagen y un modelo de dipling también que reconoce la cortesis y te dice si ese también se puede enviar a una planta. Hoy también arriba esto, esto que ven a la derecha es un cabeza es una máquina que está cortando un árbol, está pelándole, sacándole la corteza. También con cámara se puede determinar si está haciendo bien su trabajo. Y bueno, no sé esto iba a hablar después de compafores, que es un un optimizador de madera, pero de de tienen que que saber que tienen que sacar al borde de camino.
+
+
+00:52:56
+
+Santiago Ferrando: O sea, yo acá les muestro una máquina que está cortando los árboles, pero cuando los cortan quedan ahí adentro. Eh, no sé si ven acá en el fondo estos son todos tronquitos, los arbolitos todos cortados, pero tiene que venir una máquina que lo saque. Hoy por hoy hay, llamémosle software como podría ser un Google Maps para moverse adentro de un campo que permiten hacer que las máquinas optimicen las rutas y puedan sacar esa madera a borde de camino de una manera ágil y gastando menos combustible y haciendo que los operadores cada vez tengan que preocuparse menos por los caminos y se preocupen más por manejar la máquina bien, llámosle. Y por último ahí en planificación, que es el área, como yo decía, importante, están los inventarios. Eh, las personas son las que medían los árboles. Cuando digo medir un árbol es saber cuál es el diámetro que tiene, la altura y con eso se proyecta cuánta madera va a tener. Hoy por hoy de vuelta aplicativos, eh, ya con esto sí son imágenes. Podés saber con fotos cuánta madera ¿Cuánta madera hay?
+
+
+00:53:59
+
+Santiago Ferrando: Entonces ya personas que de repente no saben tanto de de árboles, pero sí pueden ir a campo y tomar imágenes, está pudiendo proyectar esto. Súmenle los drones acá. Esto esto que le estoy mostrando acá es una foto de un dron. Tenemos, yo yo hablé antes los drones, bueno, los drones con cámaras y con ese sensor liar que les hablé en el iPhone también lo tienen arriba y pueden hacer esto que esto es un bosque real tomado de un dron y podemos acá está el dron con este sensor que es el lider y bueno, este dron en un día puede lar 3 4000 hectáreas y decirme cuánta madera tiene un bosque, construirme mapas y mostrarme la el diámetro promedio del bosque. zonas que están más gruesas, zonas que están más finas, lo mismo en la altura, proyectarme cuál es la altura, ¿no? Entonces digo, eh, por eso les hablé que el dron es importante. El dron, el dron en sí no es que sea importante, sino que que lo que ha permitido es colocarle sensores, ampliar la capacidad de las baterías y que vuel más tiempo.
+
+
+00:55:00
+
+Santiago Ferrando: Y bueno, eso es lo que está permitiendo que sea una tecnología que hoy es insustituida en el sector forestal. Eh, no voy a hablar yo de la importancia de los drones. Lamentablemente en las guerras se está viendo el rol que tienen. Eh, o sea, el dron hoy es una herramienta eh insustituible para el sector frutal y ahí tenés un montón de ejemplos. Les pongo solo para que vean que hoy hay un rango de de aplicaciones y sobre todo de equipos que cubren todas estas necesidades. Así que todo. Estos son esto es un mapa de un bosque con drones. O sea, antes iba una gris mensor que bueno, ahora un dron hace un vuelo, bajo los datos y puedo generar un mapa y saber cuántas hectáreas específicas tengo en un bosque. Y ahí preguntaban la percepción remota que no sabían qué es. Bueno, percepción remota es todo lo que se percibe, por ejemplo, a través les voy a poner el caso más claro clásico que son los satélites. Con información satelital uno puede eh generar índices que me determinen, por ejemplo, desde el cielo que un bosque se prendió fuego.
+
+
+00:56:04
+
+Santiago Ferrando: Este es un incendio grande que tuvimos en Uruguay. A la derecha está el bloque incendiado, a la izquierda está el mapa visto con satélite y índices que te dicen la zona roja, que es donde más se quemó el bosque y donde habré que cortar ese bosque y replantar uno en otro. Entonces, todo lo que es percepción remota hoy, los drones también son una herramienta de percepción remota, permiten ver cosas eh a gran escala, digamos, y de manera cultivo y y acá lo que se ve es un cultivo. Cuando está verde está precioso, cuando está rojo está horrible, cuando está naranja está más o menos tirando horrible y amarillo riesgoso. Hoy hoy con un satélite yo puedo ir monitoreando un cultivo y saber qué tengo que hacer sin ir al campo, digamos. Eso es la percepción remota. Eso ocurre. Hay satélites que están todos los días, satélites que van una vez por semana. Hay un montón de información ahí. disponible que permite monitorear las cosas y y yo creo que ahí ustedes tienen en Argentina una empresa que es que es muy buena que se llama Satellites on Fire, que es una empresa que que tengo el gusto de conocer a a a su fundador y y aparte de su equipo, que básicamente lo que hicieron fue con herramientas satelitales determinar los riesgos de incendio en una forestación.
+
+
+00:57:21
+
+Santiago Ferrando: Eh, yo voy a ir avanzando acá porque quiero ir ir a ese caso que es eh si no la conocen búsquenla, pero es una empresa que nació en base a un problema, que era poder decir cuando se iniciaba un fuego y con información básicamente de satélites, no depender de una persona que esté o una cámara a veces, eh, sino desde mismos satélites. Acá vemos acá abajo, ellos pueden determinar cuando hay un incendio. Eh, y bueno, es interesante porque ellos, además de decirte el riesgo de incendio, te pueden decir, obviamente, cuánta área se quemó, te pueden ayudar a diseñar estrategias para protección de incendios, tienen información cada 10 minutos en toda América, o sea, que te pueden decir cómo está tu campo y el del vecino. Inclusive uno de ellos hoy ya está validado que detecta 35 minutos antes que que el algoritmo de la NASA que es el NASA Firms en promedio están detectando antes, ¿no? O sea, es eso fue un logro importantísimo. Y bueno, todo esto de vuelta, percepción remota, satélites y algoritmos entrenados para cuando se dan ciertos ciertos índices decirte cuidado, mandarte un mensaje, andá andab a ver en el campo porque se te puede estar prendiendo el juego en el coso.
+
+
+00:58:41
+
+Santiago Ferrando: Y y bueno, todo esto es un poco de vuelta, herramientas que ya estaban, solo que con la inteligencia artificial y el conocimiento del problema se han vuelto en soluciones que se están implementando hoy en el centro foral. Bueno, obviamente acá lo que es deforestación también ellos trabajan en eso. Si yo tengo un bosque y empiezan a cortarlo de manera ilegal, ellos pueden detectar eso y marcarte eso para todo lo que es el monitoreo de selva, bueno, de plantaciones protegidas. Y yo creo que para ir cerrando un poco el el ustedes ya están familiarizados con esto, son los agentes. Hoy ya no se habla de de asistentes, habla de agentes, o sea, la inteligencia artificial integrada para estar trabajando 247 o estar haciendo acciones determinadas para para ser asistentes nuestros, pero trabajando mano a mano con nosotros. Este es un caso que les pongo que que es un caso de que básicamente hace el rodal, o sea, esto es un bosque cortado, esto es un bosque en pie acá arriba y esto cortado. Básicamente estos modelos lo que hacen es con indicaciones eh generan como le llamamos el rodal.
+
+
+00:59:56
+
+Santiago Ferrando: Esto, esto que está encerrado acá, lo que se debería replantar replantar, digamos, esto antes había que hacerlo con un dibujante, una persona. Hoy por hoy ellos lo están haciendo eh solos, digamos, con indicaciones, con entrenamiento. Obviamente necesitan un experto que vaya corrigiendo y vaya entrenando, pero son modelos que que van aprendiendo y terminan haciendo el trabajo eh automáticamente, digamos. Creo que hoy e eh no sé, como que que esto ya no es algo que que que es una moda, sino que vino para quedarse, digamos. Ya hoy si vos no tenés esto integrado tus procesos enforestación, por lo menos no no podés alcanzar a tu competencia o otras empresas que están haciendo lo mismo. Y bueno, acá hoy no sé, esta es una solución, por ejemplo, de carga de tareas, automatización. Es un caso donde las empresas de servicio suben un reporte semanal de operaciones, solo es un agente. El agente valida que esas operaciones que se subieron, imagínense, preparé el suelo, planté si están bien, si se hicieron en fecha, calculan el plazo que había cabcho en el que se hizo y alertan a la persona que está en campo se de atraso.
+
+
+01:01:08
+
+Santiago Ferrando: O sea, todo esto hoy está, llamémosle, agentizado con herramientas que están disponibles para todos, ¿no? No sé, ahí hay ahí de vuelta tableros, alertas, agentes acá es un caso de también de agentes que que controlan procesos que están ocurriendo en campo y que avisan a las personas mediante, en este caso es Telegram, pero puede ser WhatsApp o otras otros sistemas. O sea, eh hoy ya hay como una integración muy fuerte de las oficinas de de control central con el campo y sobre todo de avisos automatizado, ¿no? Yo yo ahí voy a ir cerrando, pero yo creo que acá lo que lo que estamos viendo es que no es solo tener los datos hoy, que era algo que de repente hace 3 años decíamos, hay que tener los datos, hay que tener los datos, sino es quién logre transformar eso en mejores decisiones y más rápido. Eh, la forestación 4.0, que que fue la primer presentación que hicimos cuando empezamos conect conectó las máquinas sin duda, pero la forestación 5.0 cero. Y estos casos lo que estamos viendo que están conectando datos, decisiones, personas e IA, o sea, está está logrando esa integración.
+
+
+01:02:24
+
+Santiago Ferrando: Quizá hoy no hay una empresa que sea totalmente 5.0, pero ya hay muchas empresas que tienen mucho de los 5.0 en su operación diaria. Entonces, ya no es más digitalizar el desafío. Ahora el desafío es aprender a pensar distinto. Entonces creo quiero que se queden con eso porque ustedes con su formación van a tener que van a ser parte de esto y sabiendo que el sector forestal está yendo para ese lado, bueno, es una fuente de de trabajo en este curso cursos para para esto. Así que bueno, esto era un poco lo que tenía para contarles de ese trofe de tal.
+lse posgrados: Bueno, gracias, Santi. E me quedo pensando esto último que decís, ¿no? Y le pregunto a los chicos, que son los que estudian, si esto se está teniendo en cuenta. saben que yo soy coordinadora y que no sé de lo que de todo lo que abarcan ustedes más allá de de coordinar coordinar algunas eh materias, pero esto que decía Santiago de empezar a pensar distinto, o sea, como que ya superó el tema, ¿no?
+
+
+01:03:42
+
+lse posgrados: Que es va más allá de la tecnología y de los datos. ¿Cómo cómo es ese proceso de pensar distinto? me intriga tipo de curiosa que piensan ellos, ¿no? Eh, si querés contarme o al menos yo, porque soy como tan ajena a esto, eh, ¿cómo cómo encararías vos esto de pensar distinto, Santiago? ¿Cómo lo harías? Y después quisiera ver si alguno de los chicos quiere hablar.
+Santiago Ferrando: Y bueno, yo creo que lo de pensar distinto es eh para empezar eh yo yo te con el caso de la negativas porque capaz que la es la herramienta que vos tenés hoy para eh ya te digo, plantearte cosas que que antes vos no te animabas a hacer, por ejemplo. Eh, entonces eh por por decirte algo, por lo menos en mi caso, e antes vos hacer una solución para una empresa que yo te digo la solución primar cinco personas no era viable. Hoy sí es viable. ¿Por qué es viable? Porque con muy pocas horas vos podés desarrollar algo y generar una capacidad dentro de una organización para que después siga desarrollando cosas.
+
+
+01:04:51
+
+Santiago Ferrando: Entonces ahí ya estás pensando distinto porque vos antes que les decía, "No, mira eso tenés que ir a tal plataforma, a tal solución, pero que no se adapta a tu caso. Es general, vos vas a tener que a su vez a esto, hacerle esto, esto, ahora es no podemos hacerlo y de repente con 10 horas lo tenés, ¿se entiende?" O sea, entonces eh es como que también ese tipo de cosas, eh revisar cosas que antes no se podían hacer y hoy se pueden. Eh eh no sé, creo que hoy más que nunca es animarte a probar cosas que de repente vos antes no te animabas porque era muy caro. Bueno, hoy puedes prototipar cosas que de vuelta antes no era posible. Eh, estos modelos, por ejemplo, que se han liberado ahora, esto que te mostré de los rodales es un modelo que lo liberó Meta. eh y que no se estaba usando para forestal, pero nosotros que hicimos, empezamos a probar en forestal y funciona. Y no había casos de uso, ¿se entiende? O sea, no es que yo busqué haber casos, no no había, no había.
+
+
+01:05:54
+
+Santiago Ferrando: Entonces, hay que entender que hoy eh partimos de otra base. ra base es como que se barajó y se dio de vuelta en ciertas cosas, ¿eh? Y bueno, el tema es darte cuenta que eso está pasando. Si si vos no te das cuenta de que eso está pasando porque seguís pensando bajo la lógica de siempre y bueno, eh ya no es vas a llegar tarde, vas a quedar afuera ciertas cosas, no vas a ser tomado en cuenta para eh llevar ciertas soluciones a la a la al negocio, digamos, a las empresas. Entonces, creo que es eso, es un poco como repensar ese tipo de cosas, eh, y bueno, y largarse, no sé.
+lse posgrados: Y a los alumnos les pregunto, ¿ustedes también sintieron así como Santiago cuenta como muy puntualmente que en lo de él como que se dio vuelta por completo? Ustedes en lo que vienen estudiando y eso eh vieron como un cambio en su en lo que venían enfocándose o de las tesis que están armando, no sé, en su experiencia como como alumnos. Eh, les pregunto si si vivieron un cambio así tan enorme, ¿no?
+
+
+01:07:06
+
+lse posgrados: Tan cuántico con todo esto. ¿Alguo quiere contar?
+Gabriel Quiroga: Y a mí me pasa un poco con el tema de la tesis, que me he demorado un par de meses,
+lse posgrados: Sí.
+Gabriel Quiroga: encuentro papers que están haciendo cosas similares. Eh, es muy loco uh ahora tengo que leer esto para ver cómo puedo aplicarlo en el proyecto. Y medio que no termina nunca porque como decía Santiago, las cosas ahora van muchísimo más rápido, se pueden hacer mucho más rápido y bueno, trae ese ese ya vemos los problemas, pero no sé si es como tal.
+lse posgrados: Me pregunto ustedes como ingenieros o o lo que tengan en tecnología. Claro, realmente van a tener como que cambiar el mindset, ¿no? Me quedó me quedó como re eh como un poco así asombrada y no al mismo tiempo de lo que nos contó Santiago. Imagino que tal vez la carrera de ustedes venía por un lado y de repente ahora es uy acá gustos. Así como nosotros los que usamos inteligencia artificial, pero para otra cosa nos acomodamos, ustedes también.
+
+
+01:08:23
+
+lse posgrados: E así que bueno, eh, ¿tienen alguna pregunta para Santiago o algún comentario?
+Gabriel Quiroga: Sí, una pregunta rápida. Los drones que mostrabas estos que cargan 100 kg, ¿son teleoperados o también se manejan de forma autónoma?
+Santiago Ferrando: Eh,
+Gabriel Quiroga: Yeah.
+Santiago Ferrando: necesitan un operador, pero funcionan solos. Sí. Eh, no hace una planificación de vuelo previa y y llega al campo, digamos, levantan solos, hacen todo el trajo solo, pero claro, el volver alguien los tiene que recargar, digamos, o cargarles el producto, pues un fertilizante o o agua para un químico, lo siguen requiriendo de las personas, pero para la operación de vuelo son totalmente autónomos.
+Gabriel Quiroga: Claro, sí, por eso con la operación de vuelo. Por ahí si uno lo quiere mandar a fumigar, lo soltar en el campo, decir, "Bueno, a fumigar esta hilera de árboles donde se haga que encontrar alguna y lo hace todo
+Santiago Ferrando: Sí, sí,
+Gabriel Quiroga: solo." Bueno,
+Santiago Ferrando: exacto. que lo interesante esas
+lse posgrados: Ay, se te se te corta ahora de vuelta. ¿Puedes repetir ahí?
+Santiago Ferrando: que el los drones las empresas
+
+
+01:10:06
+
+lse posgrados: Se volvió a cortar.
+Santiago Ferrando: acordando que estoy con toda la señal acá.
+lse posgrados: Sí, sí. Es que de repente se te escucha perfecto, ¿eh? Pero de repente hay como un ahí. A ver, dale,
+Santiago Ferrando: No, no.
+lse posgrados: vuelve,
+Santiago Ferrando: Eh,
+lse posgrados: vuelve.
+Santiago Ferrando: a ver, no,
+lse posgrados: Perdón.
+Santiago Ferrando: no, vos, vos decirme, no, que son muy cerradas porque son equipos muy pesados que tienen un alto riesgo, si se te caen arriba te pueden matar, pero hoy por hoy, como he mejorado tanto, están abriendo, te te dicen, "Te doy el SDK, o sea, te doy las instrucciones para que vos programes un uso y lo integres a mi tecnología, ¿entendés? por lo que vos decís, quiero hacer un software que detecte los árboles y solo aplique para este arbolito. De repente la empresa no lo puede hacer porque no eres rentable, pero te da el SDK para que vos puedas desarrollar esa aplicación y después usarla tú y y obviamente después que la usen otros. Entonces, eh también en este mundo eh se están abriendo posibilidades que antes no existían.
+
+
+01:11:10
+
+Santiago Ferrando: Eh, no sé, piensen ahora lo que está pasando en Rusia, que hay drones que están operando sin CPS, que están operando con referencias de otro tipo para no ser derribados. Eso va a llegar a la industria de los drones que trabajan y eso va a cambiar la regla de juego también. Entonces, bueno, ahí vamos a lo que tenemos que estar preparados siempre para estos cambios, porque nada, cambian los jugadores, cambian, hay muchas cosas que que se van van a seguir cambiando y Quitar nada. Yes.
+lse posgrados: Bueno, ¿alguien más quiere hacer algún comentario Oh. o pregunta relacionada al tema de forestal.
+Rodrigo Hernández: A mí me surgió una duda que viene de la mano con lo que contaba y con la
+lse posgrados: Vale.
+Rodrigo Hernández: Generativa. Eh, me gustaría saber si vos como emprendedor eh todavía entrenás modelos o consumís los modelos del mercado. si justifica entrenar vos modelos o o todo es más rentable hacerlo consumiendo alguno del mercado.
+Santiago Ferrando: Está buena la pregunta. Yo no no me dio porque está resumo, pero en realidad hay que seguir con la yo a decir clásica.
+
+
+01:12:44
+
+Santiago Ferrando: eh lo que son los modelos de Deep Learning, eh entrenándolo vos para ciertos problemas. Por ejemplo, el caso de vivero que comen té de las enfermedades bueno que seguimos que entrenamos, sí entrenamos con datos eh de los clientes y en esos casos creo que está sigue siendo super válido, o sea, que no no creo que ahí todo lo que es computer vision creo que por lo menos los problemas que estamos viendo es importante en entrenamiento. La parte que lo que sí la idea generativa sí está muy bien es en esto otro, ¿no? Lo que es aplicativos, soluciones puntuales para clientes. Pero en estas otras cosas nosotros por lo menos estamos viendo que que eso sigue y va a seguir. Eh, de hecho, todo lo que es imágenes, lo que se ve que los modelos generativos siguen siendo grandes inventores de de cosas, ¿no? O sea, no no son confiables, o sea, y a ver, hay un tema, ¿no? la idea generativa no la entrenas vos. Entonces, como te la entrenan ellos, estás supereditado porque son modelos tan grandes, eh, que vos tenés que jugar con lo que ellos te dan.
+
+
+01:13:56
+
+Santiago Ferrando: A veces anda, pero muchas veces no anda. Entonces, terminás muriendo en en las en las redes neuronales que vos podés entrenar, digamos. Entonces creo que tenés que convivir, por lo menos nosotros hoy convivimos con los dos mundos y es como eso, saber dónde juega unos, dónde entras con otros, porque también entrenar modelos hoy es es mucho más barato que antes, ¿no? O sea, ese que yo te contaba de las plantas que riegan, cuando esto comenzó no tiene nada que ver a hoy, o sea, hoy es mucho más fácil hacer eso, ¿se entiende? Entonces que todo el mundo van a seguir conviviendo por lo menos en el corto plazo.
+Rodrigo Hernández: Buenísimo. Gracias. Yeah.
+lse posgrados: Bueno, hoy vamos a terminar retemprano al final. Santiago, te voy a pedir la presentación esta nueva para mandarles.
+Santiago Ferrando: Sí, sí, sí. ¿Cómo no? Te lo mando por correo.
+lse posgrados: Dale. Y les cuento que chateng, tengo el forms para que ustedes vayan cargando los los trabajos. Hay un alumno que ya se escribió con Martín, eh, pero la idea es que lo hagamos prolijo desde entrar a ese formamos tener.
+
+
+01:15:23
+
+lse posgrados: Y bueno, Martín ya le contesto al toque, así que para que sepan que Martín está redisponible para ayudarlos y ahí van a estar las fechas límites, ¿no? Yo las puse muy atrás, pero bueno, la lo ideal es que cuanto antes mejore. Y en ese formón de ejemplos de trabajos de exalumnos, así que eso se los voy a mandar mañana. Si tienen alguna pregunta igual me dicen, pero cuenten, por favor, con Martín que está ahí al pie. Bueno, si no hay más preguntas o dudas o comentarios, lo despedimos a Santiago. Gracias de vuelta por haber venido. Perdón por todas las interrupciones que te hicimos, pero bueno, fue un día que que estaba raro el sonido y bueno, gracias a todos los que están acá y nos vemos el martes que viene. Sí, cualquier cosa me escriben, ¿okay? Porque varios me fueron escribiendo, uno que venía más tarde, otro que nada, así que ustedes escriban que yo los leo. Bueno, gracias Santiago,
+Santiago Ferrando: No, gracias a ustedes y es un placer como siempre.
+lse posgrados: nos vemos y chao a todos.
+Tomas Moretti: Gracias.
+Santiago Ferrando: Chao.
+lse posgrados: Nos vemos el martes que viene.
+Lucas Didone: Gracias.
+Rodrigo Hernández: Nos vemos.
+Carlos Villalobos: Hasta luego.
+Rodrigo Hernández: Mana?
+Gabriel Quiroga: Muchísimas gracias.
+Santiago Ferrando: Chao.
+Gabriel Quiroga: Nos vemos.
+
+
+La transcripción finalizó después de 01:16:45
+
+Esta transcripción editable se generó por computadora y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.

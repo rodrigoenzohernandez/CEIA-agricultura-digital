@@ -34,6 +34,14 @@ Lola va a mandar ejemplos de trabajos finales anteriores en un mail aparte.
   - controlar la captura de datos (cámara y lente fijas, fondo blanco) simplifica el modelo: una CNN de seis capas superó el 98 %;
   - medir el impacto en números del usuario: 100 horas de trabajo contra 4.
 
+## Formulario y consejos (clase 4)
+
+- Lola armó el **formulario** para cargar los trabajos, con las fechas límite ("las puse muy atrás", pero cuanto antes mejor) y ejemplos de trabajos de exalumnos. Lo iba a mandar el 11/11. Un alumno ya se escribió con Martín, pero la idea es hacerlo prolijo desde el formulario. Martín responde enseguida.
+- Santiago Ferrando (expositor):
+  - con IA generativa, una solución puntual se prototipa en unas 10 horas: animarse a probar lo que antes era caro;
+  - probar en el agro modelos liberados para otra cosa: el de Meta que usó para dibujar rodales "no tenía casos de uso" en forestal;
+  - para imágenes conviene entrenar un modelo propio: la generativa "inventa" y no se controla.
+
 ## Ideas
 
 <!-- Anotar acá ideas que surjan en cada clase, con referencia a la clase -->
@@ -45,3 +53,5 @@ Lola va a mandar ejemplos de trabajos finales anteriores en un mail aparte.
 - (Clase 2, propias) Predicción de la vida postcosecha con datos de la cadena de frío; pronóstico de oferta y precios en mercados para decidir cuándo cosechar; modelos livianos en el borde que funcionen sin internet.
 - (Clase 3, sugeridas en clase) Recomendar variedades con variables ambientales y pronósticos (tesis con el INTA en durazneros); medir el rojo en la pulpa del durazno; visión en la planta de empaque para detectar fruta enferma antes de exportar; riego automático con sensores de humedad y estaciones meteorológicas; poda selectiva y cosecha mecanizada (Georgina); plataforma de cosecha de manzana autónoma con brazo de 2 GDL y una red que detecte madurez (Gonzalo); separar sexos por visión en otras plagas sin método de separación, como SITIA (Luciano).
 - (Clase 3, propias) Alertas de helada según el estadio fenológico y modelos de horas de frío; conteo de flores y frutos para planificar el raleo; detectar larvas de *D. suzukii* dentro de la fruta antes de cerrar un contenedor; contar machos fértiles y estériles en las trampas adhesivas de la TIE; predecir la vida útil en atmósfera controlada; optimizar recorridos de robots de cosecha o poda.
+- (Clase 4, casos de Santiago) Diagnóstico de plagas y enfermedades del vivero por visión (severidad por hoja y por video); geolocalizar los plantines y explicar la mortalidad con clima y suelo; aplicaciones puntuales con IA generativa para planificar y controlar operaciones; volumen de madera apilada con el celular (deep learning + LiDAR); detectar rajaduras y corteza; optimizar rutas de extracción; inventario con drones LiDAR; detección temprana de incendios por satélite; agentes que validan reportes y alertan por WhatsApp o Telegram; aplicaciones sobre el SDK de los drones.
+- (Clase 4, propias) Predecir la reposición de plantines con clima, suelo y la ubicación de cada planta; reentrenar la clasificación de una plaga nueva con 30–50 imágenes en la misma trampa; SAM sobre Sentinel-2 o vuelos de dron para delimitar rodales y áreas quemadas; detectar caídas de rendimiento por operador en los reportes HPR; comparar un modelo propio contra uno generativo en la misma tarea con imágenes.

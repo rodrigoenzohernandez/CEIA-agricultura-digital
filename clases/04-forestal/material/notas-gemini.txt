@@ -1,0 +1,73 @@
+nov 10, 2026
+Agricultura Digital (4/8) - a255b26
+Invitado lola.llaneza@gmail.com gtiscornia@inia.org.uy ggarciainza@gmail.com Agricultura Digital - CEIA 25Co2026
+Archivos adjuntos Agricultura Digital (4/8) - a255b26
+Registros de la reunión Transcripción Grabación 
+
+
+Resumen
+Clase magistral sobre forestación y tecnología y automatización y desafíos operativos.
+
+Clase sobre forestación tecnológica
+Santiago Ferrando impartió una clase teórica sobre forestación y tecnología aplicada en Uruguay y la región.
+
+Evolución hacia forestación inteligente
+Se detalló la transición tecnológica hacia la forestación 5.0 integrando inteligencia artificial.
+
+Debate sobre automatización y tesis
+Se discutió el impacto de la aceleración tecnológica y el desarrollo operativo de drones.
+
+
+Próximos pasos
+[Santiago Ferrando] Enviar presentación: Enviar la presentación sobre el sector forestal a la coordinadora del curso.
+[lse posgrados] Enviar ejemplos: Enviar el formulario con ejemplos de trabajos de exalumnos a los estudiantes.
+
+
+Detalles
+Examen y presentación de la clase sobre forestal: La persona moderadora identificada como `lse posgrados` dio inicio a la sesión y compartió un examen sobre fruticultura, señalando que tres personas respondieron inicialmente y luego se sumaron más participantes, además de mencionar un correo recibido de `Carlos Villalobos` sobre las credenciales de acceso. Asimismo, se introdujo al especialista invitado, `Santiago Ferrando`, como experto de Uruguay en forestación, quien impartiría la clase dividida entre la teoría del sector y la presentación de su empresa (00:00:01).
+
+Revisión de resultados y estructura de la clase: `lse posgrados` indicó que las personas participantes resolvieron el examen de manera perfecta sin requerir revisión y procedió a compartir una evaluación de terminología con resultados divididos (00:02:17). `Santiago Ferrando` y `lse posgrados` acordaron organizar la exposición teórica estableciendo un descanso aproximado a la hora de iniciada la clase (00:08:30).
+
+Antecedentes profesionales y diversidad forestal regional: `Santiago Ferrando` se presentó como ingeniero agrónomo con una maestría en ciencia de datos, con 47 años de edad y como empresario emprendedor en el sector forestal desde 2019 en Tacuarembó, Uruguay. El orador describió la diversidad forestal de Argentina, destacando las zonas de Entre Ríos y Corrientes como polos importantes para la producción de biomasa y madera aserrada destinada a la construcción en Buenos Aires (00:11:48) (00:14:15).
+
+Relevancia del sector forestal en Uruguay y la celulosa: `Santiago Ferrando` señaló que Uruguay es un país referente en forestación e implementación tecnológica debido a la inversión extranjera, manteniendo vínculos estrechos con Brasil, líder mundial en la producción de celulosa. Se explicó que la celulosa es una fibra esencial extraída de la madera que se utiliza para fabricar papel, indumentaria y productos de higiene como pañales (00:15:25).
+
+Desafíos de la inteligencia artificial generativa en las organizaciones: `Santiago Ferrando` presentó la conferencia titulada "Del sensor a la decisión" y citó un estudio del MIT del año anterior que indica que el 95% de las organizaciones que invierten grandes sumas en inteligencia artificial generativa no obtienen resultados medibles (00:16:34). Se destacó que existe una brecha compleja entre las herramientas disponibles, los datos generados por el sector forestal y la toma de decisiones operativas (00:17:49).
+
+Evolución hacia la forestación 4.0 y 5.0: Se definieron las etapas de la forestación, contrastando la versión 4.0 —centrada en digitalización, automatización, datos en tiempo real e integración de maquinaria— con la versión 5.0, que integra la inteligencia artificial y agentes autónomos para la interpretación, propuestas y copilotaje operativo (00:17:49) (00:19:58). Se detalló el ciclo forestal compuesto por el vivero (*nursery*), la silvicultura (*silviculture*), la cosecha (*harvesting*) y la logística (00:18:52) (00:24:51).
+
+Tecnología aplicada en viveros forestales: `Santiago Ferrando` explicó que los viveros forestales aplican tecnología mediante aplicaciones móviles con modelos integrados y cámaras térmicas para detectar infecciones fúngicas o estrés fisiológico en las plantas en tiempo real (00:26:19). Estas herramientas se conectan a través de modelos de lenguaje con plataformas como WhatsApp y se visualizan en tableros de control para optimizar la toma de decisiones en países avanzados como Uruguay, Brasil y Chile (00:27:21).
+
+Uso de drones y control en silvicultura: En la etapa de silvicultura, `Santiago Ferrando` destacó el uso de drones desde 2019, cuya capacidad de carga aumentó de 10 kg en 2016 a 100 kg previstos para 2026, permitiendo aplicar productos químicos, fertilizantes y capturar imágenes multiespectrales y térmicas para entrenar modelos de aprendizaje automático (00:30:52). Además, se mencionó el uso de drones equipados con radares en Brasil para detectar humedad en el subsuelo y hormigueros subterráneos (00:33:40).
+
+Automatización y trazabilidad en la plantación: `Santiago Ferrando` y `Gabriel Quiroga` discutieron sobre el uso de computadoras a bordo en tractores y la adopción de prácticas agrícolas de congresos como Aapresid en Argentina para evitar la compactación del suelo mediante rutas preestablecidas (00:34:42). Asimismo, se implementaron herramientas manuales con geolocalización submétrica para registrar la trazabilidad exacta de cada plantación, permitiendo cruzar datos con variables climáticas y de suelo mediante análisis estadísticos y de conglomerados (*clustering*) (00:37:48).
+
+Aplicaciones generativas y robótica en la gestión de viveros y cultivos: Se desarrolló la aplicación web "Planifiker", creada con inteligencia generativa (ChatGPT, Claude, Gemini) para automatizar la planificación mensual y semanal de controles en el campo, reduciendo el tiempo de planificación de horas a minutos (00:41:12). Adicionalmente, se describió el uso de robots móviles con procesamiento informático local (*edge computing*) para el riego localizado de árboles y tractores equipados con visión por computadora para el control de malezas (00:42:30).
+
+Infraestructura de conectividad y monitoreo automatizado de plagas: `Santiago Ferrando` indicó que la cobertura de internet, incluyendo antenas e internet satelital, permite el funcionamiento de estaciones meteorológicas conectadas y trampas automáticas para insectos dotadas de sensores infrarrojos y cámaras que capturan plagas y transmiten datos en tiempo real para modelos predictivos (00:43:37).
+
+Cosecha inteligente y tableros de control de producción: Se abordó la etapa de cosecha, donde las máquinas cortadoras computarizadas generan datos automáticos sobre volúmenes, tiempos y cortes de madera (00:45:45). A través de tableros de control (*dashboards*) y sistemas de cosecha inteligente (*Smart Harvest*), los operarios pueden comparar su productividad diaria en tiempo real y coordinar rutas de extracción optimizadas mediante software de navegación (00:47:02) (00:52:56).
+
+Planificación estratégica e inventarios con inteligencia generativa y dispositivos móviles: Se explicó que la planificación estratégica a largo plazo (de 20 a 30 años) se integra mediante sistemas de información geográfica y modelos de inteligencia generativa para agilizar la toma de decisiones semanales (00:48:18). Para la medición de madera al borde del camino, se emplean teléfonos inteligentes con modelos de aprendizaje profundo y sensores LiDAR en dispositivos Apple (iPhone y iPad) para realizar estimaciones de volumen en 3D y realidad aumentada (00:50:34).
+
+Control de calidad en la madera y tecnología LiDAR en drones: `Santiago Ferrando` señaló el uso de redes neuronales y visión por computadora para detectar automáticamente grietas en eucaliptos y contaminación por corteza en camiones y cabezales de máquinas cortadoras (00:51:52). Para los inventarios forestales, se utilizan drones equipados con sensores LiDAR capaces de sobrevolar entre 3 000 y 4 000 hectáreas diarias para estimar el volumen, diámetro y altura promedio de los bosques (00:53:59).
+
+Percepción remota y detección temprana de incendios forestales: Se definió la percepción remota mediante satélites y drones para monitorear cultivos y detectar desastres como incendios a gran escala (00:55:00). En este ámbito, `Santiago Ferrando` destacó a la empresa argentina "Satellites on Fire", fundada por conocidos del expositor, la cual utiliza herramientas satelitales para calcular el riesgo de incendios, dimensionar áreas quemadas y detectar focos ígneos con un promedio de 35 minutos de anticipación respecto al algoritmo NASA Firms, además de monitorear la deforestación ilegal (00:56:04).
+
+Implementación de agentes de inteligencia artificial en la gestión forestal: Para finalizar, `Santiago Ferrando` mencionó la transición hacia el uso de agentes de inteligencia artificial que operan permanentemente para asistir a las personas trabajadoras del sector en tareas complejas, como la generación automatizada de perfiles de rodales forestales a partir de datos en pie y cortados (00:58:41).
+
+Automatización y Transición hacia la Forestación 5.0: Santiago Ferrando expone que la automatización en el sector forestal ya se encuentra integrada en los procesos mediante agentes que validan reportes semanales de operaciones y alertan sobre retrasos al personal en campo a través de plataformas como Telegram o WhatsApp (00:59:56). Se contrasta la forestación 4.0, centrada en conectar máquinas, con la forestación 5.0, que logra integrar datos, decisiones, personas e inteligencia artificial. El consenso general es que el desafío actual consiste en transformar los datos en mejores y más rápidas decisiones operativas (01:01:08).
+
+Cambio de Mentalidad y Prototipado Rápido: Santiago Ferrando explica que pensar distinto implica aprovechar las herramientas actuales para desarrollar en pocas horas (por ejemplo, en un estimado de 10 horas) soluciones personalizadas que antes requerían múltiples recursos o se consideraban inviables (01:03:42). Se destaca el uso de modelos liberados por Meta aplicados al análisis de rodales forestales sin requerir casos de uso previos (01:04:51). lse posgrados consulta al estudiantado sobre cómo perciben este cambio radical en sus enfoques académicos (01:02:24) (01:05:54).
+
+Impacto de la Aceleración Tecnológica en las Tesis: Gabriel Quiroga comparte que el desarrollo de la tesis se ha demorado debido a la alta velocidad con la que se publican nuevos artículos académicos con contenidos similares, lo que exige una revisión constante de la bibliografía. lse posgrados reflexiona sobre la necesidad de que las ingenierías adapten su mentalidad ante este ritmo acelerado de transformación tecnológica (01:07:06).
+
+Operatividad y Uso de Kits de Desarrollo en Drones de Carga: Gabriel Quiroga pregunta sobre la autonomía de los drones de carga de 100 kg, a lo que Santiago Ferrando aclara que la operación de vuelo es completamente autónoma, aunque la recarga de productos como fertilizantes o agua sigue requiriendo intervención humana (01:08:23). Santiago Ferrando añade que las empresas están facilitando kits de desarrollo de software (SDK) para que programadores integren aplicaciones específicas en su tecnología, a pesar de los riesgos inherentes al manejo de equipos pesados (01:10:06), mencionando además tendencias futuras como drones operando sin sistemas de posicionamiento global (GPS) como ocurre en Rusia (01:11:10).
+
+Estrategia entre Modelos Propios y del Mercado: Rodrigo Hernández consulta si resulta más rentable entrenar modelos propios o consumir las opciones disponibles en el mercado (01:11:10). Santiago Ferrando detalla que ambos mundos conviven: se continúan entrenando modelos de aprendizaje profundo y visión por computadora con datos de clientes para resolver problemas específicos (como enfermedades en viveros), mientras que la inteligencia artificial generativa se emplea para soluciones puntuales, a pesar de las limitaciones de control sobre los modelos masivos provistos por terceros (01:12:44).
+
+Gestión de Presentaciones y Trabajos Estudiantiles: lse posgrados solicita a Santiago Ferrando la nueva presentación para compartirla por correo electrónico y recuerda al estudiantado que deben cargar sus trabajos a través de un formulario específico (01:13:56). Se informa que el docente Martín se encuentra disponible para brindar asistencia rápida a quienes lo necesiten respecto a las entregas (01:15:23).
+
+
+Revisa las notas de Gemini para asegurarte de que sean precisas. Obtén sugerencias y descubre cómo Gemini toma notas
+Cómo es la calidad de estas notas específicas? Responde una breve encuesta para darnos tu opinión; por ejemplo, cuán útiles te resultaron las notas.
