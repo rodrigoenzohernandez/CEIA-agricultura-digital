@@ -1,0 +1,1019 @@
+nov 17, 2026
+Agricultura Digital (5/8) - a255b26 - Transcripción
+00:00:01
+
+lse posgrados: Yeah.
+Gabriel Quiroga: Buenas tardes.
+lse posgrados: Hola, ¿cómo están?
+Carlos Villalobos: No,
+Gabriel Quiroga: Bien,
+lse posgrados: Bien, todo bien.
+Gabriel Quiroga: todo bien.
+lse posgrados: Qué bueno. Están acá porque a ver, quiero ver si están algunos de los que me escribieron por mail que les tuve que dar permiso para editar el forms, que no sé por qué estaba ese, digamos, ese impedimento. Ese Forms lo hizo Ari. Y y bueno, quiero saber si pudieron. Me parece que no están. A ver, voy a chequear.
+Gabriel Quiroga: Sí,
+lse posgrados: Los demás pudieron.
+Gabriel Quiroga: yo solicité acceso.
+lse posgrados: Ah,
+Gabriel Quiroga: No,
+lse posgrados: y pudist Ah,
+Gabriel Quiroga: no te no te escribí,
+lse posgrados: Gabriel,
+Gabriel Quiroga: pero solicité acceso y ahora sí puedo ingresar.
+lse posgrados: pudiste. Ah, okay. Se ve que entonces a cada uno que entre voy a tener que hacer eso. Genial, funcionó. Era lo que quería saber. Bueno, mientras esperamos que entren de a poco les cuento que hoy tenemos la clase con otra persona de INIA, de allá de Uruguay, de extensivos anuales y va a venir también un expositor que está haciendo algo acá que está rebueno e, así que va a estar buena la clase.
+
+
+00:02:05
+
+lse posgrados: A ver, ahí está. Hola, Sebas. Bienvenido.
+Sebastian Mazzilli: Hola, ¿cómo andan?
+lse posgrados: ¿Todo bien?
+Sebastian Mazzilli: ¿Me escuchan?
+lse posgrados: Sí, perfecto. Les estaba contando a todos de que iba tu clase y que íbamos a tener a Pedro con una propuesta reinteresante que me fue contando y lo fui este viendo,
+Sebastian Mazzilli: A ver,
+lse posgrados: así que Sí.
+Sebastian Mazzilli: ¿me escuchan ahí?
+lse posgrados: ¿Vos me escuchás? Sí. Perfecto. Bueno, que les contaba de tu clase y de lo que va a traer Pedro. ¿Ahí me escuchas?
+Sebastian Mazzilli: Bien, ahí yo lo debería escucharlo. ¿Me pueden hablar?
+lse posgrados: Hola, ¿escuchas?
+Sebastian Mazzilli: Sí,
+lse posgrados: Genial.
+Sebastian Mazzilli: perfecto.
+lse posgrados: Bueno, ahora sí,
+Sebastian Mazzilli: ¿Dónde?
+lse posgrados: todo bien, todo bien, todo bien. Estoy esperando a ver que entren un par más y les voy pasando el examen. Somos siete.
+Tomas Moretti: M.
+lse posgrados: A ver quién falta.
+Gonzalo Cuervo: Profe, todavía no mandan el test, ¿no?
+lse posgrados: ¿Cuál? El el examen lo iba a pasar ahora el examen de la clase pasada.
+
+
+00:04:14
+
+Gonzalo Cuervo: Ah, perfecto, perfecto.
+lse posgrados: Ah, eso sí.
+Gonzalo Cuervo: No, como estaban esperando,
+lse posgrados: Ahí ahí lo estoy.
+Gonzalo Cuervo: no sabía si estaban esperando. Gracias.
+lse posgrados: Ahí se los mandé. Sí, Gabriel.
+Gabriel Quiroga: E estoy revisando el form que hablábamos recién y tengo acceso de
+lse posgrados: Sí,
+Gabriel Quiroga: edición también. Solo comentarte eso por las dudas.
+lse posgrados: genial. Genial. Entonces, si quieren ir subiendo porque Martín está reatento y contesta rápido,
+Gabriel Quiroga: No, pero digo que puedo,
+lse posgrados: así que sí,
+Gabriel Quiroga: o sea, puedo agregar preguntas, puedo hacer todo eso en el foro,
+lse posgrados: todo, todo, todo, todo, todo, todo. es super abierto,
+Gabriel Quiroga: no no me refiero a eso,
+lse posgrados: así que todo aquí.
+Gabriel Quiroga: me refiero a que puedo modificarlo, o sea, si quiero puedo hacer que pida el correo, cambiar el nombre, todo eso en el formulario.
+Sebastian Mazzilli: Ok.
+lse posgrados: Ah, entonces no les tendría que haber dejado eso. Bueno, no importa, no lo cambien, no lo cambien, pero no sé por qué cuando lo hizo Ari, porque esta clase la daba Ariel y la dejó de dar y me la pasó a mí.
+
+
+00:05:30
+
+lse posgrados: Entonces, hay cosas que quedan de él. Yo no lo hice y no sé qué que habrá que cambiar para que la edición sea solo mío, pero que ustedes puedan acceder. No entendía por qué no podían acceder, pero no importa. Mientras no lo toquen, porfa, no lo toquen porque lo hizo él. Eh, ustedes suban nada más los eh los archivos. Bueno, ahí les mandé el examen. Mientras lo voy abriendo. He. Bueno, hay cinco.
+Sebastian Mazzilli: Hay alguien está pidiendo el formulario de vuelta,
+lse posgrados: Sí.
+Sebastian Mazzilli: perdón.
+lse posgrados: Ah, no lo vi. Ahí voy. Bueno, esperamos a Rodrigo para ir viendo las respuestas. Bueno, ahí comparto para que vayan viendo y en las respuestas hay algunas dudas, así que como Siempre van a ir contestando ustedes. Tenemos acá esta segunda que no entiendo por qué me sale e verde, que acá me da eh como duda porque en general las que no son correctas eh ven que salen como en gris. Eso no sé qué qué está pasando acá.
+
+
+00:12:28
+
+lse posgrados: E pero bueno, tal vez nos puedes ayudar vos, Sebastián. El flujo de datos forestales es diario o anual.
+Sebastian Mazzilli: Eh, pueden ser los dos, me parece. No, no, no sé a qué se cómo digo en la clase,
+lse posgrados: Ah,
+Sebastian Mazzilli: porque definitiva
+lse posgrados: okay. Tal vez, tal vez sí, porque al estar en verde tal vez es así la respuesta. Eh, yo creo que sí.
+Sebastian Mazzilli: y y mensual podría mensual también podría ser porque tien distintas escala de de trabajo.
+lse posgrados: Buenísimo.
+Sebastian Mazzilli: Eh,
+lse posgrados: Entonces, por eso s
+Sebastian Mazzilli: la la cuando están cosechando es diario. Este, el reporte de crecimiento es anual o mensual, no sé,
+lse posgrados: bien.
+Sebastian Mazzilli: no sé cómo encargó la clase del docente,
+lse posgrados: Perfecto.
+Sebastian Mazzilli: pero todo podría ser.
+lse posgrados: Sí, igual igual este al Sí,
+Sebastian Mazzilli: te la te la contó como buena, ¿viste que respuestas correctas buenas
+lse posgrados: sí, sí. Por eso sí, sí, esta es la que tiene una duda. El sector forestal es altamente tecnificado y adopta tecnologías de otros rubros, verdadero y falso.
+
+
+00:13:33
+
+lse posgrados: ¿Quién se acuerda porque e el otro día Santiago dijo esto que era verdadero, que adopta tecnología de otros rugos? ¿Qué nos quiere contar? A ver, ¿querés contar? Rosales. Sí, sí.
+Francisco Facchini Strohmayer: Como lo que recuerdo que había dicho es que habían tomado prácticas de los rosales que para detección de alguna, no me acuerdo si era una plaga y a partir de ahí la utilizó en su plantación y le funcionó. Era así o no por ahí no me acuerdo bien, pero tomaba prácticas de una plantación diferente y las trasladaba a la suya, ¿no? O sea, en este caso, a la cicultura. M.
+lse posgrados: Sí. Bueno, y la última va bien, así que tenemos teníamos esa duda, así que dejo de compartir y ahora sí les voy a pasar la terminología de la clase de hoy para para que Sebastián vea cómo vienen y también para ustedes verlo. Así que ahí también voy a poner para compartir. Bueno, ahí contestaron cinco. ¿Alguien más? Así lo compartimos.
+
+
+00:16:04
+
+lse posgrados: Seis. Ahora, bueno, comparto así vamos arrancando la clase. Bueno, así está quedando. Ay, como bastantes parejos los los primeros. Bueno, sí, en azul, naranja, no estoy seguro, no en el más el anaranjado amarillo, Sebas, para que veas cómo vienen de de algunos conocimientos de estas de esta terminología que vos mandaste. Bueno, ahí alguien más se sumó y varió un toquecito, pero bueno, se está viendo así.
+Sebastian Mazzilli: Bien.
+lse posgrados: Bueno, dejo de compartir. Gracias. Y entonces, e, Sebas, presentate vos. O sea, yo les conté un poquito antes de que entraras, pero nada, el título nada más que venías a darles hoy. Así que cuando quieras puedes arrancar y como siempre, por favor, interrumpan directamente abriendo el micrófono. Preguntas, inquietudes, comentarios, como siempre. Sí.
+Sebastian Mazzilli: Bueno, impecable. Eh, les voy a hablar hoy de de cultivos agrícolas extensivos. Este, seguramente lo que le viene a la cabeza la soja. Bueno, son esos cultivos que se siembran una vez y se cosechan el mismo año.
+
+
+00:17:49
+
+Sebastian Mazzilli: Me interrumpen todas las veces que quieran. ¿Y cuánto tiempo? ¿A qué hora debería terminar Lola para yo regular la velocidad? Porque yo me pongo a hablar y me excedo.
+lse posgrados: En general, no, una hora después hay 10 minutos de un recreo hasta que venga Pedro,
+Sebastian Mazzilli: la empresa.
+lse posgrados: pero si te excedes 10, no pasa nada.
+Sebastian Mazzilli: Tratamos,
+lse posgrados: A ver si es interes siempre si es interesante y les
+Sebastian Mazzilli: tratamos. Bueno, de vuelta si hay pregunta.
+lse posgrados: va a a sumar. Está buenísimo. Una cosa que te pase media hora,
+Sebastian Mazzilli: No,
+lse posgrados: una pero 10 minutos más nada.
+Sebastian Mazzilli: tranqui, no pasares. Bueno,
+lse posgrados: M.
+Sebastian Mazzilli: entonces vamos a hablar de cultivo agrícola. Voy a tratar de algunos conceptos básicos para que puedan entender. Me me cortan si es muy lo reclaro. Podemos seguir adelante. Vi que algunos tenían algunos conceptos claros. Le algo del contexto global y regional. Estos cultivos extensivos son mayormente para exportación.
+
+
+00:18:42
+
+Sebastian Mazzilli: Argentina no tanto, pero la mayoría de los países que no son argentinos, Brasil exportan gran parte de su producción y y aún países grandes como Argentina y Brasil, 50% se exportaban la mayoría. Entonces depende mucho de lo que pasa en el mundo, cómo se mueven. Eso tiene desventaja. También son rubros muy intensos y muy conectados. Les voy a contar algunos principales cultivos de qué se tratan porque seguramente han escuchado hablar, pero después cuando tienen que generar herramientas está bueno saber de cuáles son las limitantes o para qué se producen. Algunos problemas y desafíos que enfrenta a este sector. Este muchas cosas salen en el diario. A ver por qué por qué ocurren. No existen más los diarios. las noticias, en las redes, este, de nota la edad, le voy a hablar algo de transiciones y sostenibilidad, que es como el momento que estamos ahora es toda la vida o todo todo el tiempo tratamos de tener este sistemas sostenibles, pero hoy tiene valor ser sostenible este económico y bueno, terminar con algo de innovación y tecnología que se está usando en el sector para después con la presentación de la empresa poder empezar a unir alguna alguna de las partes.
+
+
+00:19:50
+
+Sebastian Mazzilli: Usted han visto distintos cultivos. Los cultivos pueden tener distintas definiciones. Cuando hablamos de cultivos extensivos mira ahí, yo le puse una foto de de un sistema agrícola bien diverso. Lo que está en verde más oscuro es trigo. Esto que está más clarito acá. Ven mi mouse a ver si lo logro ver. Opción de puntero.
+lse posgrados: Sí, sí,
+Sebastian Mazzilli: Bueno,
+lse posgrados: sí.
+Sebastian Mazzilli: acá lo esto es trigo.
+lse posgrados: Se ve el
+Sebastian Mazzilli: Esto es cebada. No tienen forma de saberlo ustedes. Yo porque sé que viene en esa foto. Ya me puedo equivocar. Acá se está por sembrar maíz. Es su cultiva. Ahí no hay nada. Está sembrando maíz. Y acá esto amarillo es colo. Es un sistema agrícola extensivo que es muy diverso y tiene muchos cultivos. Eso es Uruguay y Argentina seguramente tengan menos parches de cultivo. Las zonas agrícolas más tienen menos diversidad de cultivo. Eh, bueno, pero es un tema más bien este político de las decisiones que ha tomado Argentina que que que agronómica.
+
+
+00:20:38
+
+Sebastian Mazzilli: Entonces, cultivo es un conjunto de plantas para este sistema de la misma especie genotipo, o sea, todas las plantas tienden a ser muy parecidas o iguales. Este, y que lo plantamos por plata, es un beneficio económico, no lo plantamos por otra cosa que por que no tenga un beneficio económico. Suena feo, suena duro, pero es la realidad. Y bueno, los que estudiamos las plantas, les llamamos, estudiamos la ecofisiología, que bueno, ¿cómo hacemos? Tenemos que est entender cómo estos cultivos funcionan y pueden rendir más en la interacción entre el ambiente, el cultivo y el cultivar que estoy sembrando y las intervenciones humanas. ¿Cómo hacemos para que esa intervención humana que es fundamental en estos cultivos tenga tenga sentido? Ustedes vienen de hablar de temas forestales. Acá plantas un árbol y estás 10 años para cosecharlo, 8 años en el mejor de los casos. Esto hay meses, hay que renovar el cultivo, entonces tiene tiene una dinámica un poquito más rápida y los errores lo voy viendo de forma casi casi semestral. No se hace solo un cultivo, se rotan cultivos y entonces la rotación del cultivo es la alternancia temporal en una misma parcela, lote, unidad manejo, chakra, según el país es como se le diga.
+
+
+00:21:43
+
+Sebastian Mazzilli: En Argentina es lote, entonces tengo un año soja, en el invierno siguiente tengo colza. Después hago maíz, maíz y después acá en este caso es cultivo de cobertura de de avena y después volver. Eso es una secuencia de cultivo, una rotación de cultivo. Secuencia y rotación es semántico, pero bueno, cuando es rotación es que voy es que cuando tengo un sistema que está predeterminado. Yo sé que después de uno va a otro, ya lo tengo muy ordenado. Entonces, algunos productores van a ver que tienen rotación de cultivo. Yo hago este cultivo después de este porque tengo determinados beneficios. está pensada esa esa rotación. La mayoría de los productores más que nada en, bueno, muchas zonas de nuestro país o nuestro geográfico más regional hacemos secuencia cultivo. tenemos un orden de cultivo, pero no está tan ordenado de que va después de qué, porque la tema económico y político hace que se genere otras variaciones, pero idealmente un buen sistema tendría que tener rotación de cultivos que están, hago distintos cultivos, pero ordenado con una lógica agronómica que que los que explica y bueno, yo le dije que acá hacemos un cultivo que no se cosecha.
+
+
+00:22:49
+
+Sebastian Mazzilli: Hay determinados cultivos que hace en algunos años aparecen, han tenido distintos nombres. El nombre más frecuente últimamente es un cultivo de servicio que conocimos un cultivo, pero que no lo voy a cosechar, me va a dar un servicio al sistema, o sea, no no me mejora la no me da plata, o sea, tener un un gasto en ese año, pero por ejemplo me va a fijar nitrógeno el ambiente, me va a descompactar el suelo, me va a generar cobertura. Hay distintos servicios que puedan dar. Acá les dejo si quieren después entrar a un a un este a un lugar que que que está un poquito más explicado de forma bastante sencilla, distintos servicios que yo le puedo pedir a los sistemas y eso es una mirada ecológica que estamos teniendo de los sistemas. Bueno, no solo siembro cultivo, sino que puedo sembrar algún cultivo que me deje algún servicio, además del servicio del grano que me genera una carencia de forma directa. Después todos los inviernos podemos tener cultivos, pero los cultivos de verano, vieron que yo siempre cultivos en otoño, que se cosechan la primavera, verano, ahora estoy se están cosechando los cultivos de invierno y después y en el verano que en realidad es en la primavera verano, se llama los cultivos de verano.
+
+
+00:23:53
+
+Sebastian Mazzilli: Los cultivos verano lo podemos separar en dos tipos de cultivos. los de primera, que no es porque sean mejores, pero que se siembran sobre un antes no hubo un cultivo de invierno, entonces de primera porque yo elijo cuándo sembrarlo, no tengo que esperar que se coseche el cultivo de invierno para sembrar el cultivo de verano. Entonces, le decimos de primero. Esto no necesariamente que rinda más ni nada, simplemente esa definición que no hubo un cultivo de grano anterior. Cultivo de segunda son lo contrario. Es cuando yo lo puedo sembrar después que coseché el cultivo de invierno. Eso le limita el rango la ventana de fecha de siembra, porque yo no decido solo cuándo sembrarlo, sino la siembra es cuando coseché la anterior. Es verdad que yo puedo diseñar toda mi estrategia, pero conceptualmente se diferencia y tienen manejos un poco distintos y cuando uno empieza a mirar con satélites, las diferencias son bien distintas porque acá cuando s un cultivo de soja sobre el suelo negro o suelo este sin cultivo anterior está negro visualmente desde el espacio desde desde un dron se ve distinto.
+
+
+00:24:51
+
+Sebastian Mazzilli: Cuando un cultivo de de un cultivo de invierno, la imagen ya es distinta, entonces genera desafíos diferentes computacionales, más que nada a nivel im. Esto es un cultivo de segunda, por ejemplo, es un cultivo de maíz. ¿Vieron la silerita, el maíz? Ah, que da el chocle, pues lo vamos a ver sembrado después de la cción cultivo de trigo. ¿Vieron que está este hay rastrojo ahí? Ahí hay paja. El cultivo anterior. Este es otro cultivo de segunda de soja sembrando sembrado arriba de un rastrojo o sea, hay un rastrojo, un cultivo que se cosechó y después va el cultivo, el cultivo siguiente. Y acá no le mostré la foto. El cultivo primero hasta el suelo, no hay nada abajo. No necesariamente tiene que estar negro el suelo, no pueden haber un cultivo de servicio, pero era simplemente para marcar ese contraste que normalmente queremos queremos lograr. Eh, yo le decía que el contexto regional y global es super importante. Han escuchado en la radio, en la tele, no sé que escuchó con la radio de nota me han escuchado las redes que hay un acuerdo Mercosur, Unión Europea.
+
+
+00:25:52
+
+Sebastian Mazzilli: Entonces, eso está impactando bastante en la agricultura de la región nuestra. Eh, más que nada todos los productos que exportamos. En la medida que exportamos a la Unión Europea o países europeos, tenemos que tener mucho más cuidados ambientales que si exportamos a China o si o si lo consumimos localmente, a menos que sea un producto premium que algún consumidor pueda tener. Pero yo quiero exportar soja a Europa que tiene mejor precio y me van a pedir que venga un área que no se defore este, bueno, que tenga una cantidad de condiciones que no todos los países, no todas las zonas pueden cubrir. Eso eso ha cambiado bastante la dinámica y la transición más ecológica se un poco más rápido. Este y ahí los países han tomado distintos que quiero o no vendo esos mercados porque a veces también piden cosas que son difíciles de cumplir o bueno, cuestionables hasta hasta éticamente, pero bueno, es lo que ocurre, está genial. Después la otra es el cambio climático. Es verdad que todos nuestros países están, podemos discutir la intensidad, pero hay cambio climático.
+
+
+00:26:48
+
+Sebastian Mazzilli: Hay un cambio climático importante. Eso genera más que nada, nos está generando a la agricultura eh eventos extremos mucho más grandes. O sea, sequía subo siempre eh exceso de aguo, siempre inundaciones siempre hubieron. Lo que pasa es que la frecuencia y la intensidad tienden a ser mayor y eso genera impactos importantes en en los sistemas este agrícolas. Eh, bueno, esto es un trabajito ya tiene un par de años o un año y pico que bueno que muestra que en realidad se viene acelerando más en la medida que tomamos algunas medidas para contrarrestar alguna contaminación. Por ejemplo, en China, un trabajo que dice que en China en realidad al bajar la cantidad de contaminación de humo, de de de contaminación directa que afectaba la población, en realidad dejamos libre mucho más radiación, entonces se pudo haber acelerado el cambio climático. Sin entrar en los detalles, es algo que afecta los sistemas y todo lo que podamos hacer para predecir o para medir el impacto, este, está bueno, hay herramientas y después hay una percepción social eh de la agricultura. Nosotros la agricultura enfrenta este problemas importantes para que es cuestionada.
+
+
+00:27:54
+
+Sebastian Mazzilli: Este, yo no sé de dónde viene, bueno, yo vengo del rubro agrícola y todos los fines de semana pierdo, todos los fines de semana pierdo la discusión con los ravioles del domingo, porque en definitiva este grifoato, contaminación, deforestación, hay muchas aspectos que uno si mira la información que uno puede hacer rápidamente cuestionan el modelo agrícola de cómo de cómo este ha impactado en en bueno, en la vida de una cantidad de personas, ¿ya? Entonces eso, ay, perdón, atrás, eso genera realmente hoy este cuestionamientos, cambios que hacen que cualquier cosa que yo puedo utilizar eh de manejo, de inteligencia artificial, de mejor uso de los de los de los de los este agroquímicos que tengo que utilizar o de los de las prácticas de manejo, va a redundar no solo en más productividad, como yo le decía antes, sino mejorar la percepción social y realmente disminuir el impacto. Es como dos cosas. Tengo que disminuir el impacto, pero a su vez eh mostrar que están haciendo las cosas de Juan. Después normalmente se llama discusiones acá porque no es fácil transmitir esto porque todos escuchamos cosas distintas frente a las mismas noticias o frente a la misma las mismas cosas.
+
+
+00:29:05
+
+Sebastian Mazzilli: Después este la otra cosa tenemos países, yo comparo siempre Uruguay y Argentina porque somos los más cerca, los más parecidos. Los sistemas agrícolas de Uruguay y Argentina se parecen bastante. Ya cuando vamos a Brasil o Paraguay son sistemas bastante distintos porque son más tropicales, tienen una dinámica bien distinta por el propio clima. Inclusive Paraguay nos parecemos en la forma que se hace el agronegocio, pero los sistemas agrícolas son mucho más parecidos en en estas latitudes de Argentina. Es verdad que Argentina tiene una agricultura más tropical al norte, pero la mayor área, la área núcleo es nos parecemos bastante entre Uruguay y Argentina. Entonces, bueno, tenemos sistemas bien diferentes. Eh, ustedes impactan en el mundo con la producción, este, y eso es super importante. y tienen algún problema con los derechos de exportación que hacen que la dinámica agrícola de ustedes de Argentina haya no haya sido la misma que la que normalmente hub ocurrido sin esas las referen. presiones sobre estado presente. Eso ha cambiado mucho la dinámica agrícola y los países no hemos separado en la cantidad de cultivos que hace uno y otro eh aún con capacidades de Argentina de producir mucho más de lo que está produciendo.
+
+
+00:30:10
+
+Sebastian Mazzilli: O sea, que va a haber en algún momento, no me quiero meter en política porque claramente hubo un cambio que si se hacían cultivos o no se aplicaban más que nada que no se aplicaban tecnologías por por este tipo de de detalle que tenían. también tiene la ventaja que tienen mucha agroindustria que le permite mucho mercado interno y exportar productos de mayor complejidad que Uruguay eso no lo tiene. O sea, que somos países distintos. Después la otra cosa es que a pesar que Argentina es grande y que Uruguay es chico, en realidad después muchos de los precios que tomamos son de exportación. Eh, Argentina ustedes son el principal exportor mundial de aceite de soja. Eso es un cambio importante del mundo, pero no fija precio. El precio lo fija el exportador. Entonces, cualquier cosa que pase en el caso de Soja en China, en cómo la dinámica de Estados Unidos, China se van se va afectando, impactan el precio de la soja y termina impactando en el negocio de los agricultores. Entonces, cuando ustedes hablen con los agricultores van a ver que saben bastante de política internacional, están viendo los movimientos que están ocurriendo, porque eso tiene impacto en el precio directo de la soja, porque la referencia de precio que toma el mundo para soja es eh la bolsa de Chicago.
+
+
+00:31:15
+
+Sebastian Mazzilli: Entonces, siempre está estamos este rehenes, por más que Argentina sea un jugador importante en volumen, no termina negociando el precio y después cosas que no esperábamos. La guerra esta que nadie esperaba del Street Shor Mo generó cambios importantes en los fertilizantes. Casi toda la región importamos fertilizantes más que nada nitrogenados. Argentina puede cambiar eso. Se empieza a producir gas natural. Eh, básicamente el mucho el nitrógeno que se que se utiliza viene de una una fuente ya murea, necesita bastante energía para producirla y eso importamos importamos fertilizante. Entonces, hace poco, básicamente lo que se cortó es el tránsito fertilizante a esta región y bueno, generó un cambio importante, precio que hace que muchos cultivos se manejen con usted en Argentina dicen menos tecnología es lo fertilizo menos. los fertilizos cambia la dinámica de los cultivos y en el rendimiento que están esperando. Entonces, de repente te armado un esquema de alta productividad con el uso de imagen para decidir la fertilización y bueno, no se puede fertilizar porque lo habría pasado valer 400 de eso tiene limitantes en la adopción de tecnología eh porque hay algo mucho más grande que está ocurriendo en en el lugar.
+
+
+00:32:28
+
+Sebastian Mazzilli: Eh, esto ya lo ya lo comentabas recién, adelanté. Eh, después los cultivos que estamos sembrando, esto es es verdad que mezclo, cultivo verano invierno, pero la mitad del área de la región es soja. Soja es 47%. Esto lo actualicé ahora con Fa Stat en realidad del año pasado. 50% de los cultivos de la zona de soja. maíz ocupa un 23%, es una un jugador importante y los cultivos de invierno como trigo, cebada y colza que fueron muy importantes. Si uno mira 20 años para atrás, 25 años para atrás, el principal cultivo de la región era el trigo, ocupa un 20%. De vuelta, Argentina tiene para crecer mucho en esto. Seguramente en el mediano plazoamos un crecimiento de trigo, se va de colza más que nada de colza de todos los aceites. Pero hoy tenemos un un una región dominada por la soja y con un crecimiento en la esquinosa como el colza. 1% este es un cultivo bastante particular, tiene un crecimiento impresionante en el mundo, pero por temas que hoy conversamos, Uruguay es de las regiones que tiene más áreas, entonces es inexplicable que un país tan chiquito como Uruguay tenga 400,000 hectáreas de colza y Argentina no tenga mucha menos.
+
+
+00:33:39
+
+Sebastian Mazzilli: Creo que tenía 100,000 este año, pero bueno, es algo que va a crecer de forma importante. Van a ver los próximos años si andan en ruta, más lugares con esos colores amarillo porque claramente Argentina va a tomar este cultivo para producir biocombustible mayormente destinado a la exportación de de aceite.
+Francisco Facchini Strohmayer: Sí,
+Sebastian Mazzilli: ¿Alguien quería decir algo? Que vi un micrófono ahí que sonó.
+Francisco Facchini Strohmayer: sí, perdón. Te te te corto porque por ahí escribo no se lee, pero te quería hacer una pregunta. ¿Por qué entiendo que la colza está creciendo un montón por un tema de seguramente de de rendimiento en términos económicos, financieros, eh comparable, supongo, a no sé o por ahí es mejor que el resto por demás, o sea, en términos de la soja, del maíz, del trigo. Eh, pero ¿cuál es la demanda de la industria que hoy hay respecto de la colza que antes no había? acaba de decir aceite.
+Sebastian Mazzilli: Sí, igual mira la soja y el la colza no compite con la soja por espacio.
+
+
+00:34:33
+
+Sebastian Mazzilli: se siemra en invierno. Trigo, cebada y colza se siembran en invierno. O sea, que podría ser colza soja sin problema. Para no poder hacer colza todos los años ahí otra limitante. Pero el gran aumento de la demanda de aceite ha hecho por los problemas de la guerra, eso, pero la gran demanda es que muchos de los aceites, especialmente los no comestibles, están yendo para la aviación. para el 2030 lo la aviación, o sea, se pusieron de acuerdo en donde empezar a aumentar la proporción de aviones que vuelen con combustible este renovable y eso genera un impacto impresionante en la cadena de aceite. Entonces, ha hecho que aumente mucho los el precio del aceite, está en precios históricamente altos. Entonces, eso hace viable el aumento de la colza. Uruguay, ¿por qué empezó antes? Eh, ¿y por qué creció tanto la Colsa en Uruguay? porque logramos entrar a un mercado europeo consa para consumo, ¿no?, de biocombustible con un precio s super alto que Argentina no lo estaba consiguiendo porque, bueno, eso implica toda una cadena de suministro super prolija, eh ordenada y y que se pueda cuantificar primero el impacto ambiental que tiene y segundo que que pueda trazar.
+
+
+00:35:45
+
+Sebastian Mazzilli: trazabilidad que en un país como Argentina más grande, con bueno, algunos problemas no lo había logrado, pero pero claramente la colza está impulsada en la región por el aumento del precio de la SIT. Es algo que se espera que se sostenga eh por un periodo largo. O sea, que va a crecer por por aumento de precios y por demanda demanda mundial de aceites.
+Francisco Facchini Strohmayer: Eh,
+Sebastian Mazzilli: Ah, y con la colta van a venir el girasol está creciendo también la región. El girasol tiene otros problemas agronómicos, pero el girasol crece. Todo lo que son aceites es como es un lugar donde mirar en el mediano plazo porque va a haber demanda de tecnología ahí. Este código tecnología es de producción, pero también de demostrar que vos tenés una producción sostenible para que lo puedan utilizar, porque vos sos una site que contamina igual que el petróleo petróleo. Me explico, vos tenés que demostrar determinadas características que bueno que tiene bastante impacto. Muchas tecnologías de la tecnologías de seguimiento, de rastreo, de general, este que son tecnologías no agronómicas tienen mucho impacto en poder hacer esto un poquito más fácil.
+
+
+00:36:50
+
+Sebastian Mazzilli: Eh, acá les muestro algunos rendimientos de para que tengan idea de de de qué hablamos, cuánto rinde cultivo es trigo, por ejemplo. Van a ver que Chile, yo no hablo mucho de Chile porque tiene agricultura bien distinta, no es tan grande en términos de área, pero tiene rendimiento recontra bueno cultivo de invierno porque básicamente como está fresco tiene inviernos muy largos, el cultivo crece muchos meses, pero acá pueden ver, por ejemplo, Argentina tiene muchísimas mejores condiciones agroecológicas producir trigo que Brasil, ni que hablar y que nosotros Uruguay que es azul. Pero ha crecido mucho menos en rendimiento. Primero viene la variabilidad entre años, ¿no? De Uruguay comemos tanto. Un arroz argentino es mucho más estable, pero no ha crecido tanto porque el uso de insumos como factizantes es mucho más este hay como un atraso en el uso por todos estos problemas que escapan de la eronía, pero claramente eh tiene capacidad de duplicar la producción que actualmente tiene, o sea, los rendimientos medios argentinos. Eso va a tener un impacto en soja. Ya vemos que es un poco distinto como la soja depende menos los fertilizantes.
+
+
+00:37:48
+
+Sebastian Mazzilli: No me quiero entrar en detalle de fijas un nitrógeno solo del aire y usted tiene solos bastante buenos de de fósforo por no tenía hasta ahora. Mantiene rendimiento mucho más alto y menos de variables que nosotros. Primero porque tiene una zonas mucho más grandes de producción y porque tiene suelos mejores en las mayores zonas productivas. El caso de Colsa de vuelta Chile juega otro otra liga. Eh, bueno, parecido al caso de Trigo y creo que le puse el caso de Ca de maíz, eh, que bueno, acá Argentina va siempre arriba porque tiene más años de maíz, mayor trayectoria, pero Uruguay con menor condición, eh, igual se le viene pareciendo. Nosotros nos comemos estos años muy malos porque tenemos toda al ser chiquitos, cuando hay un año climáticamente malo, afecta casi todo el país. Ustedes tienen una distribución geográfica enorme. Claramente que un productor que estaba en la zona de la sequía y no pudo diversificar geográficamente te ha regalado, pero como país tiende a tener esa ventaja. ¿Me hacen alguna pregunta? La duda que tengan acá.
+
+
+00:38:48
+
+Sebastian Mazzilli: Le voy a contar algo de cada cultivo rápidamente para ver de qué se trata, porque todos seguramente han visto soja, han visto gran soja, no sé, han encontrado más de qué se trata el cultivo. No. es del este de Asia. Es un cultivo que no es originario de esta región. Eh, y bueno, más o menos esa es la zona de lo que hoy sería este China, gran parte de China. Bueno, más más que nada es es una zona impresionante. De ahí viene toda la variabilidad de soja. Los ciclos puede ser revariable entre 90 y es o 60 días dependiendo del grupo madurez. Hoy plantamos hojas de tamaño moderado, pero el cultivar naturalmente la especie puede tener cultivares enormes. De hecho, hay cultivares trabajamos con algunos cultivares de origen de China para uso consumo humano, que son plantas muy distintas a las que estamos acostumbrados a ver normalmente. Y creo que la lo que lo ha hecho tan efectiva es que fija su propio nitrógeno. Vamos a ver que los macronutrientes, eh, nitrógeno, fósforo, potasio, azufre son los macronutrientes esenciales para la vida, pero bueno, para las plantas también.
+
+
+00:39:51
+
+Sebastian Mazzilli: y eh el nitrógeno lo fija, se asocia con una bacteria que uno le coloca la bacteria, le inocula la bacteria de forma muy sencilla y fija el nitrógeno del aire. Entonces, no hay que fertilizarla con nitrógeno y eso le da la ventaja y le ha permitido crecer tanto tan rápido que uno se explica por qué las hojas fue tan efectivo. Bueno, el principal nutriente que hay que agregar la mayoría de cultivo, ella lo toma solo del aire. En el aire sobra nitrógeno. Lo que pasa es que no lo pueden no lo pueden tomar del aire, tienen que tomarlo de una forma diferente. Eh, bueno, ahí una figurita, ahí un ejemplo que forma esos esos nóos se llaman, que es el lugar donde la bacteria queda aislado de oxígeno y donde puede fijar fijar el nitrogeno. tiene puede tener distintas de flores, se usan para nosotros conocemos el uso como harina, aceite y harina propone una cantidad de de usos e y bueno, y para la industria cada vez tiene está más usada del punto de vista de la industria para uso sustituyo que sustituyen al petróleo.
+
+
+00:40:49
+
+Sebastian Mazzilli: Entonces, uno ve de repente una un auto y una parte de plástico tiene una proporción de aceite de soja. Por eso la demanda es tan grande porque buscamos este esa sustitución. Perdón que se me cruzaban acá las imágenes. Y bueno, la biotecnología, la gran responsable del crecimiento, tenemos hojas resistentes herbicidas. La más común era la resistente glifosatra, pero para resistente insectos a otros herbicidas que facilitan el manejo del cultivo. Este a gran escando. Hubo algo acá. Después el otro cultivo que le mostramos que ocupaba bastante área era el maíz. El maíz choclo. No sé tod han comido, no sé como dicen en Argentina, han comido este el maíz. El que se produce para producción animal es un poco distinto, un poco más duro, con distintas condiciones de almidón, no es el dulce para consumo humano, pero la planta es la misma, es un tema de qué variedad elegimo. Y esta es un mejoramiento genético, no hecho por los humanos recientes, sino por la historia desde los desde el desde el Norteamérica.
+
+
+00:41:47
+
+Sebastian Mazzilli: Bueno, este es el el padre del maíz que cosechamos que hoy casi no se puede sostener una planta sin la intervención humana. Este es el padre del país, mejoramientos genéticos, intrénesis, ¿no? Bueno, de alguna manera los indígenas locales empezaron a ver como esa planta con con un potencial y la fueron cambiando cambiando por selección y terminamos con el maíz actual que no se parece en nada a su planta origen. Esto está bueno porque esto no fue no fue con biotecnología, fue eligiendo, eligiendo, cruzando las plantas que empezaron a apareceranadas. Bueno, es del sur de México, es una graminia, entonces precisa mucho el nitrógeno. Eh, y bueno, este creo que creo que la cantidad de usas es importante. En la región estaba más que nada en Brasil ha subido mucho, mucho el etanol con Nueva Brasil que consumes de caña, pero gran parte también es de es de de maíz y Estados Unidos produce mucho biotanol, etanol del del cultivo de maíz. Y acá empiezan las consideraciones que a veces hablamos que bueno mucho cuando uno le calcula la huella de carbono a ese etanol y bueno, gasté la más o menos la misma cantidad de CO2 o CO2 equivalente produciendo un etanol de maíz que transformando petróleo.
+
+
+00:42:56
+
+Sebastian Mazzilli: O sea, que no estoy ahorrando CO2, pero bueno, se produce localmente, genera un movimiento de la economía. Bueno, cuando escuchan a Trump esos cambios en la medida va en esa línea. Bueno, el etanol, yo sé que ambientalmente no es la solución el etanol de maíz o el etanol de trigo, pero genera economía local y no estoy importando. Para que entiendan algunas esas discusiones que se dan, bueno, que lo más ambientalistas dicen, bueno, en realidad no estoy disminuciendo emisiones por más que use un producto natural porque el tractor anduvo, tuve que elaborear el sueldo, tuve que usar agroquimio, generé una cantidad de CO2 equivalente al que estoy ahorrando. no hay real, pero bueno. Y después, bueno, conocemos un maíz, pero hay muchísimos tipos de maíz. Han escuchado que hay, por ejemplo, México tiene prohibido los extranjos porque quiere preservar de forma importante toda la tradición en torno al maíz que existe. Perú tiene la misma.
+Francisco Facchini Strohmayer: Sebastián, ahí tengo una consulta. que existe alguna medición de lo que más allá de que ya que el impacto que genera la deriva de todos los de todos los digamos el no sé cualquier tipo de insecticida o como se diga herbicida o cualquier cosa que que le distribuyan a a la genética que ya está preparada para eso, pero por deriva básicamente estás limitando cualquier otra especie, no solamente la la propia del maíz.
+
+
+00:44:18
+
+Francisco Facchini Strohmayer: en este caso que estás mencionando,
+Sebastian Mazzilli: No.
+Francisco Facchini Strohmayer: sino cualquier otra, ¿no? O sea, decirnos ejemplo pasa con el vino, ¿viste? Que los la parte vitivinícula que está desarrollada en zonas donde hay agricultura, básicamente tiene una problemática importantísima de desarrollo o no. Bueno, sé, pregunto abierto. Super.
+Sebastian Mazzilli: Está bien, está buena la pregunta. Son dos temas distintos. Primero, una la deriva de agroquímico. Yo aplico y una mala práctica con viento termina afectando al vecino que no quería aplicarse a agroquímico. Eso existe. Creo que es un problema, se mejora mucho con eso. La reglamentación ayuda de Uruguay, por ejemplo, todas las aplicaciones tienen que tener el mosquito, tiene que tener un GPS y saber dónde está, aplica como que se va un camino a que ocurra cada vez menos, pero es un problemática. Los drones que aplican que han sido una solución para muchos sistemas, generan bastante problema de deriva porque no está todavía adaptado el sistema para aplicar, se está aprendiendo cómo hacerlo, viene mejorando mucho, pero eso por un lado, eso existe, no está cuantificado.
+
+
+00:45:18
+
+Sebastian Mazzilli: Yo no he visto un trabajo que lo cuantifique, pero existe, pero es un problema de de buenas prácticas, no es un problema del sistema, es un problema que se aplica mal. Aplicaste cuando hay viento, cuando había calor de inversión térmica. Pero término aplicar mucho calor, el producto no baja. El el calor hace que se termine yendo al cualquier lugar menos donde lo quisito aplicar. O sea, pero eso se conoce y se puede mejorar. Y después está la deriva génica, que es otra cosa que es yo no quiero sembrar un transgénico, pero el vecino los emblemes me vinieron los genes para acá volando y eso ocurre con algunas especies que se cruzan. Eso se estudia bastante qué transgénico capaz deja liberar o no. Considerando la deriva génica. ¿Cuánto se me escapan de esos genes para el ambiente? En caso de maíz es un problemón. Por eso los países que tienen variedades propias o visto variedad que que la cultura depende del maíz, como eh estoy seguro de Perú y de México, tienen prohibido el maíz transgénico para evitar que se les cruce sus maíces criollos o sus maíces eh particulares que se asocien a la cultura con genes que vos no querés que estén en estén disponibles porque se se cruzan por vientos.
+
+
+00:46:21
+
+Sebastian Mazzilli: Son como dos problemas distintos y que existen en la realidad. Hoy cada transgénico que se libera en la región estudia la deriva génica. Por eso van a ver que en la región está prohibido, por ejemplo, para colzas los transgénicos, porque tenemos muchas malezas que se cruzan con la colza. De repente yo coloco un gen de resistencia, un herbicida y se lo terminé transfiriendo una maleza que quiero matar. Entonces no están prohibidos, están prohibidos la mayoría de esos transgénicos de cola están presentes. ¿Se entiende? Entonces, como dos temas por alguna razón se apagó el micrófono. Se ve que está hablando mucho. Bueno, el trigo le estaba diciendo que es el cultivo de la región. Nuestra región aprendió, hizo agricultura haciendo trigo. Este, los problemas de mejoramiento de la región tienen 100 años, 110 años. O sea, como es el cultivo que nuestros abuelos, tatarabuelos, ustedes que son más jóvenes, hicieron. Era trigo, el cultivo, trigo y lino. Eran como los grandes cultivos de la región, ¿eh? Yeah.
+
+
+00:47:32
+
+Francisco Facchini Strohmayer: Pero,
+lse posgrados: No se te escucha.
+Francisco Facchini Strohmayer: pero la pregunta es dicho,
+Gabriel Quiroga: M.
+Francisco Facchini Strohmayer: Sebastián,
+lse posgrados: A ver,
+Francisco Facchini Strohmayer: aprovecho que si no se escucha.
+lse posgrados: ahí estás. Perdón. Sì.
+Francisco Facchini Strohmayer: Dicho de otra manera, Sebastián, la pregunta por ahí la hago diferente. ¿Existe alguna alguna o sea, por ejemplo, en Uruguay, que por ahí lo que más conocés, alguna región donde combine la producción extensiva agrícola con otro tipo de producción o no?
+Sebastian Mazzilli: Sí, sí, sí, sí, obvio. este existe Uruguay, de hecho, casi todo el sistema es este es agrícola ganadero. Conviven los rubros, conviven los rubros y este y es parte del del desafío. Se puede convivir este y no claro y hay problemas, no no está libre de problemas, pero no quiere decir que cuando entran las hojas se desaparece el resto. Este creo que ahí la reglamentación es la que va a permitir no los problemas, sino ordenar alguna de las cosas. Pero sí, eh, de hecho conviven, hay distintas tipos de producciones que están conviviendo, este, no te diría sin problemas, pero bueno, están las escuelas, están los centros poblados, hay una cantidad de gente que tiene que convivir con estos sistemas y de hecho se ocurre de vuelta, no libre de problemas, no libre de de que todos hacemos las cosas bien, pero bueno, es viable, es posible y este bueno, funciona.
+
+
+00:48:49
+
+Sebastian Mazzilli: Entonces, bueno, este, creo que hay muchos problemas que ocurren porque nuestra cultura, algo opinión personal, nuestra cultura es que no cumplimos mucho las normas y entonces terminamos generando esos problemas y se generan esa esas discusiones. Mira, el el la apicultura, que es un progreso son insectos que se mueren con un insecticid, o sea, tiene que convivir con los sistemas agrícolas. Hay una tensión continua, pero de a poco estamos logrando convivir, o sea, acá tanto pasan problemones, pero bueno, también convive la apicultura con los sistemas agrícolas y de hecho necesitamos la apicultura los sistemas agrícolas por la polinización y bueno, es más sensible que un que una colmena todas estas derivas este no hay de
+Francisco Facchini Strohmayer: Sí, en el girasol,
+Sebastian Mazzilli: vuelta en la cola,
+Francisco Facchini Strohmayer: por ejemplo. Yeah.
+Sebastian Mazzilli: en todos los cultivos que se que son este que son de de de cómo es de frecundación cruzada, necesitamos o las pasturas las pasturas Cuando querés producir semillas de una pastura o precisas, hay mismo en las soja hay trabajo.
+Francisco Facchini Strohmayer: Falta. Co?
+
+
+00:49:49
+
+Sebastian Mazzilli: Claro, mismo en la soja hay trabajo que muestra aumento la productividad cuando hay polinización. Entonces nadie está interesado en matar todo. A veces se hacen aplicaciones porque hay alguna plaga que no tenés un producto un plan para solo matar la plaga. Pero en definitiva, todos sabemos que hay ventaja de tener polinizadores. Te digo un ejemplo el más crítico que continuamente hay este dificultad para vivir porque convive en el mismo territorio y bueno, donde hay aplicaciones. Sé que hay hay ese hay esa posibilidad, pero bueno, e muchas veces requiere un trabajo cultural y de aprendizaje y de convivencia que no todos están dispuestos a asumir. Este, es más fácil decir que no se puede y bueno, está nos peleamos y en fin, creo creo que hay hay un camino y la respuesta sí, hoy ocurre y en Argentina también. Yo trabajé bastante en río y convive en rubos. Conviven rubros de vuelta, no libre de problemas, pero hay convivencia. Eh, ¿dónde voy? Les contaba el trigo. Bueno, que el trigo para producir harina.
+
+
+00:50:51
+
+Sebastian Mazzilli: Este, bueno, esto se lo dejo por si alguno más más que nada es este que le quede información si quieren después hac alguna algún un trabajo sobre estos cultivos que tengan por lo menos lo lo más simple donde buscar. Después la cebada. La cebada es un caso bien particular de la región. En el mundo la cebada se produce para hacer forraje para para el ganado. Se produce un tipo de cebada que tiene seis hileras o un tipo de cebada diferente. Acá en en la región casi toda la cebada que se produce es esta que tiene dos hileras. Vieron que es el tallito, por decirlo rápido, un grano a cada lado y esa cebada que tiene que tener todos los granos lo más parecidos posible porque lo hacemos para hacer malta, para hacer cerveza. Entonces es es un desafío hacer buena malta para hacer cerveza y toda la región produce ese mayormente ese tipo de cebada lo de Argentina que es producir no solo muchos kilos, sino granos de un tamaño grande lo más parecido entre sí para que germinen rápido, porque eso quiere decir que la malta que voy a producir tiene mejor facilidad y mejor calidad.
+
+
+00:51:48
+
+Sebastian Mazzilli: Cuando los gros son diferentes o tien mucha proteína, tiene ningún problema que esa cerveza negra cuando uno la abre se vuelca, no la cerveza negra, no cerveza, una cerveza común de mala calidad, vieron que es turbia o cuando la voy a abrir que se vuelca cerveza mala que tiene mucha proteína o que la malta no estuvo bien preparada. Entonces, hay mucho trabajo en la región de producir Malta de buena calidad y es un caso raro en el mundo de que producimos la mayor parte de la de la de la de la cebada que se produce para hacer cerveza. Este, bueno, que tiene algunos desafíos también el consumo, es un paréntesis, el consumo de cerveza mundial viene cayendo importante. Todos ustedes los jóvenes toman vino, trago, no sé qué toman, pero bueno, nos toman cerveza o estamos todos deportistas. Entonces la bueno, cuando uno se junta con la gente de la CEAD dice, "Bueno, en realidad cuando uno me proyecto a largo plazo, el área no tiene que no va a poder subir demasiado porque no hay quien consumo o hay que hacer otros productos a partir de este grano que soy muy bueno produciéndolo este en la región.
+
+
+00:52:50
+
+Sebastian Mazzilli: Y después están las colzas, que la más común la colza, pero hay varias van han escuchado seguramente hay colsa, carinata, camelina, es un lío, son es un tipo de cultivo con distintas especies que mayormente creciendo por esto que puse negrita, biocombustibles y combustible de avión sostenible, combustible SAF, van a van a escuchar, eh, y bueno, viene creciendo, pero básicamente impulsado por la demanda de biocombustibles, o sea, no hay en el mundo fuentes de cuando uno produce combustibles para avaliación tiene que demostrar que no compite con alimentos y que el producto no es un alimento. Entonces acá mucho esto de la col es alimento, pero la carinate y la camelina no sirven para comer, tienen ácidorú y comen, tienen cosas que hacen mal a la salud humana, entonces uno puede producirlo si al vendedor. En esto siempre hay un tema de de cómo vendemos el producto. Argentina tiene mucha área, por ejemplo, de invierno sin nada. Entonces ahí puede decir, bueno, yo no hacía nada en invierno, empie hacer carinata. Y esa carinata no compite con alimento. Pero bueno, también podríamos hacer trigo.
+
+
+00:53:54
+
+Sebastian Mazzilli: Siempre es como cada país arma su estrategia de ventas el exterior. Básicamente el cuento que hay que vender o por lo menos el cuento, ¿no? ¿Cómo se dice? La historia que hay que contar es que bueno, en definitiva no estamos yendo con alimentos este para que yo tenga un precio de chic otra cosa que seguramente han escuchado mucho, la siembra directa, capaz que no, no sé si escuchado, pero bueno, hay un concepto que está bueno que tengan. Esto fue un cambio importante en la agricultura. Antes para poder sembrar uno tenía que laburear el suelo, hacer matar las malezas de forma mecánica. Eh, y eso generaba cuando uno laborea el suelo, cuando lo lo cambia lugar, bueno, lo eso generaba que primero que quedaba el suelo todo descubierto y todo llovía mucho o había viento en alguna región argentina y se iba al suelo. El suelo más fuerte se meaba yendo por el viento o cuando llovía terminaba en el río, terminaba en el río de la plata. Entonces, bueno, ahí se me junto con el la capa más fértil de suelo que la capa de arriba.
+
+
+00:54:56
+
+Sebastian Mazzilli: Se me terminaba yendo nutrientes, se terminan yendo nutrientes, una cantidad de problemas importante que resolver. La semembleia directa vino a resolver estos problemas, trajo de la mano el mayor uso bicico, si no laboreo, ¿cómo mato las manas? Entonces ahí entró elosato, fue permitió crecer y tiene una cantidad de ventajas impresionantes y está super adoptada en la región. Entonces, bueno, cuando a veces se discute las la el glifosato, bueno, en realidad es un mal, es un problema usar tanto glifosato, pero el plan B es laborear, entonces como que no hay alternativas este tan claras para sustituir las cosas, porque no es que lo de antes era mejor, la erosión eólica y la erión hídrica que había en la región cuando solo se laboreaba era muy grande. Todos somos ustedes son muy chicos, nunca la vieron, pero bueno. Hay este puentes tapados, caminos cortados, o sea, todas cosas que antes pasaban de forma más frecuente y que es pérdida relevante. El suelo es es no es como no es un bien renovable. O sea, la tasa de generación de suelo tiene tiempos geológicos.
+
+
+00:55:58
+
+Sebastian Mazzilli: Necesito millones de años para generar un milímetro de suel y si se me va por una lluvia es un problema que yo no lo puedo recuperar después con una práctica, no puedo comprar suelo.
+Francisco Facchini Strohmayer: Era una fiesta para los pájaros.
+Sebastian Mazzilli: Entonces, bueno, también sí cuando uno laboreaba andaban ahí las gaviotitas las gaviotitas blancas
+Francisco Facchini Strohmayer: Claro, los pájaros como locos.
+Sebastian Mazzilli: así siguen estando, pero bueno, este también estamos generando una cantidad de comida que capaz que hacemos crecer la población de esos pajaritos que no necesitaban crecer
+Francisco Facchini Strohmayer: Claro,
+Sebastian Mazzilli: tanto.
+Francisco Facchini Strohmayer: demasiado, demasiado.
+Sebastian Mazzilli: Todo disturbio humano genera cambios, viste, que no que no sabes el sentido que van, así que está, pero está está bueno este esa apunta, viste, a mí me encanta laora tierra laada, es riquísimo,
+Francisco Facchini Strohmayer: Sí, sí, sí. Es hermoso.
+Sebastian Mazzilli: pero claramente es un impacto que bueno, es grande, ¿viste? el impacto cuando si hacemos eh 12 millones de hectáreas o 10 millones de hectáreas de agricultura en la región y hacemos todo laboreo y tenemos un problema y además después la operativa es complicado, el suelo está blandito, no puedo entrar con los tractores, eso es todo.
+
+
+00:56:56
+
+Francisco Facchini Strohmayer: la parte hídrica, ¿no?
+Sebastian Mazzilli: No.
+Francisco Facchini Strohmayer: la conservación de La parte, digamos,
+Sebastian Mazzilli: Además perdés agua,
+Francisco Facchini Strohmayer: es esa.
+Sebastian Mazzilli: se evapora mucho más agua de la que hay. De igual podes hacer más la siembra directa y el problema es igual, ¿no? Porque va a hac siembra directa y te solo pelado como parte en muchas regiones de Argentina y bueno, en definitiva ahí estás sembrando directo alo,
+Francisco Facchini Strohmayer: la cobertura. У.
+Sebastian Mazzilli: pero estás aplicando la tecnología de Cracta que es mucho más que la máquina. Pero bueno, el concepto es es lograr tener cultivos como esta foto, sembrando, naciendo entre cultivos que estuvieron sembrado antes. Ah, pero bueno, como yo le decía, los sistemas agrícolas, yo pensando en qué pueden resolver ustedes. Usted puede resolver una cantidad de problemas productivos, pero también puede resumir otros problemas que no son productivos, son ambientales y la integración producción ambiente. Entonces, yo separo siempre los problemas con los que le ocurre en el predio. Cuando uno va hablar con un farmer, con un productor, dice, "Bueno, ¿qué tengo?" Y el suelo se me degrada.
+
+
+00:57:48
+
+Sebastian Mazzilli: Bueno, antes era por la erosión, ahora porque produce un poquito menos. Tengo una cantidad de desbalance de nutrientes. Argentina porque no fertiliza mucho. Uruguay porque fertiliza mucho con alguno y se olvida de otro. El gran problema de hoy tenemos son las malezas resistentes. Tenemos una cantidad de malezas resistentes, algunas generadas por el propio sistema. Empezamos a aplicar mucho el mismo RBC, generamos una maleza horrible, después generamos otra, aplicamos otro y entonces tenemos maleza resistente a dos o tres no hay con qué matabas, pero algunas importamos muchas males amarant por ejemplo malezón problemón que tenemos lo importamos con costilladoras usadas. En algún momento se importaba conadora usada de Estados Unidos y acá en Uruguay importamos una amarantu que era venía con cinco o seis resistencias ya traíditas de Estados Unidos, o sea, que importamos un problema generó en otro sistema, lo trajimos prontito para acá este y después hay cruces entre Uruguay y Argentina. Eh, por ejemplo, ahora tenemos un problema de las hojas, la colza transgénica está prohibido en la región. Argentina tiene algunas hojas transgénicas que nadie las ve, pero existen por ahí.
+
+
+00:58:49
+
+Sebastian Mazzilli: Bu hace unos años de Uruguay que cuida mucho para exportar Europa importamos lotos de lotus lotes de lotus, perdón, se me una forrajera en sequía se abrió, se permitió importar lotos con eh menos estándar y tenía ese lotus que trajimos 1% de una maleza no reconocida, bueno, la dejaban entrar igual era todo cola, ¿no? Colsa transgénica. Metimos una cantidad de hectáreas de colza transgénica en Uruguay que se cruza con nuestra colza. Entonces, hay una cantidad de problemas de maleza que es incuantificable el daño y el problema que hacen y termina generando más aplicaciones de herbisía la que no estaba previsto por plagas y enfermedades que siempre comentamos que una cosa es ser un área de cultivo y ahora tenemos área de cultivo que arrancan en Paraguay y termina en el sur de Argentina en Bahía Blanca. Tenemos trigo todo el año. Entonces, las rollas, por ejemplo, que se mueven por viento tienen para seleccionarse resistencia. Arrancan en julio en Paraguay y terminan en diciembre en Bahía Blanca. Entonces como que el ciclo de resistencia tiende a ser mucho cuando tenemos un área de cultivo más grande y todo conectado.
+
+
+00:59:53
+
+Sebastian Mazzilli: El caso de los chicharritos, una una una plaga de de maíz, es verdad que puede ser el cambio climático, pero aumenta el área de maíz, se conecta todo el maíz de Uruguay, Argentina eh temporalmente. Entonces, la plaga va bajando, va subiendo en función de la época del año y al estar más tiempo presente nunca nunca se logra morir población en una población importante de la población. Entonces siempre genero mucho más rápida resistencia. Y después todas las cosas que hace unos años como Claro.
+Francisco Facchini Strohmayer: como si fuese como si fuese una tego como si fuese como si fuese una te hago
+Sebastian Mazzilli: Sí. Mir,
+Francisco Facchini Strohmayer: una consulta ahí. Ahí las aves son porque sé que hay aves migratorias, no sé si esto, perdón, una pregunta que se me vino así nada que ver, pero el AV traslada, ¿no?
+Sebastian Mazzilli: no. El problemón que tenemos con las aves son las palomas, pero esos son locales, o sea, las palomas de todo tipo se consume una proporción grande de la producción, pero son de son locales, ¿no? No son el problema de las migratorias.
+
+
+01:00:43
+
+Sebastian Mazzilli: Lo que migra, por ejemplo,
+Francisco Facchini Strohmayer: Ok. Yeah.
+Sebastian Mazzilli: la chicharrita de maíz es un insecto que era una plaga que estaba normalmente en el norte Brasil, en Argentina ustedes la tenían al norte en Paraguay y hace unos año llegó a Uruguay, llegó a Argentina y llegó al sur de Argentina. ¿Cuál es la hipótesis? Bueno, que primero acá un poquito más calor en toda la región, un poquito cambio climático, pero también es que se conecta al Antes había lugares que no había maíz, entonces las plagas no le daba la distancia de migración para conectarse y ahora empieza a encontrar comida en momento distinto del año, porque seguro el momento que siembran al norte del del continente es distinto que siembran al sur del continente, entonces empieza a tener comida todo el año y todos le vamos aplicando más o menos las mismos insecticidas para matarlo. Entonces va generando poblaciones superresistentes en la medida que pasa el tiempo.
+Francisco Facchini Strohmayer: Está buena. Yeah.
+Sebastian Mazzilli: Enrolla en otra hay una enfermedad que vuela por el viento, ocurre lo mismo.
+
+
+01:01:34
+
+Sebastian Mazzilli: O sea, bueno, terminan llegando al sur, es un lugar con menos ya la enfermedad superpotente porque pasó por de repente Uruguay hace las cosas bien o los productores entre ríos de Argentina hacen las cosas bien, pero el norte hizo cualquier cosa. No estoy diciendo que ocurra, pero bueno, se otro país, Paraguay, no sé, no reguló, no sé qué más, bueno, te llega la plaga pronta, ¿no? Porque en definitiva la mala práctica yo no la puedo, la frontera no es para las plagas. Así que eso también ocurre después salía fuera del predio que no importaban, pero empiezan a importar porque las emisiones g efecto invernadero y yo qué sé. Bueno, Argentina lo que haga con las emisiones cambia el mundo, lo que hace Uruguay no cambia nada. Nosotros podemos ser super malos, en realidad no vamos a afectar nada, pero como vendemos productos que muchas veces le nos calculan la huella, tengo que preocuparme un poquito más de cuál es la huella que generamos por el producto que estamos generando. Bueno, lo que hablamos, todo lo que sale del sistema. Antes se me escapaba un poquito nutriente, no pasa nada, se me escapa mucho y termina como la foto que le voy a mostrar.
+
+
+01:02:32
+
+Sebastian Mazzilli: Esto fue en Punta hace unos años quedó verde Punteleste. Sí, cianobacterias de toda la de toda la región terminaron por un año muy particular de lluvia y de temperatura. Entonces terminé afectando un rubro, pero tiene nada que ver, ¿viste? Terminé, imagínate ir a Punta Este, a nuestro balneario top de Uruguay, tenés el agua así, no está bueno para para nadie. Además, esos son tóxicas. Entonces, bueno, todas las cosas que antes se escapaban un poquito de cada sistema cuando suma una cantidad de hectá en la región genera un problema. La otra pérdida de diversidad. En la medida que cada vez los sistemas hacen lo mismo, a escala más grande, eh empiezan a pararse los conectores biológicos. Antes la la están más conectados las partes este pristinas cuando empiezan a perder. Entonces tengo que empezar a pensar los sistemas, cómo mantener esa conectividad, no ya en el PR, sino escala regional de cómo se conecta. una un ave o no sé o un un un algo de la fauna que necesita conectarse vos le ponés una cantidad de cultivos al medio, eso hace que se generen cambios que antes no lo miramos, pero ahora el comprador nos pide o la sociedad nos pide que lo protejamos y de alguna manera tenemos que dar respuesta a eso para poder seguir protegiendo.
+
+
+01:03:43
+
+Sebastian Mazzilli: Bueno, y después esos cambio suro del suelo.
+Francisco Facchini Strohmayer: Ahí una pregunta simple,
+Sebastian Mazzilli: Sí.
+Francisco Facchini Strohmayer: pero que me imagino, ¿no? O sea, siendo Argentina y Uruguay, países originadores para China, etcétera, cuando cuando salen los buques salen Argentina, cargan una determinada cantidad, ejemplo, el arroz y terminan cargando lo que le falta de la venta que han tenido en Uruguay, ¿no? Entonces ahí como que de alguna manera se mezcla todo. No sé bien cómo se maneja eso hoy.
+Sebastian Mazzilli: Bueno, es es al revés. Normalmente los buques cargan en Uruguay, terminan de cargar en Argentina porque tenemos siempre ho con el puerto y acá no entran los buques grandes y ahí es como hay como dos exportaciones distinta. Algunos es llenar bodegas, algunos portallan bodega, entonces sellan la bodega que está de Uruguay, entonces pueden vender y en algunos casos cuando que se hay exportadores que son multinacionales acá, entonces en realidad venden soja y y a veces la mezclan a propósito por un tema de calidad. Entonces cuando va a China China no paga estas cosas.
+
+
+01:04:39
+
+Sebastian Mazzilli: Lo que va China no no importa demasiado estas cosas, importan otras cosas,
+Francisco Facchini Strohmayer: Voyend Yeah.
+Sebastian Mazzilli: plagas plagas cuarentenarias, los chinos no quieren determinada plager terminada mal eso van por ese lado. Todo lo que tiene valor no va a China, va a Europa, va a Estados Unidos, eh va algunos países asiáticos terminan pagando. Entonces, en definitiva, son eh esa es una discusión. Vista, ¿a quién le queremos vender? También impacta cuánto primero el precio y cuánto y y y cuánto nos pide. Si querés más precio, todos estos problemas son más importantes. Entonces, bueno, este ahí va a depender cómo cada país se mueve, porque a veces son negociaciones a nivel de país para posicionarse en determinados mercados. El China es mucho, es mucho mercado conocido y precio no bueno. Y la preocupación de los chinos más que nada es de no llenar,
+Francisco Facchini Strohmayer: No.
+Sebastian Mazzilli: de no meterse una plaga y no y no meterse una m que no tiene. Bueno, eh acá les cuento algunas cosas, no quiero demorar más.
+
+
+01:05:37
+
+Sebastian Mazzilli: Bueno, esto por ejemplo para una estrategia que me pasó un un investigador, bueno, ¿cómo que hacer? Hay que aplicar muchas cosas. Entonces eso a veces puede esto que está calando son ensayos. Tengo que hacer un ensayo antes de sembrar para ver si el cultivo que a sembrar naso. Entonces empiezan a generar este problemas y ahí entrado los drones como la gran medida, la cantidad de drones que hay en la región es impresionante. Drones aplicadores permito aplicar, pero eso también genera un problema nuevo. Manejar la deriva en un mosquito, en un aplicador de antes, más o menos estaba manejada. Manejarla en un dron es totalmente distinto, generar problema. Bueno, acá son este estrategias de acá pasa lo que sale destrucción de malezas en la cosecha. empiezan a ver como distintas estrategias para trabajar y también el uso de drones para aplicación selectiva.
+Gabriel Quiroga: Te volviste a silenciar.
+Sebastian Mazzilli: Es algo que le pasa a mi Macan, perdón, que le decía que en verano hay solo maíz como en alternativa real de la soja. Eh, bueno, como que hay hay tenemos que buscar sistemas que tengan más diversidad cultivos, algo que siempre estamos buscando, pero muchas veces el mercado o la agronomía o algo falta para que eso termine desarrollando.
+
+
+01:06:56
+
+Sebastian Mazzilli: Otra cosa, cuando miramos más arriba que los cambios en el uso al suelo no son de Uruguay en Argentina, son regionales. Este trabajo también tiene algunos años, a veces todo lo que está en rojo es que en los últimos años se intensificó la agricultura. Miren lo que es esto, esta región, ¿no? El lugar donde había pastizales naturales, un poquito de agricultura terminando con mucha agricultura. Entonces, cuando uno mira a escala planetaria y el cambio es es gigante, ¿no? Este, así que bueno. Y acá en color verde es el lugar donde han habido cambios importantes en la diversidad de de los sistemas. Bueno, está si bien no aparecemos de forma tan importante, tenemos Argentina y algún lugar tiene lugares rojos, el lugar donde se ha perdido mucha diversidad, ha habido un impacto muy grande, no sé, sustituimos un bioma por agricultura o por otro otra cosa importante, así que son lugares donde se está dando cambios super importantes. Otra cosa que está pasando y yo le decía es que mucho la deción que vemos antes cuando había una una pérdida de rendimiento, una erosión de suelo era uno iba al campo y veía p la sangre acá cante no había hoy toda la como los sistemas son mejores, las pérdidas son mucho más difícil de medir entonces todo lo que uno pueda mejorar la medición eh con ayuda.
+
+
+01:08:10
+
+Sebastian Mazzilli: Esto un trabajo que hicimos hace algunos años muestra esto es la pérdida de rendimiento para hacer más la agricultura en el tiempo. productores que hacían mal la agricultura. Entces podían sacar después cuando arrancaban 7,000 kg de trigo, pero al año 10 sacaban 6,000 kg. Es un terrible rendimiento. La media nacional del trigo Uruguay es 4,000 kg. Entonces uno puede hacer las cosas mal y aún le va bien. Estaba perdiendo 1000 kg, pero sacaba 6,000. ¿Me explico? Entonces como que las pérdidas hoy eh como la tecnología mejora, muchas veces más caro la degradación ambiental que estoy teniendo. Este esto es algo también que mostramos cómo fuimos perdiendo eh así los suelos uruguayos. Bueno, la región está cada vez más ácidos, pero muy difícil ver eso porque alargamos de un valor de seis que está buenísimo y después de 10 años estábamos en 5 con8. Cagadón en término de cómo arreglar eso, pero todavía le falta bastante para llegar a que se yo vea el problema. Entonces, de vuelta muchas veces que es difícil ver el problema.
+
+
+01:09:04
+
+Sebastian Mazzilli: Eh, bueno, ustedes tienen bastante atrasada reglamentación en erosión. Esto es un manual que salió hace poco. Esto es la erosión que yo decía. Esto es una pérdida reversible. No hay como arreglar cuando pasa eso en un campo tiene arreglo este y tiene lugares muy erosionados. O sea, Uruguay también, pero de hecho está dando en Argentina esa pérdida de erosión. Y otra cosa que ocurre, está ocurriendo a ustedes, ya me di cuenta que es lo que da el apago el coso, ya me di cuenta, perdón. Es esto. Es un trabajo que se poquito. Todo lo que da para abajo es como vienen de balance de nutrientes, o sea, están perdiendo nutrientes casi todos los cultivos. Miren el eh los balances negativos que tienen distintos cultivos en los distintos cultivos del sistema. están perdiendo toneladas de nutriente, exportándolos a precio de de soja, de maíz o de algo y no hay una estrategia, una política tan grande en Argentina de refertilización y lo están haciendo porque tienen buenos niveles, pero eso de alguna manera en algunas zonas se empieza a acabar, tienen que empezar a fertilizar para mantener la productividad.
+
+
+01:10:01
+
+Sebastian Mazzilli: Lo que pasa es que salió de niveles tan altos. Está bien, estuvo bien un tiempo no hacerlo, pero eso va a cambiar la agricultura en el mediano plazo Argentina. Eso tiene una cantidad de desafíos tecnológicos que que resolver. Uruguay, Paraguay, no le pasó eso y sur de Brasil porque ya partíamos de sueldo, que no tenía nada. Entonces no hay agricultura sin fertilización. la pámpada del río Uruguay en la izquierda y fueron bastante bendecidos con mejores condiciones de originarias de suelo y la la lanita roja estas son donde estarían los problemas. Esto es un sistemas que no están sin cultivo. Es un cómo estaba en el 2011. Esto es un un trabajo como estaba en el 2011, como estaba en el 2018 y vieron que la frecuencia de problemas empieza a aumentar. Cada vez hay más las barritas negras, que es la frecuencia de lotes con problemas. Fíjense en un lugar que no había cultivo, no pasa nada. En 2011 había problemas, ya 2018 este hay mucho más problemas. Esto era para la cantidad de calcio, yo que sé, para la cantidad de potasio que se puede arreglar de vuelta.
+
+
+01:11:03
+
+Sebastian Mazzilli: Cada vez las barritas empiezan a correr hacia la izquierda. Quiere decir que tengo más lotes o más unidad de manejo con problemas. se viene acercando el problema de cada vez está más cerca y hay que tomar medidas para para revertirlo o dejar agricultura o generar un cambio importante y básicamente va de las cosas. La anterior la voy a pasar rápida. Eh, la otra cosa es que empiezan a ver cada vez más medidas de que hay problema de pesticidas. Eh, a veces son niveles bien bajitos, pero empiezan a aparecer. Este es un trabajo hace algunos años que bueno cuando uno mira peces estos son trabajos miran los peces y bueno, empiezan a encontrar este agroquímico en los pes. Y bueno, no podemos mirar para para el costado porque lo aplicamos nosotros. Normalmente cuando nos aparece a nosotros decimos que vienen de Brasil o que vienen de Argentina probar toda la cuenca empieza a tener agroquímicos. Todavía son niveles bajísimos. Es otro problema que está apareciendo que complica el diálogo con la sociedad es que todo lo la parte química, la parte de de detectar este compuesto cada vez mejor, entonces yo te detecto una parte por no sé cuánto cero.
+
+
+01:12:05
+
+Sebastian Mazzilli: Entonces, bueno, siempre aparece algún compuesto. Entonces, pues la discusión es bueno, ¿cuánto de eso? Realmente es un problema, pero claramente muestra eso que yo le decía, que empezamos a salir a generar problemas por fuera del sistema y bueno, ahí donde está el diálogo cortado, que bueno, el que encuentra esto dice, "Bu, me estás metiendo grifosato en el pez que yo me como. en la el fin de semana o el que pesco el fin de semana y yo digo es poquito. Entonces, bueno, ahí hay como una diferencia eh para para ir cerrando de suelo. Ustedes están discutiendo la ley de suelo. Yo fui hace un tiempito ahí a invitar un panel y salí todo golpeado porque seguro empezó una discusión política que yo fui a técnicamente a hablar de por qué una ley de suelo estaba bueno y escalaron. Bueno, son divertidos ustedes. Escalaron muy rápido ahí terminaron, viste, la grieta de un lado para otro. Yo menos quedé al medio ahí no sabía dónde dónde salir. De hecho, no mejaron a otro cos dije, "Che, no sal".
+
+
+01:12:57
+
+Sebastian Mazzilli: Terminé saliendo en Clarín, ¿viste? Como dije un soviético uruguayo. Vino, bueno, no sé que si yo vine a contar de la solo de Uruguay no más y terminé en un problemón ahí. Así que digo, está bueno, no se ríen, está bueno porque, bueno, tienen que resolverlo es el problema y está bueno que a veces la tecnología o cómo se muestra información tiene mucho para hacer en cómo mostrar esto. Después la otra, en el mismo camino, porque creo que está bueno que usted miren esto, es que hay muchas cosas de estas que pueden ser este pueden significar más plata para el país, mejores precios. Si yo logro certificar ambientalmente, logro certificar alguna práctica y para eso la libreta del productor, bueno, ahora sí Pedro creo que está conectado por ahí, le va a contar que bueno, solo llevar los registros de forma ordenada ya muchas veces facilita eh acceder a esta a este tipo de cosas. Eh, y la otra factor que también es importante, que muchas veces estamos demostrando que ser más sostenible puede lograr mejor precio, pero también tiene mayor rendimiento.
+
+
+01:13:51
+
+Sebastian Mazzilli: Es son algunos trabajos que mostrábamos que, por ejemplo, tener más proporción de pastura con un sol mejor, el rendimiento tiende a ser mejor, que en la medida que hago más años de agricultura, mala agricultura continua yo tengo que fertilizar con más nitrógeno, que en la medida que yo ya se lo había mostrado que eh hago más o peor la agricultura, tengo que tener más problemas de pH bajo, tengo que corregirlo, o sea, como que hay hay una asociación entre hacer las cosas bien y que te vaya mejor, que es lo que tenemos que trabajar. Muchas veces muy difícil otra vez mostrar esta esta diferencia y tampoco es fácil el cambio. Me quedó mal hace tiempo que tengo cambi esta imagen, pero en definitiva cuando uno lo mira fuera dice, "Buen realidad vayamos a un sistema, a una transición que sustituyamos insumos, dejamos de hacer las cosas malas, que hay un camino, es verdad que hay un camino, pero estamos en esta parte, ¿viste? Los sistemas actuales están acá. Yo creo que Uruguay se ha movido mucho lo que llamamos escoficiencia, tener un sistema mucho más eficiente porque ha logrado capturar mercados que lo pagan.
+
+
+01:14:52
+
+Sebastian Mazzilli: Argentina está al medio estos dos y el próximo paso empezar a sustituir insumos. Cuando ya dejo de usar determinado producto, utilizo un biológico, pero eso significa un un rearme el sistema, no es que cambie una cosa por otra y la información que yo manejo. Acá es donde se dan los problemas en que algunas personas piensan que esto es super rápido y alguna gente no quiere producir el cambio y los cambios no son cambio un producto por otro, es cambiar todo el sistema de producción y no está claro el cambio. Entonces, estamos ahí este en esa etapa para mí que hace años que estamos ahí queriendo ir por ese camino, tener un sistema mucho más sostenible, por lo menos mirado de una manera distinta y la otra que es que yo puedo un sistema más sostenible ambientalmente pero que produce menos. Entonces también hay que ver cuánto cuesta cada kilo de producto. Yo puedo produzco de repente a 6,000 kg de trigo con un impacto ambiental. Cuando le divido por los 6,000 kg de trigo, ese impacto no es tan alto por kilo de trigo.
+
+
+01:15:44
+
+Sebastian Mazzilli: O sea, el pan que yo estoy comiendo, el mío no ha tenido tanto impacto. Entonces, yo capaz puedo producir 1000 kg con menos impacto, pero como produzco solo 1000, ese impacto termina siendo mucho más, termina siendo más más contaminante que ese kilo de pan porque tuve que tener más hectáreas para producirlo. Bueno, ese tipo de discusiones son las que se dan. Entonces, hay que ver de qué lado nos paramos porque nunca es lo bueno y los malos, los blancos y los negros. Hay como un camino ahí en la agricultura que está bueno que que mide. ¿Y en qué están? Me he pasado el tiempo, ya estoy terminando. ¿Qué están hoy? La la tecnología. Bueno, yo hay todo un tema que son monitores y sensores. Eso es lo que más avanzado. Eh, subutilizado. Todo el mundo tiene un monitor, tiene un sensor, después los datos no lo terminamos utilizando. Eh, la otra cosa importante que hay, tendría que haber puesto acá, no lo actualicé, este, ya quería Pedro poner poner SIM, pero una cantidad de plataformas que me permiten hacer que la información sea más fácil de llevar, eh, o aplicar de vuelta.
+
+
+01:16:39
+
+Sebastian Mazzilli: Esto a veces genera división. Tengo una plataforma, ¿cómo la combino con otra? Porque creo que hay un ecosistema que de a poquito va andando por ese lado. Después otra cosa que está bastante sobre utilizar son aplicaciones variables. Yo puedo decirle a una máquina que me aplique diferente en cada lugar y ahí está una discusión de cuánto sabemos de agronomía para aplicarlo, pero después cuando lo sabemos también el productor termina apoyando por la logística, no termina aplicándolo del todo y ahí de todo yo mi gran esperanza es a tener más sistemas de como este que es un ejemplo de aplicación selectiva. Creo que tenemos que ir por ahí. drones que apliquen selectivamente, se bajar. Yo no veo un camino de ahora tenemos un sistema así inagroquímico, sino hacer mejores sistemas para tener que aplicar menos, pero cuando hay que aplicar hacerlo de forma más selectiva y ahí todo lo que es visión por computadora, selección de maleza, ahí hay un camino enorme de trabajo y después que esté diseñado el sistema, que es aplicable, siempre hay un desfasaje entre que el sistema está bueno, que los científicos lo vemos como algo útil, pero después no se termina adoptando, hay una barrera ahí que no sé cómo cómo superarlo.
+
+
+01:17:44
+
+Sebastian Mazzilli: Entonces, bueno, y los drones de automizzación creo venido, creo que es el la innovación que más rápida ingresó. Yo no sé la cantidad de drones llueve y no se puede aplicar, uno sale por el campo y andan una cantidad de drones este impresionante. Entonces, ¿qué toma un agrónomo y qué problema tenemos de información? Bueno, este, por ejemplo, dos momentos de fertilización. Eh, hoy estamos teniendo un modelo que puede ser muy mejorable con información de inmediata tomada a partir de satélites, drones. Eh, fetensidad de siembra. Tenemos una cantidad de información mucha termina aplicando porque no tengo ese esa capacidad de de llegar. Hay mucho para avanzar detención de plaga y enfermedad. Es unos años este yo esperaba que esto avanzara mucho más. Hoy mucho de la de la de la de llegar a sacar la enfermedad es el agroma yendo al campo detectando la enfermedad. Es muy difícil predecir cuando está viniendo la plaga. Yeah. Eh, por lo menos con imágenes, con temperaturas, como que es algo que te prometió mucho, pero bueno, tenemos trampas inteligentes de plagas, pero bueno, como que ahí hay un camino que parecía que iba ir mucho más rápido que lo que va.
+
+
+01:18:50
+
+Sebastian Mazzilli: Y bueno, después en cosecha logística y todo lo que es manejo, creo que ahí este hoy creo que la inteligencia artificial ha ayudado mucho al orden de la logística, los caminos donde van. Creo que eso está avanzando, pero creo que hay hay mucho para hacer, que es algo muy sencillo que se hace hace 1000 años, pero bueno, en definitiva creo que hay hay mucho para mejorar o facilitar proceso. Así que bueno, eso es lo que tenía para comentar. Me rondo, me pasé este, así que bueno, quedo cualquier duda quedo quedo disponible.
+lse posgrados: Gracias, Sebas. Qué bueno, me encantó porque hubo un montón de preguntas, así que contenta que ahí hubo mucha interacción y bienvenido, Pedro. Gracias Pedro por estar acá.
+Pedro Lafluf: ¿Qué tal?
+lse posgrados: Vamos a hacer un Hola, Pedro. Vamos a hacer un break de 10 minutos. Sí, así cada uno hace lo que quiere. Así que son 20:30. Volvimos todos para escuchar a Pedro, ¿les parece? Ya lo enviaste, Lucas. Genial. Bueno, pónganse el timer porfa y media nos vemos.
+
+
+01:20:06
+
+lse posgrados: Gracias, Sebas.
+Sebastian Mazzilli: Yo me quedo acompañar a Pedro, ya que lo llamé para venir, le vamos a hacer el aguante. M.
+lse posgrados: Me encanta. Es verdad, es verdad. Aparte nada, me encantó. Le dije, "Lo voy a meter en los proveedores de exposición. porque no lo conocía yo, Pedro. Así que Pedro, vas a estar ahí instalado.
+Pedro Lafluf: Bueno,
+lse posgrados: Bueno,
+Pedro Lafluf: igual sea ya me dio bastante bastante material para hablar.
+lse posgrados: me encanta, me encanta, me encanta. Aparte a mí me divierte conocer a alguien nuevo porque siempre hago como el mismo curso y genial. Así que bueno, e 30 volvemos. Nos vemos en un ratito.
+Pedro Lafluf: Bárbaro.
+lse posgrados: Bueno, estamos de vuelta acá con Pedro, pero no les conté casi nada de vos, así que eh presentate full
+Pedro Lafluf: Me presento antes.
+lse posgrados: presentación. Eh,
+Pedro Lafluf: Bien.
+lse posgrados: saben más o menos de lo que vas a hablar, pero bueno, tampoco quería spoilear, así que cuando quieras arranca.
+Pedro Lafluf: Bueno,
+lse posgrados: Como siempre ellos,
+
+
+01:31:14
+
+Pedro Lafluf: bueno.
+lse posgrados: ahora te cuento, ellos abren, viste,
+Pedro Lafluf: Sí,
+lse posgrados: el micrófono como hacían con Sebas que te pueden interrumpir,
+Pedro Lafluf: sí.
+lse posgrados: hacer preguntas o comentarios o eso para que se haga más rico el intercambio y vos venís con cosas que como aparte tenés extra info, va a estar bueno, así que arranquemos cuando quieras.
+Pedro Lafluf: Bien. Bueno, buenísimo. Eh, antes gracias Lola y Seba por la invitación. Eh, espero salga bien, aunque haya salido medio apurado. Espero salga bien y obviamente espero que participen, me pregunten como le preguntaban a Seba. Eh, yo no tengo la experiencia docente de SEBA, así que si preguntan y abren los micrófonos, eh, me va a venir superb y va a ser bastante más ameno todo. le porque yo quería presentar eh ahí está, ahora sí eh acá. Ahora sí. Bueno, antes que nada me presento. Agradecimiento por medio. Les comento que mi nombre es Pedro, igual que Seba, soy uruguayo, nada más que yo estoy trabajando ya hace 6 años en Argentina.
+
+
+01:32:37
+
+Pedro Lafluf: Eh, de hecho estoy viviendo en Rosario, trabajo en una empresa que, como ven ahí, se llama SIMA. Somos una empresa de tecnología eh abocada agro. Soy agrónomo, les dije, fui alumno de SEBA y bueno, eh ahora estoy devenido en esto entre tecnología, agronomía y nuevos desafíos. Eh, la idea es contarles un poco qué hace Sima, pero también irme echando alguna cosita de lo que fue hablando Seba le preguntaron bastante o sea hizo bastante hincapié en la parte de sustentabilidad, biocombustibles y y demás. Hoy es un motor que mueve bastante eh el sector y lo vamos ir viendo un poquito también la importancia de todas estas nuevas herramientas tecnológicas donde dónde empezamos a a jugar. Esto es una simple línea de tiempo. Así. Y acá apelo también a SEO que si ve que hay algún disparate escrito me lo corrija, pero básicamente son los distintos pasos de la agricultura y cómo fuimos incorporando tecnología en el corredor de los años y las décadas. Eh, obviamente lo importante o lo que estamos viviendo hoy es una transición en lo que dice agricultura 4.0 y 5.0.
+
+
+01:34:04
+
+Pedro Lafluf: Yo acá me tomé cierta licencia, no les voy a mentir, la biografía que que consulté habla del 2010 hasta la fecha, pero acá con un tema de de experiencia y lo que venimos viendo a nivel de de tecnología y digitalización y demás, hubo un quiebre muy fuerte de lo que fue 2010 hasta la pandemia y lo que venimos viviendo de la pandemia hasta hoy. Eh, acá hay una experiencia propia mía. Yo vine en Argentina en enero del 20, en marzo fue la pandemia y la realidad que todo lo que pasó post pandemia hasta hoy y sobre todo en los últimos dos años, año y medio, ha sido un frenecí que que nos tiene que no sabemos muy bien para dónde seguir encarando, pero bueno, la realidad es que esta línea de tiempo donde partimos de, si se quiere, lo que empieza a jugar fuerte de la revolución verde esta donde se empieza a incorporar fertilizantes y toda la parte más química dentro de la agricultura hasta esto que empezamos a hacer una transición ahora más a ir un poquito más en profundidad en estos dos conceptos que están buenos, que es la digitalización y la transformación digital, eh fuimos como como escalando, no fue una evolución, no fue que dejamos de hacer una cosa para incorporar otra, de hecho hay mucho de transformación digital y digitalización.
+
+
+01:35:30
+
+Pedro Lafluf: Se hablab hace un ratito de de los monitoreos, de los monitores que están en las máquinas. Fíjense que mucho viene de la década de los 90, esa incorporación de la siembra directa y las siembras por ambiente y empezar a explotar los rendimientos y el potencial que tenía cada ambiente dentro del lote. Ya ni siquiera empezamos a explorar si un lote era ganadería y un lote para agricultura, si no dentro de la agricultura, un sublote dentro del lote. Bueno, venimos en esta exploración ya desde hace un tiempo, pero surge todo a partir de de ahí de los 90. Entonces, son todo cadenas que se van eh sumando una arriba la otra. Y lo otro que también pasa, y esto no solo en agricultura y no solo en digitalización propio del sector, sino que cuando ustedes lean cualquier otra cualquier otro sector, la velocidad con que van surgiendo los cambios es un poco lo que hoy nos tiene cansado de decir, "Che, no me termino de acostumbrar a una cosa y ya estoy cambiando a otra o me tengo que ir adaptando a otra." Y los primeros
+
+
+01:36:34
+
+Pedro Lafluf: grandes cambios duraron 40 años. Después, pasamos a Segundo salto, 20 años. El tercer paso, si se quiere este 2010 pandemia fueron 12 años de y este cambio que yo les estoy contando ahora, donde empezamos a a integrar todo lo que teníamos sueldo, lleva nada más que 3 años. Y lo que venimos viviendo este proceso, les reitero, los últimos 6 meses, último año ha sido de de algo que no sabemos muy bien a dónde vamos a terminar. Saliendo un poco de la historia y entendiendo ese proceso y que les comentaba recién, eh estos dos conceptos que muchas veces lo confundimos, los tratamos como si fuesen lo mismo, tienen como cierto ciertas diferencias. La digitalización es cuando yo agarro un proceso y lo transformo en algo digital o lo empiezo a hacer de una forma digital, eh, pero es solamente un proceso. Eh, voy al lote, reviso el lote, hago el monitoreo, reviso qué adversidades tiene ese cultivo y todo eso lo voy dejando en el caso de de Cima lo voy registrando dentro de Cima. Yo lo que hice ahí fue digitalizar mi proceso de monitoreo.
+
+
+01:37:52
+
+Pedro Lafluf: Ahora, cuando ese monitoreo me dispara determinada alerta que me dice, "Che, mirá que del monitoreo anterior a este, tu adversidad creció un 20% y a su vez tengo las condiciones climáticas que me dicen que esa adversidad puede ir creciendo en los en los siguientes días." Y yo a partir de ese monitoreo y todas esas condiciones armo una orden de trabajo para dejar una aplicación hecha para controlar esa adversidad y esa orden de trabajo a su vez va y revisa el stock de producto y me notifica si tengo o no tengo producto y si no tengo arma o una orden de compra de ese insumo. transformación digital, donde lo que terminamos haciendo es que toda la empresa se empieza a comunicar de forma eh a partir de un hecho puntual y de un proceso que tengo digitalizado, bueno, empiezo a digitalizar el resto de los procesos. Por eso yo creo que hoy a nivel agro un poco y a nivel de uso de tecnología estamos en esta transición. Tenemos un montón de procesos digitalizados, pero todavía no se hablan entre sí. Y la explosión esta de la IA y la explosión de tener los los datos registrados de forma digital, eh, y de muchos años empieza a hacer que este cambio se vaya haciendo cada vez más rápido y y bueno, en este paso es en el que estamos.
+
+
+01:39:27
+
+Pedro Lafluf: eh para meternos un poquito ahora sí en lo que son herramientas y qué herramientas hay disponible dentro del sector. Eh, bueno, Acá me faltó un dibujo, pero no importa. Eh, les decía que hay la y yo acá me baso en algunos análisis que que hizo la Universidad Austral y hay otras universidades investigando que separan las herramientas en tres áreas. Una que es tranqu, o sea, lo que pasa dentro del lote, lo que pasa dentro del predio, todo lo que son servicios de los intermediarios, todo el canal de logística, todo el canal de comercialización. y todo lo que pasa de cara al consumidor final. Eh, y acá es donde siempre hago la aclaración, por más que hoy y lo vamos a ver ahora esté un poquito discutido, el agro nunca tiene que perder de vista que en el fondo y no tan en el fondo es productor de materias primas para alimento. Por lo tanto, todo lo que pasa a nivel de consumidor termina impactando a nivel de porteras adentro, tranquily, hay que empezar a demostrar que producimos de determinada forma.
+
+
+01:40:42
+
+Pedro Lafluf: Tenemos que hacer trazabilidad, tenemos que certificar porque en definitiva los que están tomando la decisión de qué consumir y qué no consumir no nos los están exigiendo. Entonces, si la vaca sale de acá, el consumidor nos va a pedir información de de qué forma esa vaca creció, nació, se alimentó, si se va o no se vacunó. Entonces hoy ya no hablamos solamente de herramientas SATACH, o sea, de herramientas que solucionan problemas a nivel de predio, sino que empezamos a hablar de cadenas agrifotage porque empezamos a hablar de toda la cadena y cada uno de estos eslabones lo que termina armando eh el proceso este un poco de transformación digital dentro de estas herramientas, dentro del predio, acá es donde juega SIMA y Ahora vamos a también les voy a comentar un poquito más en detalle qué es lo que hacemos, pero y sea también algunas algunas cosas ya mencionó. Acá empiezan a jugar todo lo que son los sensores de maquinaria que aplican en determinado sector y en otro no. que reconocen una maleza y aplican y no aplican en todo lote.
+
+
+01:41:50
+
+Pedro Lafluf: Está todo lo que son las estaciones meteorológicas que empiezan a juntar información que hasta hace un tiempo solamente era ver cuánto llovió y hoy empiezan a jugar otros factores que me determinan o me dicen, "Bueno, esta aplicación se hizo de una determinada forma y eso se está certificando. Acá en Argentina, sobre todo ya en Uruguay hay bastante más camino andado lo que es trazabilidad ganadera, pero en Argentina con con la apertura de las exportaciones y a partir de enero de este año se empezó a exigir la trazabilidad obligatoria del ganado. Entonces empiezan a ver herramientas de agricultura, de ganadería de precisión que se llama, donde bueno, empiezo a medir si el animal comió o no comió, Yeah. si eh descansó, no descansó, si la temperatura corporal, digo, empiezan a ver información del propio animal, todo lo que son bioinsumos, ahí Seba lo último mencionaba, bueno, hay toda una rama de de utilización de de sustitución de algunos agroquímicos por algunos productos más este biológicos y ni que hablar toda la rama del mejoramiento genético que ahí Argentina eh es un referente eh, sobre todo a nivel de cultivo de verano, lo que es hoja maíz con don Mario a la cabeza, jugando un un papel bastante importante en lo que es la investigación y desarrollo de ese tipo de en este tipo de soluciones, en lo que son intermediaciones que se empiezan a conectar y también lo vamos a ver.
+
+
+01:43:32
+
+Pedro Lafluf: Bueno, entra todo lo que son marketplace, han habido un montón en el último tiempo en en el agro con mayor y menor eh eh no sé, mayor o menor premio o lo que fuese, o sea, algunas anduvieron muy bien, otras no tanto, ahora están como reapareciendo y volvemos a lo mismo. En esta cadena de transformación digital vuelven a aparecer cosas que en su momento no anduvieron tamban bien. Lo de Agri eh lo de Agri Vintage, acá hay un mundo nuevo que está explotando también desde el sensoramiento de silobolsa, el sensoramiento de animales, la condición general de los cultivos por NDBI, por el uso de imágenes satelitales. Acá se está surgiendo toda una nueva rama de tecnología y digitalización muy fuerte. Hay algunas soluciones logísticas que también los famosos el famoso Uber de los camiones es una solución que que empieza a aparecer y hay más de una. trazabilidad está acá por intermediaciones, pero si la ponemos en cualquiera de los tres sectores también va a jugar porque en definitiva, como les decía recién en todo lo que son soluciones digitales, la trazabilidad, demostrar qué hice, cómo lo hice y demás, empieza a tener un un rol predominante en el último tiempo.
+
+
+01:45:02
+
+Pedro Lafluf: Y bueno, por último, lo que está más de cara el consumidor. Acá entra lo que por decir el pedido ya los servicios de los restaurantes, la robótica, la cocina y seguramente uno esté diciendo, ¿qué tiene que ver que un robot me corte la piza en China con lo que me está produciendo el gringo en el lote? Y bueno, llevándolo así a esos extremos, capaz que no tanto, pero sí un poco lo que se lo que empieza a pasar es que también hay mercados de nicho de alto valor que te compran o no te compran mercadería en función de las características. Yeah. de tu producto. Entonces, si bien el robot no tiene, no me va a determinar de qué forma voy a producir, como veíamos recién, bueno, voy a tener determinados mercados eh de mayor valor en función de lo que yo haga en el DOTE. contándoles un poquito. Eh, no sé si voy muy rápido, si tienen alguna pregunta, levanten los micrófonos que yo no los veo, así que no veo si alguno levanta la mano o no.
+
+
+01:46:11
+
+Francisco Facchini Strohmayer: Yo,
+Pedro Lafluf: Levante el micrófono y hablen.
+Francisco Facchini Strohmayer: Pedro, tengo una pregunta ahí, eh, porque pusiste,
+Pedro Lafluf: Sí,
+Francisco Facchini Strohmayer: me pareció interesante lo de Gri Vintage y pero ahí pusiste blockchain y blockchain tal vez se le puede aplicar también a a otras patas que tenías ahí, ¿no? Logística trazad,
+Pedro Lafluf: sí.
+Francisco Facchini Strohmayer: no sé si está implementado o no. por ahí pregunto.
+Pedro Lafluf: Sí. Eh, gracias Francisco por la pregunta. Eh, lo puse ahí por un tema puntual. Hay una plataforma que basó que era de de financiamiento, es de financiamiento, todavía está, que basó su desarrollo en la en la blockchain, eh, Agrotoken se llama. Eh, por eso lo puse ahí,
+Francisco Facchini Strohmayer: H
+Pedro Lafluf: porque la asocié y porque es una tecnología que yo ahora vamos a hablar y vamos a ver un poco las tecnologías que nosotros usamos y todo lo demás. Ahora, cuando yo sin ser despectivo, que se entienda bien, cuando vamos un productor y le hablamos de la blockchain,
+Francisco Facchini Strohmayer: Nada. Yeah.
+
+
+01:47:10
+
+Pedro Lafluf: es complicado poder explicarle de qué se trata y todo lo demás. Por eso hoy está como muy segmentado en un en lo que es el vintage porque bueno, estamos más acostumbrados en en ese en ese medio hablar de este tipo de tecnologías, pero coincido y de hecho yo para mí la tecnología en sí es como a la hora de la trazabilidad es una herramienta con mucha potencia a nivel agro, pero bueno, hay que ver cómo se incorporan los distintos procesos. Eh, yo todavía no conozco ninguna herramienta que esté usando eh la tecnología a nivel de lo que es lote. En lo que es vintage sí hay, como te digo, hay un par de herramientas que que están probando.
+Francisco Facchini Strohmayer: Claro, está más desarrollado. Oh.
+Pedro Lafluf: Sí, ahora hay como una nueva onda de empezar a a tokenizar activo biológico, ya sea grano, ya sea cultivo,
+Francisco Facchini Strohmayer: Cierre volo.
+Pedro Lafluf: ya sea vaca.
+Francisco Facchini Strohmayer: Yeah.
+Pedro Lafluf: Sí, hay como una nueva onda que está surgiendo nuevamente, eh, así que por ahí puede empezar a a surgir en cualquiera de los de los tres segmentos.
+
+
+01:48:23
+
+Pedro Lafluf: Como te decía, mucho que ver trazabilidad y como les decía al principio, si yo pongo trazabilidad tranquila dentro, corre y si lo pongo en el consumidor corre y si lo pongo en es como que lo tendría que poner al mail la realidad. Yeah. Bien, ahora me voy a meter un poquito encima para contarles qué es lo que hacemos en este megamundo de soluciones que que hoy hay. Sima es una plataforma sistema integrado monitoreo agrícola, por eso Sima. Eh, es una empresa argentina de dos estudiantes de sistema y dos agrónomos amigos cruzados. eh surge acá en Rosario. Eh, uno de los chicos iguales de Chacabuco, el otro es de Marcos Juárez, el otro es de Rauson y el otro también es de Marco Juárez. Eh, trabajo de tesil, uno de los de sistema le dice al agrónomo, "Che, si vos perdés todos los datos que venís registrando la tesis, perdés la tesis porque la tenés que armar de vuelta y los procesos en el agro son bastante largos." Y ahí arrancaron hacer como una plataforma, una app digitalizar lo que ellos iban viendo en el en el campo.
+
+
+01:49:42
+
+Pedro Lafluf: Así surge y bueno y fue fue creciendo. De hecho, originalmente Sima solamente monitoreaba o era para registrar plagas en soja. Ni siquiera era todo lo que vamos a ver ahora. Hoy tenemos más de más de 10,000 usuarios en toda América. Tenemos eh usuarios en Brasil, Uruguay, Nicolag, Argentina, Paraguay, Bolivia, Venezuela, Colombia. Eh hay algún usuario por ahí en en Perú, pero bueno, el fuerte Argentina, Paraguay, Brasil, Uruguay. Este dato quedó un poco viejo. Ya estamos más cerca de las 10 millones de hectáreas que que cargan datos de cima. Eh, y en realidad esto ya estamos más cerca de los 14 que de los 12, pero bueno, es para tener un poco de de noción. Acá nos dedicamos a digitalizar todo lo que surge eh dentro del lote, todo lo que pasa y todas las actividades que pasan dentro del lote productivo y del establecimiento se digitaliza. Nosotros siempre decimos eh, cargar los datos en el teléfono desde una aplicación mobile y después trabajar la información desde eh desde la computadora porque es más cómodo, es más sencillo.
+
+
+01:51:07
+
+Pedro Lafluf: Eh, acá, bueno, esto es lo que les decía que que quedó de la presentación anterior, ¿no? En definitiva, lo que hacemos es recolectar datos. ¿Y qué tipo de datos recolectamos? Desde la siembra, órdenes de trabajo, órdenes de aplicación, eh todo lo que es el sistema o los registros de lluvia. Ahora vamos a ver un poquito eh algunos desarrollos que hemos hecho. en el último tiempo, todo lo que es aplicaciones o el uso de de mapas, como les decía hoy, esto de trabajar sobre el potencial dentro del lote y ya no solamente arriba de un solo lote y trabajo todo igual. Bueno, el monitoreo es el el core de la aplicación, es lo que es a lo que nos dedicamos. Eh, en el último año y medio, dos años, esto de Analytic en definitiva empezaron a ser como tableros de control. Como decía hace un ratito, tenemos un montón de datos. Ahora, ¿qué hacemos con esos datos? Es lo que en el último tiempo empezó a aparecer como una demanda. hasta ahora era digitalizo el proceso.
+
+
+01:52:25
+
+Pedro Lafluf: ¿Qué pasa con esos datos? Después veo. Bueno, nosotros hace un tiempo estamos trabajando como en este tipo de de soluciones, teniendo todas estas soluciones bastante más aceitadas, donde desde el lote cargo la información y empiezo a tener este los datos registrados.
+Francisco Facchini Strohmayer: Perdoné una pregunta ahí rápida,
+Pedro Lafluf: Sí.
+Francisco Facchini Strohmayer: pero trabajan con con los de riego o no se existe aplicado ese este tipo de información a riego.
+Pedro Lafluf: Sí no, no directamente desde cima, pero sí con cima, que ahora lo vamos a ver también. Vos te podés integrar a distintas otras soluciones, que ahí es donde hoy el agro o las la parte digital del agro está un poco parada. Creo que todos entendimos mal o bien que no vamos nunca a lograr hacer la herramienta que haga todo, que seamos los mejores digitalizando el proceso de agricultura, los mejores digitalizando el proceso de ganadería, los mejores digitalizando el proceso de riego. No lo vamos a lograr porque cada desarrollo es eterno, enorme y ni que hablar si te menciono la parte de gestión. Entonces, lo que logramos hacer o lo que las empresas estamos haciendo últimamente es nos integramos.
+
+
+01:53:47
+
+Pedro Lafluf: Vos sos bueno en sistema de riego y yo a través de un sensor voy a partir de un sensor y a partir de el pronóstico climático y a partir de el déficit hídrico de tu cultivo, podés medir cuánta agua necesita. Listo. Ahora yo de ahí me puedo traer la información y cuando vos quieras hacer tu análisis de campaña y decir, "Bueno, ¿cuántos kilos logré por milímetro regado?" Encima lo puedes lo puedes tener. No porque el dato lo tenga, lo traigas de cima o lo logres encima, sino porque te vinculas. Creo que un poco hoy estamos todos hablando ese idioma. Esto es la foto de hoy. Yo te digo, no sé qué va a pasar mañana. Capaz que logramos ser los mejores haciendo toda la solución en un mismo en un mismo lugar. La foto de hoy es lograr un sistema de monitoreo de riego y un sistema de monitoreo de agricultura y un sistema de monitoreo anería y un es complejo el tener muchos años de de información eh digitalizada nos permitió armar codesarrollos eh en este caso con la Universidad de Maryland, eh Estados Unidos y con En el departamento de NASA Harvest, NASA Harvest es un departamento dentro de la propia NASA que se dedica a medir la disponibilidad de alimento a nivel mundial y tienen sistemas o fueron armando modelos de predicción de rendimiento en los distintos países y cuando llegaron a
+
+
+01:55:26
+
+Pedro Lafluf: Argentina o quisieron ver Argentina eh se encontraron con nosotros y nosotros tenemos una base de información digitalizada, limpia, eh, muy estructurada y claro, a la hora de armar modelos de predicción es como que bueno, sobre todo en un sector donde eso no es lo más frecuente o no era lo más frecuente. Por lo general cada productor tiene su planilla Excel o eh se carga una forma, uno carga los kilos en kilos por hectárea, el otro lo carga en quintales. Bueno, hoy encima es como que la información estructurada y la base de datos permite poder trabajarla. Entonces, con ellos armamos este sistema de de previsión de rendimiento donde a partir del 60 días posiembra empieza a hacer estimaciones, todos los domingos corre el modelo, toma la información nueva y hace una nueva estimación. Esto es como se ve hoy encima. Esta es la curva del propio monitoreador. El chico que va a campo y dice, "Bueno, este lote va a rendir 4000 kg, 3500, 2500. Esta es la curva que en cada visita al lote fue registrando el usuario. Esta es la estimación que fue haciendo el modelo.
+
+
+01:56:43
+
+Pedro Lafluf: En cada cada domingo corre y este es el rendimiento final que tuvo ese lot. Acá hay algunas discusiones que son bastante más teóricas y son de repente hasta más comerciales que técnicas. Si yo admito acá el monitoreador, por ejemplo, fue y dijo, "Va a rendir 3500 y realmente después fue y rindió 3500 y el modelo de repente acá dijo va a rendir 3200." Estos 300 kg de diferencia o un 10%, por decirlo de alguna manera, bastante genérica. ¿Es significativa? ¿No es significativa? ¿Es discutible? Puede ser mucha, puede ser poca. Ahora, cuando yo no tengo que mandar gente al campo, cuando el modelo se arma de forma automática, cuando la precisión si se quiere o el error es de un 10% y empieza a tomar Yeah. el otro valor a nivel del trabajo con los datos y a nivel de esa precisión. En vez de ir tres, cuatro, cinco veces al lote y registrar el dato de rendimiento, capaz que tengo que ir una sola vez a corroborar que lo que me está diciendo el modelo realmente es así.
+
+
+01:57:55
+
+Pedro Lafluf: Entonces, acá empieza a ver,
+Francisco Facchini Strohmayer: Ahí,
+Pedro Lafluf: sí.
+Francisco Facchini Strohmayer: ahí tengo una pregunta. ¿Qué? No me acuerdo. Te pregunto, la pregunta mía es qué qué variabilidad genera el contratista ahí. Cosechar depende del contratista, depende la lo que es la, ¿me explico? La velocidad en la que va, con eso deja en el lote tanto, no sé qué porcentaje eso puede generar de ruido, o no. Yeah.
+Pedro Lafluf: Es una gran pregunta, eh, y acá nosotros tenemos como algunas herramientas que hay algunos usuarios que la usan, otros que no, que vos podés registrar lo que lo que vos estás mencionando, que es el control de pérdida de cosecha. Cuando el control de pérdida de cosecha lo tenemos, podemos hacer una corrección de ese dato. Cuando no lo tenemos, asumimos lo que lo que el productor dijo que rindió el lote dentro de cima vos tenés la posibilidad de decir, "Che, este lote rindió 4000 kg." Entonces este error que dice acá está calculado con la última estimación del modelo previo a la cosecha y el dato de rendimiento final que el productor dijo que que tuvo.
+
+
+01:59:02
+
+Pedro Lafluf: Entonces, la forma que nosotros tenemos, de hecho, la forma de entrenar el modelo está hecho con ese dato de rendimiento. Si ese dato de rendimiento está o no está contemplando la pérdida de cosecha, no lo sabemos. Podemos asumir que lo que cosechó o lo que dijo que cosechó es lo que realmente levantó del lote y lo que está quedó en el piso quedó en el piso. ¿Me expliqué?
+Francisco Facchini Strohmayer: Sí, sí, perfecto. Y la otra pregunta que tengo respecto a eso es, supongo que los lotes eh los lotes son lotes definidos por la propia me sale industria, pero por el propio productor o son lotes definidos por un tema agroeconómico,
+Pedro Lafluf: Sí.
+Francisco Facchini Strohmayer: perdón, de estudio del del suelo que ustedes hacen. Me explico,
+Pedro Lafluf: acá para poder Sí,
+Francisco Facchini Strohmayer: porque por ahí sí,
+Pedro Lafluf: no, decime si me terminado. Perdón.
+Francisco Facchini Strohmayer: no, no, no, que porque ahí tal vez, no sé, pensándolo en otras, siendo lo que nosotros estamos estudiando acá, ¿no? Pensándolo como como en, o sea, como en correlación entre entre, o sea, que puede llegar a cambiar a lo largo del tiempo ese esa sectorización o esa parametrización de los lotes o se toma directamente lo que te dice el productor.
+
+
+02:00:11
+
+Francisco Facchini Strohmayer: No, no sé bien cómo se hace eso a la hora de digamos de de de entrenar el modelo,
+Pedro Lafluf: Bien,
+Francisco Facchini Strohmayer: ¿no?
+Pedro Lafluf: perfecto. Sí, acá, por ejemplo,
+Francisco Facchini Strohmayer: Por es muy técnica por ahí no no sé si tiene tiene sentido la pregunta.
+Pedro Lafluf: no, no, no está perfecto. Y y te la trato de explicar en en este dibujito. Para nosotros todo lo que ocurra en esto que está acá es un lote para esa campaña,
+Francisco Facchini Strohmayer: C. Yeah.
+Pedro Lafluf: para ese cultivo, para esa fecha de siembra y hasta esa fecha de cosecha. En definitiva, nosotros el dato del lote, ¿por qué lo tomamos? Porque lo que terminamos utilizando el lote es el NDBI, es una imagen satelital de ese lote puntual. Si este lote el año que viene cambia y se transforma en este riego, nosotros vamos a tomar la información que salga de este riego, ¿no? Nos, o sea, tomamos sí, obviamente, el dato histórico y hay una correlación entre el NDBI, la fecha de siembra, la variedad, la lluvia, la temperatura.
+
+
+02:01:06
+
+Pedro Lafluf: Sí. Ahora nosotros después Exacto.
+Francisco Facchini Strohmayer: Elote sería el paño que se sembró, digamos. No tiene.
+Pedro Lafluf: Es lo que se sembró. Es lo que se sembró. Sí. Eh, obviamente este lote no va a rendir lo mismo que este porque tiene otras condiciones. Seguramente acá si hay fechas de siembra tampoco, pero todo lo que ocurra dentro de ese lote nosotros lo tomamos como información. El dibujo del lote, o sea, lo que es físico es simplemente por el tema de la imagen satelital. Y bueno, los valores que la imagen satelital nos devuelve.
+Francisco Facchini Strohmayer: Entonces, te cambio la pregunta, perdón, eh, pero por ahí tiene sentido a la hora de pensar en lo que hacen,
+Pedro Lafluf: M.
+Francisco Facchini Strohmayer: ¿no? por ahí la la eficiencia de los lotes, porque generalmente los lotes vienen cuadrados porque había alambres y entonces se siembra más o menos en paños, pero en definitiva también hay experiencia de siembrado más por no sé por características del suelo. Y mi pregunta hacia lo que hacen ustedes es si tiene sentido dar un servicio escuchame.
+
+
+02:02:07
+
+Francisco Facchini Strohmayer: Vos tenés lote dado en cuadrado este de esta manera y en realidad te conviene realizarlo de esta otra.
+Pedro Lafluf: Mira,
+Francisco Facchini Strohmayer: Yeah.
+Pedro Lafluf: ahí hay un punto. No sé si te voy a contestar específicamente lo que me estás preguntando, pero nosotros el desafío que tenemos hoy, porque sí se da con mucha frecuencia, por H o por B, no importa, yo tenía pensado sembrar este lote cuadrado, como vos decís, pero por algún motivo sembré la mitad. Nosotros hoy por cómo tenemos estructurada SIMA, la imagen satelital que nos devuelve es de todo el cuadrado. Entonces todo lo que no está sembrado nos hace ruido a la hora de estimar el rendimiento. Nuestro siguiente paso, que es lo que estamos tratando de hacer ahora, es tomar solamente lo sembrado. Entonces, cuando yo tomo solamente los sembrados, puedo llegar a trabajar a nivel de esto de agricultura de precisión en cuanto puedo estimar por zona. Y cuando empezas a estimar por zona, de repente empezas a tener esa respuesta de, "Che, esta zona realmente rinde muy bien y esta zona ya no te estás rindiendo tanto." Entonces de
+
+
+02:03:15
+
+Pedro Lafluf: repente o cambiar la rotación o no lo siembres más o pasar a pastura, o empezas a tomar otro tipo de decisiones. Como tenemos hoy el modelo, no lo podemos hacer. Estamos viendo de qué forma sí podemos identificar con el NDBI lo que está sembrado de lo que no está sembrado y cómo eso impacta sobre todo a nivel de base de datos Okay. Todo por detrás de que yo les cuento, todo así tan sencillo, se empieza a cruzar de que la estructura del wareh la estructura de la transaccional, la estructura de cómo tenemos almacenados los datos, no nos permite trabajar a nivel de zona del lote, nos permite trabajar a nivel de lote. Todo eso lleva todo un cambio en las reglas de negocio que nos está costando ver cómo empezamos a adaptar, porque yo te digo, yo quiero ir por el lado de la zona. Entonces, a nivel de de decirlo así de sencillo, pero cuando me empiezo a a ver todo lo que afecta un cambio de regla de negocio a nivel de la estructura de datos y no es tan sencillo, empieza a pegar ya a otro nivel que seguramente ustedes sepan mucho más que yo de lo que estoy hablando.
+
+
+02:04:34
+
+Pedro Lafluf: Por eso a veces nos pasa con mucho mucha frecuencia de que vienen los usuarios que por lo general son agrónomos como yo y como Seba y me dicen, "Che, agregado un botón." No, no puede ser tan complicado. Pero ese botón implica todo un cambio en las lógicas y en las reglas de negocio y en y en y en la estructura de los datos que tenés razón, es un botón, pero impacta mucho más de lo que de lo que uno cree. Bien. Eh,
+Francisco Facchini Strohmayer: M.
+Pedro Lafluf: seguimos. Esto es lo que les decía y y un poco esa pregunta que dejaba Seba hoy. Los datos son información por sí solo y no. La realidad que los datos son datos. Si yo a los datos no le doy un contexto, yo no sé si el dato es bueno o es malo. Yo no sé si 3000 kg de soja en un lote está bien o está mal. Eh, está bien si el año pasado me rindió 2,500. está mal si en la zona el lote el promedio de rendimiento es de 5000. Entonces el dato por sí solo no nos dice nada.
+
+
+02:05:40
+
+Pedro Lafluf: Eh, esto lo saqué de una encuesta de que hace la Universidad Austral, que es el la encuesta de necesidad del productor. Y en el 2017 la encuesta dice que el 65 de los el 65% de los productores usa máquinas para recoger datos, que es lo que decía Seba hoy, usan monitor de rendimiento, monitor de siembra, eh todo lo que tiene incorporado la maquinaria. Y fíjense el salto que pegó en el 2021, del 65 pasó al 74%, o sea, el parque de maquinaria en Argentina. están muy bien equipados. Y acá es la otra parte de la pregunta. Estos tipos que están usando maquinarias para recoger datos, usan los datos para algo. Y fíjense que el 51% de este 65, no es que el 50% es la mitad de esta gente de este 65% realmente usaba datos para tomar decisiones. Y fíjense este salto que es el salto más grande de esta encuesta, no es este, sino que es este. En el 2021, el 94% de este 74 empezó a tomar decisiones basadas en datos. Yo acá hace poco también dando una una charla más de digitalización en general, no tanto de CMA, decía que lo que viene la maquinaria es como el Netflix en los Smart.
+
+
+02:07:13
+
+Pedro Lafluf: Che, la aplicación viene, vos tenés cuenta, no tenés cuenta, la aplicación está. Bueno, la maquinaria, el monitor de siembra, el monitor de rendimiento y todo lo que tenga de sensores viene, después está en el usuario si los usa o no los usa. Entonces acá hay una discusión linda de esto de digitalización y transformación digital.
+Francisco Facchini Strohmayer: Vale.
+Pedro Lafluf: Entendiendo un poco estos resultados y esto nosotros lo vimos muy muy nos chocamos con nuestros usuarios, empezamos a tener o empezamos a hacer tableros de control. De hecho, yo en Cima trabajo en dos áreas. Una es el área de análisis de datos como agrónomo, no como analista de datos y otra como eh participo mucho en el producto, en nuevas funcionalidades, nuevas reglas de negocio, encontrar qué más qué más le podemos agregar o le podemos aportar de valor al productor. Y uno de los primeros productos que hicimos fue más o menos 2021, 2022, fueron estos tableros de control. Estos tableros de control salen de lo que el productor carga en la aplicación. Antes nosotros teníamos todas las planillas planas de Excel con toda la información, pero no la teníamos trabajada.
+
+
+02:08:29
+
+Pedro Lafluf: Y así como lo vemos, un tablero montado en en Power BI y de hecho, para que vean cómo viene mutando todo, hoy estamos discutiendo si Power BI es la mejor herramienta, es lo que mejor se adapta y hasta hoy nosotros no sabíamos hacer nada sin Power BI. todos los tableros y todos los tableros control y todas las reglas que armamos iban todas para Power y hoy estamos discutiendo si es o no y pasaron 3 años de este tablero, eh, si es la es lo que mejor le podemos ofrecer a nuestro a nuestros usuarios. Entonces, con la información que viene del lote, ¿qué le podemos mostrar al al productor? Primero, che, en los últimos x días o los últimos 15 días, monitoreaste el 80% de tu área. ¿De qué área? Y puede ser del área de soja, depende los filtros que vos uses, pero le das un panorama general de qué fue de qué fue a recorrer el productor en ese lapso de tiempo. ¿Cuáles fueron tus principales adversidades? ¿Qué problema estás teniendo? ¿Plblema de maleza, problema de insectos, problema de enfermedades?
+
+
+02:09:34
+
+Pedro Lafluf: Esto ya me empieza a dar la pauta de ya estoy teniendo mucho problema. Voy a tener que hacer una aplicación, no voy a tener que hacer una aplicación. La digitalización pasa mucho la comunicación entre los equipos. Antes esto era una llamada. Fíjense esta empresa de producción. Esto es una empresa de producción. Tiene campo en el norte, tiene campo en zona núcleo, tiene campo en el sur, tiene 100 empleados. Una llamada del gerente de producción a cada uno para ver cómo está la zona. Bueno, hoy tiene la información actualizada todos los días, trabajada, pulida, que no implica que vaya a contestar todas las preguntas, pero ya parte de una información puntual. Acá son algunas preguntas que yo generé como decir, "Che, ¿qué puedo contestar con esto? Si se recorrieron todos los lotes o no. ¿Cuáles son los problemas más frecuentes? ¿Qué tiempo pasó entre la visita de un dote y otro? ¿Esto qué me genera? Porque a su vez, si ven ahí rojo, medo y verde son semáforos del monitoreo que se carga todo encima, que a su vez el semáforo está asociado a un nivel crítico, que ese nivel crítico es un valor teórico donde justifica o no justifica una aplicación en función de una pérdida.
+
+
+02:10:47
+
+Pedro Lafluf: Entonces yo acá priorizo mi recorrido, che, este está en rojo. Bueno, al primero que voy a tener que volver a visitar es a este lote a ver cómo está, si mi problema se disparó o no, o directamente le toque hacer una una orden de aplicación porque hay que aplicarla. Fíjense que cargando los datos de un celular, cómo empezamos a trabajar la información y cómo empezamos a agregarle valor. Esto es todo lo que pasa dentro del rote y nuestros principales clientes están ahí. Ahora, como tienen cima, tienen un montón de otras herramientas que yo les decía hoy, che, cómo nos estamos, cómo vamos a solucionar todos los problemas. Y acá empieza a jugar también la comunicación con los externos a mi propio sistema y empiezan a aparecer otras herramientas. Y acá es donde nos integramos. Entonces, nos integramos con el sistema de gestión, nos integramos con los sistemas de monitoreo de la maquinaria, que la maquinaria no solo mide si estoy aplicando o no estoy aplicando. Hoy hay dispositivos que van arriba de la maquinaria, que miden temperatura, humedad, velocidad de viento, etcétera, etcétera, etcétera, etcétera.
+
+
+02:11:56
+
+Pedro Lafluf: Y todo eso me dice, "Che, esta aplicación se hizo en condiciones óptimas y no debería de tener problema." Hoy que habláamos de la de la deriva, no me acuerdo quién preguntaba la deriva. Bueno, estoy en mi lote y de repente hoy un día y tengo toda una franja al costado del alambrado quemado y lo primero que sospechado que fue una deriva de mi vecino. Entonces puedo ir a a controlar a ver en qué condiciones hiciste la aplicación o o si no tenés, no tenés. Digo, pero hoy hay herramientas.
+Francisco Facchini Strohmayer: Claro, por el caso, perdón, ahí me meto un segundo,
+Pedro Lafluf: Sí.
+Francisco Facchini Strohmayer: Pedro, en el caso del, no sé, por ahí zonas más o menos, pero por ejemplo yo conozco la parte justo decía Sebastiano Yeah. Río, en la zona donde se hace maíz, este, semilla, tenés un problema, ¿no? Cuando porque hay varios productores por ahí hacen una variedad y si están a menos de determinada, digamos, distancia, eh, le limitas la la parte, o sea, el el no sé, lo que puede producir, ¿no?
+
+
+02:12:58
+
+Francisco Facchini Strohmayer: Eh, ahí hay un tema con la deriva, ¿no? No con la aplicación, con la no con la por ahí es otro tipo de Bueno, justamente Sebastián dijo eso, ¿no? O sea, el tema de de que sí del viento, ¿cómo se dice? Polinización.
+Pedro Lafluf: Sí. Bueno, ahí no sé, Sebasa, si si quiere aportar algo, pero eh sí, a ver, yo lo que te digo en cuanto tecnologías que están arriba la de la maquinaria, yo los tomo como un seguro para quien está aplicando. Justamente cuando ocurren estos problemas, si el problema de deriva, yo tengo mi aplicación que mide la velocidad y la dirección del viento. Y cuando yo apliqué había 20 km porh viento, que una locura, pero en dirección opuesta a tu lote. Che, esto no fue una deriva mía. ¿Me explico? Hoy como que existen esas herramientas digitales que se empiezan a a incorporar con una solución más macro. Después está el tema de la polinización que que hablaba Seba hoy, pero ya es ya no
+Francisco Facchini Strohmayer: No, no está está claro.
+
+
+02:14:06
+
+Francisco Facchini Strohmayer: Por ahí lo que yo le le había dicho no dice la especificación de por qué la pregunta, porque hay zonas donde se comparten producción, ejemplo BCARCE, en el cual se se compó compartir producción entre agricultura y vitivinícola. Y claro, la viticultura tiene un problema grave o por lo menos al entender es grave de temas de deriva, pero para eso en campos más chicos, no son extensiones demasiado grandes, son más, digamos, son por un montón de razones este más difícil de manejar la deriva, no una estancia de 3000 haáreas que campos de, no sé, 30 40 haáreas donde comparten otros campos con 30 40 haas de otro tipo de producción y más complicado. Entonces ahí se te empieza a achicar el tema del manejo. O sea, entiendo que la regla del digamos de de cómo se llama buenas prácticas existen, pero una cosa para 20 hectáreas y otra cosa para 3,000. Yeah.
+Pedro Lafluf: Sí, las reglas en realidad van a ser las mismas. Eh, las buenas prácticas deberían de ocurrir independientemente de del área que uno aplique.
+
+
+02:15:08
+
+Pedro Lafluf: Sí, si vos tenés una producción bitivinícola pegada a tenés un cuadrado de 20 haáreas y lo las los cuatro lados del de de ese lote dan con soja y la probabilidad de tener un problema va a ser altísimo. S es como decía Seba hoy, también hay que aprender a convivir y bueno, la probabilidad de que pase algo seguro porque capaz que el vecino de la derecha Co? hace todo perfecto y aplica en determinado momento, sin viento o con determinadas este situaciones, en determinados momentos hace todo bien. Capaz que el que tené en el fondo, ¿no? Y bueno, eh ahí es como que ya empieza a haber un tema de convivencia entre vecinos, eh, más que de buenas prácticas o herramientas de digitales. Esto es opinión, eh, nada más.
+Francisco Facchini Strohmayer: Sí, claro.
+Pedro Lafluf: En definitiva, lo que viene, lo que lo que empieza a suceder y lo que nos pasa a nosotros como una herramienta de digitalización de campo y de lote, donde el que está atrás siempre es el el usuario humano y bueno, nos empezamos a incorporar justo esa Acronex es una de estas que le de las plataformas que mide las condiciones de aplicación.
+
+
+02:16:39
+
+Pedro Lafluf: Eh, también hay, no, no sé si conocen Crea, pero creo un movimiento de productores que hace todos los años incorpora base de datos de todos sus productores. Bueno, nos tratamos de de también hay algo que una premisa en el productor agropecuario que es por lo menos acá en Argentina, yo cargo la información una vez, no la quiero cargar dos veces. Si la tengo que cargar dos veces, no la cargo y la cargo en el lugar donde yo siento que me que la tengo que cargar. eh que por lo general el sistema de gestión, lo más importante siempre es lo que pasa en el sistema de gestión y el stock y y lo que vendo y y lo que no vendo. Entonces, bueno, de esa forma vamos encontrando como como ese espacio entre todos. Esto que por ahí va a aparecer, esta empresa Puma es una empresa que mide huella de carbono. Un poquito habló Seba hoy y ahora vamos a ver si en la en esta que viene lo puse un poco Adré justamente hablando de estos son todos ellos que hoy pagan un poco más por esas buenas prácticas.
+
+
+02:17:45
+
+Pedro Lafluf: Esto es un mensaje que me llegó a mí porque de las cosas que te llegan es un mensaje de un exportador que empieza a ofrecer determinado premio $ en relación a qué sello tengo en en mi campo. Alguno de dos veces es una certificación, pero EPA y y esto que está de moda, no sé si han escuchado algo de Bisc y Unión Europea y demás. Bueno, porque son como tengo que demostrar que mi campo no fue desforestado para producir eh soja, en el caso de Unión Europea, no solo soja, sino cualquier producto que venga del agro. Eh, y esto es un poco lo que hablaba también hoy, los biocombustibles, cómo impactan y qué tienen que demostrar y no pueden competir por el alimento. Entonces, hay como un montón de cosas que hacen que hoy todas estas normas empiecen a jugar fuerte y todas estas normas sin digitalización y sin proceso de digitalización y sin transformación digital es muy difícil poder cumplirla o poder demostrar que que lo que lo podemos hacer. Eh, la mayoría de estas normas son para o por lo menos EPA, por ejemplo, es para biocombustible de Estados Unidos.
+
+
+02:19:10
+
+Pedro Lafluf: Eh, soja responsable también va para va para biocombustibles y acá empiezan a aparecer como nuevos cultivos que empiezan a incorporar distintas reglas. Hasta acá fue la historia de Shima, porque en definitiva hasta esto es lo que tenemos hasta hoy. Ahora, ¿qué empieza? ¿Qué nos empieza a pasar? y tenemos estos desafíos nuevos. La compatibilidad de lenguaje es el desafío más grande que tenemos. Que el sistema de gestión hable el mismo idioma que el sistema nuestro monitoreo, que hable el mismo idioma que el sistema de aplicación y el mismo el mismo idioma de la sembradora y que la sembradora me avise que ya sembró y que ya sembró impacto para poder pagar al contratista. Es lo más difícil de todo. Eh, no se ve. Entiendo que no se vea. Yo igual después les voy a mandar la presentación, pero estos son distintos insumos que tiene el productor cargado y que la base de datos de Cima no lo reconoce porque no tiene un producto que diga, "Che, este producto, ¿cuál es?" Bueno,
+
+
+02:20:15
+
+Pedro Lafluf: hay que cargarlo y hay que asignarlo. Como acá abajo también les puse, estos son productos a que en realidad son principios activos, no son nombres comerciales. Entonces, el productor a la hora de querer trabajar con información necesita saber, bueno, este producto, ¿cuál es? ¿Qué banda toxicológica tiene? ¿Qué impacto ambiental genera, qué concentración tiene? ¿Qué dosis utilicé? Bueno, estos son desafíos que hoy nos encontramos, sobre todo en esta era de la IA, que ahora lo vamos a ver, cómo empezamos con el los MCP y las nuevas herramientas a tratar de meter todo junto a la misma bolsa y cuando le empezamos a hacer preguntas nos encontramos que te dice, "No, vos de glifosato usaste 200 kg y qué producto utilicé y de repente te tira el nombre de un fungicida porque no está bien cargada la base de datos. Entonces, esos son los desafíos que hoy empezamos a tener. Eh, el más grande es la compatibilidad de los lenguajes. Ni que hablar si nos metemos con toda la parte de mapas, que el mapa de una sembradora no es compatible con el mapa de una cosechadora, que no es compatible con una herramienta.
+
+
+02:21:29
+
+Pedro Lafluf: Bueno, ahí son no solo nuestros, sino a nivel general. Esto es lo que tenemos hoy también dentro de de Cima. That's it. Estamos largando una versión beta mañana. Vamos a ver que qué sale. Sabia es una solución nativa que está dentro de la herramienta, eh, que en definitiva le pregunto en lenguaje natural datos sobre, o sea, mejor dicho, información sobre mis propios datos y en paralelo también generamos el MCP que hoy lo estamos usando con las distintas tecnologías. Este es el esto es un gran desafío porque acá sí es donde yo le tiro mi base de dato a Cloud de Cima, le tiro mi base de datos de el sistema de gestión le le tiro si quiero toda la la documentación de eh las normativas ambientales y de repente me encuentro con que hago todo un modelo de negocio nuevo. Esto es algo que está sucediendo en este momento. Es una bomba de tiempo. No sabemos para dónde puede salir. No sabemos muy bien cuánto beneficio va a traer y cuántos dolores de problemas nos va a generar.
+
+
+02:22:45
+
+Pedro Lafluf: Nosotros internamente estamos trabajando mucho en producto con con todo lo que es Cloud y todo lo que Cloud ya sabe de la propia COA. Y yo ahora les traje para mostrarles, bueno, antes que también les quería comentar como los nuevos desafíos, esto de la idea que que les comentaba recién, eh, esto genera desafíos internos porque a nosotros nos desafía un montón a nivel de desarrollo de producto, a nivel de código, a nivel de de lo que les de lo que sea sistema. nos desafía con los clientes y con los usuarios porque hoy ellos tienen la posibilidad de hacer un SIMA a medida. Entonces, a nosotros nos desafía por los dos lados decir, ¿qué le puedo ofrecer a mi cliente que no lo pueda hacer y a su vez que el cliente en dos días no me lo copie y se lo lleve y lo arme él y lo perdamos como cliente. En esa discusión de desafíos internos y externos empiezan a aparecer oportunidades y amenazas, porque lo que se le ocurre a un usuario nuestro que lo hizo para él, no todos nuestros usuarios tienen la capacidad de hacerlo porque no todos tienen el tiempo, ni todos tienen ganas, ni entonces aparecen oportunidades y como les decía, está al alcance de la mano de decir un productor, "Che, yo sé manejar cloud, tengo mi regla de negocio propia desde el teléfono me armo mi propio propia base de datos y trabajo
+
+
+02:24:13
+
+Pedro Lafluf: desde ahí. Eh, son amenazas. Esto es una adaptación mía también, un gráfico donde están las distintas etapas del proceso de digitalización que un poco veíamos base, vamos a llamarlo un productor que no tiene nada y nada hoy es el uso de algún Excel suelto. un banco adoptantes que en algún proceso tenga algo digitalizado. Un adoptante simple es tiene varias cositas probadas, pero una vertical de esas cositas, un procesito lo tiene todo digitalizado y el el hábito adoptante en todo su flujo de trabajo está con toda la la transformación digital a pleno. Estos datos que ven acá abajo también salen del de la encuesta del EMPA y bueno, hay una distribución bastante grande. Casi todos nuestros usuarios a nivel agro están acá. Todos están probando alguna cosita, todos tienen algo, eh, y bueno, y están viendo a ver qué por dónde siguen. Y tenemos el gran desafío, como les decía acá, la nueva era, donde una vez que esto empiece a funcionar y empiece a traccionar y se empiecen a comunicar, la opción va de esto es mi forma de ver, va a ser exponencial.
+
+
+02:25:34
+
+Pedro Lafluf: ¿Por qué le pongo acá oportunidades y amenazas? Esto que están viendo acá es un MVP que hice yo solo. Yo agrónomo, que no tengo ni idea de ni de código ni de nada, pero agarré el cloud interno nuestro que tenemos eh con todas las reglas de negocio dentro de cima. Tengo la ventaja, si se quiere, que como caminé el lote y hablo mucho con los productores, entiendo qué es lo que necesitan y entiendo cuáles son las oportunidades que hoy están teniendo y que necesitan explotar de forma sencilla. Y lo que terminé haciendo fue dos conectores de dos bases metodológicas de dos usuarios nuestros a modo de prueba. Eh, le pedí a a Claud que me diga qué necesito, qué de de para la integración. ¿Cuáles son las APIs? Si la estación tenía API, que me dé los códigos. Le pedí todo. Yo lo único que fui, copié y pegué. Le expliqué mis reglas de negocio, le expliqué lo que quería ver, le expliqué cómo se tiene que formar el gráfico, qué me tiene que mostrar, qué quiero ver.
+
+
+02:26:40
+
+Pedro Lafluf: Y hoy tenemos dentro de cima, esto está bastante funcional para estas dos. una versión beta muy chica, pero yo acá estoy viendo la información en tiempo real de la de la estación y acá este gráfico que estamos viendo acá abajo, esta pantalla que yo les puse acá de captura de pantalla es la integración de una orden de aplicación que yo les decía hoy. Esta orden de aplicación con fecha me dice esta orden la apliqué tal día, tal hora y este y yo acá lo que le dije es las condiciones que se tienen que dar son estas. Si está por fuera de estos parámetros, entonces el semáforo es rojo. Y acá me dice, ¿por qué este semáforo es rojo? Porque esta condición no se cumple. ¿Qué condición? puede servir viente, humedad, temperatura, la que fuese. El productor lo único que tuvo que hacer fue decir, "Che, apliqué tal día a tal hora y esto esto me lo hizo solo." Entonces, esto es una oportunidad La descubrimos, la hicimos y la llevamos a cabo. Es una amenaza, por supuesto, porque esto el día de mañana el productor dice, "Che, no, la verdad no le quiero pagar por esto, ya sé cómo se hace, me lo llevo." Eh,
+
+
+02:27:51
+
+Pedro Lafluf: y acá también como oportunidad, yo en una semana armé esto. Antes capaz que nos llevaba 6 meses este desarrollo, ¿eh? Es un MVP muy rápido y nos permite escalar muy rápido y nos permite sobre todo testear muy rápido. Esto lo pongo porque me gusta, léanlo después. En cuanto a oportunidades, como les decía, hoy el agro es productor de materias primas para alimento y tenemos que conocer muy bien o por lo menos parte de mi trabajo, saber con quién estoy hablando y qué es lo que quiere ver, qué es lo que necesita y cómo cómo él incorpora la tecnología. Esta es la la encuesta reciente del Austral y acá hay un punto que está marcado que dice que de hecho el el número es creo el 80 85% de los productores tienen la percepción de que la tecnología transforma la forma de hacer negocio en el futuro. Están convencidos que el camino es por acá. Es oportunidad. Por supuesto, la nueva era para empresas es una amenaza también y hay que saber convivir. No los quiero aburrir mucho más.
+
+
+02:29:09
+
+Pedro Lafluf: Eh, esto es simplemente como lo último que les quería mostrar en cuanto el el impacto este de los biocombustibles que decía que hablaban hoy. Eh, se decía hace unos años que la población iba a crecer tanto que se iba a tener que multiplicar por cinco, por seis o por 10 días, ya no me acuerdo, la capacidad eh de producir alimentos. en los últimos años se vienen estudiando y bueno, creo que todos estamos leyendo las noticias de que, che, no es tan así, eh, la población viene detayendo, hay tasas de de de reposición, por decir de una forma, que no cumplen. Hay, creo que el número era tres cuartas partes del mundo que no cumple con ese 2.5 eh hijos por madre para poder mantener la el nivel poblacional que tenemos hoy. Entonces esa demanda de alimentos empieza a ser relativa, pero empiezan a aparecer estos nuevos jugadores que hoy hablamos de los SAF y los biocombustible. Más allá de este número y como podrán ver lo que aportan los biocombustibles en un consumo de 105 millones de barriles por día, de barriles de petróleo por día, los biocombustibles sacan 2.5.
+
+
+02:30:29
+
+Pedro Lafluf: Números más, números menos. son bastante groseros los números, ¿no? Pero a lo que hoy es es muy insignificante lo que podemos aportar en cuanto la en cuanto el cambio de matriz energética. Pero el el punto importante es este. Y por qué en el agro la tecnología, la digitalización y los procesos empiezan a jugar. Porque como decía Seba hoy, los biocombustibles exigen trazabilidad, demostrar que tienen menos impacto ambiental que que los fósiles, que bueno que generan un beneficio. Entonces para este pequeño aporte se destina casi el 5% del área mundial de agricultura, el 15% de la producción de maíz. Acá empiezan los cortes de biotanol, de Estados Unidos, de Brasil. Argentina hoy está discutiendo una ley de energía. el 50% de la caña de azúcar de Brasil, el 60% del aceite de soja de Colsa de la Unión Europea. Entonces, el impacto a nivel agro que empiezan a tener estos jugadores nuevos, yo acá lo puse a Drede, Camelini y Carinata por el salto exponencial que tuvieron los últimos años en Argentina. Se habla de Colsa en Uruguay, acá están apareciendo estos dos jugadores donde esto implica todo un cambio en la matriz de producción por la rotación.
+
+
+02:31:49
+
+Pedro Lafluf: por la tecnología, por la trazabilidad, que uno dice, "Che, no es nada, pero un montón." A nivel agro, eh estos nuevos jugadores y estos nuevos driver eh generan todo un cambio en la matriz productiva que llama la llama la atención, ¿no? Vuelvo a lo mismo, son oportunidades y a lo que es digitalización son importantes tenerlos en cuenta. Bien, de mi parte era esto. Eh, no sé, vuelvo a lo mismo. y fui muy rápido. Aceleré a lo último porque no los quería cansar mucho, pero si tienen alguna pregunta, eh, si quedó algo, si quieren profundizar algún tema, quedó super abierto.
+lse posgrados: Buenísimo. Gracias. Muy interesante. Así que gracias también a Sebas por haberlo recomendado. Muy bueno. Parece como amplio, completo. Me encantó.
+Pedro Lafluf: Bueno, muchas gracias.
+Sebastian Mazzilli: Un cuento una para los alumnos que hemos discutido estos días es que muchas de estas aplicaciones no
+lse posgrados: Sí.
+Sebastian Mazzilli: Simon porque es grande y tiene es que muchas de las cosas son este cómodo de ti porque la puedes hacer de capaz te queda tamban bien.
+
+
+02:33:07
+
+Sebastian Mazzilli: Ya hace unos días tenemos un modelo de fertilización y bueno y ha decido venderlo carísimo entonces yo dije, "No, no puedes vender esto." Entonces, en la reunión hice un prom con Cloud COD y, o sea, le copié, la puse interaccionar con mi modelo y generé el mismo modelo, viste, durante la reunión, no sé, más allá de la anécdota que era para ganar, es como que hay como que hay que poner mucha cabeza en qué diseñar que no sea copiable. Y creo que ahí está la porque antes lo difícil era programar y ahora lo difícil es tener la idea.
+Pedro Lafluf: He.
+Sebastian Mazzilli: que aún que te la copien, eh, bueno, no sé, ahí hay como una vuelta rosca que creo que Simba le encontró una vuelta e porque es verdad que no todos los productores lo van a hacer porque ninguno puede, no todos tienen la capacidad de hacerlo, pero bueno, los negocios son los grandes, no sé, ahí hay como como algo para discutir más que nada los que están haciendo otras carreras. Mi hijo estudiaba una carrera de esto y siempre joró, digo, "¿Qué vas a trabajar si yo hago lo mismo que vos sin saber?" Bueno,
+
+
+02:34:04
+
+Sebastian Mazzilli: claramente no no es verdad, pero pero creo que es la pregunta que tiene que hacerse cuando las cosas que van a desarrollar este para
+Pedro Lafluf: Sí.
+Sebastian Mazzilli: adelante, ¿qué puedo hacer que no solo sea el código sino bueno qué valor agregado le puedo eso lo dejo porque me parece que está cambió todo con la inteligencia artificial?
+lse posgrados: Ah.
+Sebastian Mazzilli: Así que bueno, gracias. Okay.
+Francisco Facchini Strohmayer: Pero creo que tal vez ahí eh por ahí Pedro habló de esto de combinar las, ¿no? De lo difícil que es este integrar mucha información de distintos este fuentes y ahí puede haber alguna ventaja competitiva. Pero ahí la pregunta mía es también, ¿hay alguna toma de de información respecto de lo que es satelital o siempre viene el productor la información de estos sistemas que vos mencionaste?
+Pedro Lafluf: Sí, no, en el caso nuestro, nosotros, bueno, más allá del modelo de predicción de rendimiento que les contaba, porque es como el el el ahí usamos NDI,
+Francisco Facchini Strohmayer: el
+Pedro Lafluf: eh, lo que pasa el NDI hoy tiene como mucha usabilidad en un montón de cosas, más allá de del índice, lo que me muestra el índice, el monitoreador cuando tiene la app en el medio del campo está viendo el lote, está viendo el NDBI y en definitiva muchas veces termina yendo al lugar donde el N debe ir está marcando que hay un problema.
+
+
+02:35:20
+
+Pedro Lafluf: Antes tenías que recorrer todo lote y buscando. Ahora vas directamente a donde lote te está diciendo N te está marcando que hay hay un problema. Eso como un dato de como una usabilidad del mismo índice. Después, no sé, se a ustedes en línea, pero hay alguna aplicación que también usa algunos índices de de humedad. Las de las de riego están usando algunos índices de humedad también.
+Sebastian Mazzilli: y como el salto que no se ha logrado incorporar ese son todos los sensores de temperatura, todos los satelital de temperatura que tiene ahí.
+Francisco Facchini Strohmayer: Ok.
+Sebastian Mazzilli: Si hace más calor,
+Francisco Facchini Strohmayer: Yeah.
+Sebastian Mazzilli: una planta cuando hace calor tiende a calentarse o una planta enferma y es como que hay un potencial enorme ahí. La verdad que no lo vas a los papers, vas ahí y eso como que nunca se ha transformado en en un predictor. Después si yo voy al campo y tiene unas manchas horribles, está caliente, bueno, no preciso la temperatura, pero ese tipo de cosas fina y después, perdonan la última, lo que está mucho más barato son los drones.
+
+
+02:36:15
+
+Sebastian Mazzilli: O sea, cualquiera tiene un dron que te permite una imagen de mucho más calidad. Entonces, yo conozco agrónomos que van al campo y dejan el dron corriendo ahí en el lote al lado mientras es como que eso era impensable. Hace unos años tenés esa información a una escala. Es verdad que no es para todos, pero hay como un salto ahí de la información este de imágenes. Escala está aquí.
+Francisco Facchini Strohmayer: el visión por computadora, que de hecho en la en Yeah. La clase anterior justamente se hablaba de eso, ¿no? De que por ahí hay un trabajo muy interesante en términos de visión por computadora en un montón de cosas que por ahí a nivel intensivo tienen lógica, a nivel extensivo no son tan aplicables,
+Sebastian Mazzilli: No,
+Francisco Facchini Strohmayer: pero bueno, era una de las preguntas de hoy,
+Sebastian Mazzilli: así para para las malezas,
+Francisco Facchini Strohmayer: ¿no?
+Sebastian Mazzilli: Francisco,
+Francisco Facchini Strohmayer: Claro,
+Sebastian Mazzilli: si vos logr determinar qué maleza hay, o sea, y y pegarle a la maleza con un aplicador, que eso está resuelto y hoy lo hace pero muy lento.
+
+
+02:37:04
+
+Sebastian Mazzilli: O sea, hoy los sistemas estos que yo mostré es verde, no verde, entonces yo aplico verde, no verde, o sea, eso lo hacen y podes andar rápido. Los sistemas que tipo de agro que son buenísimos, muchas veces son lentos, tienes que andar a poca velocidad para poder detectar la maleza para que entonces bueno ahí hay todo un tema de yo quiero pegarle a la brasca no sé cuánto tener que trabajar con imágenes para que logre ver todas las variantes de esa male y no y no te cultiva. O sea, ahí hay como un una línea bastante interesante de trabajo y después todo lo que es cosecha, este, no los cultivos nuestros, todo lo que pueda identificar distintas este en visión hoy está trabajando en ya en horticultura seguramente lo en cosechar automáticamente cuando está con la coloración. Bueno, ahí es todo un camino, ¿no?, de los sistemas nuestro, pero donde la visión hasta de computadora ha avanzado bastante en hacerlo perfecto y que no sea más o menos que sea perfecto. Sí.
+Pedro Lafluf: Después también hay un tema con las imágenes satelitales que es la frecuencia de del pasaje del satélite.
+
+
+02:38:04
+
+Pedro Lafluf: Nosotros hay algunas algunas ideas que nosotros tenemos que están buenas, pero no son del todo útiles, digamos, ¿no?
+Sebastian Mazzilli: Sin ir más,
+Pedro Lafluf: Si yo tengo un Dale.
+Sebastian Mazzilli: sin ir más lejos, este, este invierno pasó nublado. Nosotros tenemos un sistema con NBI, no anduvo nunca porque en definitiva el corrector de nube nunca lo incorporamos a y no esta no funciona tamban bien y pasó todo el invierno nublado. Entonces, toda la estimación de biomasa para un modelo, los productores terminaron yendo a mano porque no no nos funcionó porque estuvo inusualmente nublado, nunca va más va a pasar, pero bueno, en definitiva, este año se quería usar ese modelo automático y yo que sé, no anduvo. Entonces, pasan cosas que ahí tenes para mejorar con como
+Francisco Facchini Strohmayer: El tema de todo esto tiene que ver con buena información, ¿no? Entonces por ahí está la diferencia donde Sima se puede, digamos, cualquier empresa, ¿no? Diferenciar, ¿no? Buena data. Bueno,
+Pedro Lafluf: Sí. Y y ahí agrego agrego dos cosas. Uno termino el ejemplo que me el otro día justo me mandaba una tesis de de de un alumno de grado que estaba tratando de y creo que una pregunta que surgió hoy también tratar de detectar por imágenes satelitales los silobolsas a nivel de campo.
+
+
+02:39:18
+
+Pedro Lafluf: y encontré un modelito que detecta bastante bien silobolsa y hoy hay
+Francisco Facchini Strohmayer: Arca Tá.
+Pedro Lafluf: como una movida entre el monitoreo de bolsa por sensores que sirven de garantía para crédito en los bancos. Y una de las preguntas que que obviamente cae es decir, "Che, yo tengo un silobolsa y vos pasás eh la imagen satelital hoy y me vuelve a pasar dentro de una semana y poner que la semana siguiente, ¿qué es sentin cada 7 días? Como decía hace recién, por nube no detectó, recién tengo una nueva imagen dentro de 15 días en algo tan delicado como una garantía que el caso este de silobolsa y 15 días capaz que te ya levantaste el silobolsa y ni te enteraste. Entonces, hay mucha cosa de la imagen satelital y la información que brinda que potencialmente tiene uso, pero no es que masivamente para para todo. Eh, y lo otro que les quería comentar también que un poco lo cuando se arrancó la charla hablando del hijo, eh, me parece que lo más importante en todo esto es la estructura de la de las bases de datos, ¿no?
+
+
+02:40:33
+
+Pedro Lafluf: Eh, yo entiendo que hoy Cloud soluciona un montón y como yo les mostraba algo que hice yo muy rápido, eh, pero yo sé que eso a nivel de escala no sé si es tan sólido, no sé si me va a permitir escalarlo a como les mostraba hoy, 10,000 usuarios. No sé hasta dónde, algo así es escalable o no. Entonces, la construcción de la base de datos y el cómo yo voy guardando los registros es un tema hoy no menor y ni me quiero meter en algo que venimos hablando ya hace un tiempo que está la parte de seguridad. Yo creo que ahí tenemos sobre todo eh plataformas como las nuestras, que si bien eh tenemos un montón de área en Argentina y en un montón de áreas y somos muy representativos, no dejamos una empresa de tecnología chica, muy chica. Eh, entonces la parte de seguridad de datos eh no es menor con todo lo que está ocurriendo, mucho menos, pero
+Sebastian Mazzilli: Bueno, yo me voy a tener que ir.
+Pedro Lafluf: bueno,
+Sebastian Mazzilli: Lol.
+Pedro Lafluf: ahora ya se va.
+
+
+02:41:43
+
+lse posgrados: Gracias,
+Sebastian Mazzilli: Gracias a ustedes.
+lse posgrados: Sebas.
+Sebastian Mazzilli: Se nos hizo largo, pero estuvo de verd
+lse posgrados: No, no,
+Pedro Lafluf: Sí,
+lse posgrados: si la clase termina a las 10, así que no se hizo largo.
+Pedro Lafluf: yo pensé que hasta 9:30,
+lse posgrados: No, no,
+Pedro Lafluf: por eso me apuré lo último.
+lse posgrados: no, no, no, no.
+Facundo Quiroga: Eh,
+lse posgrados: Para nada.
+Facundo Quiroga: yo tengo una pregunta más,
+lse posgrados: Dale.
+Facundo Quiroga: puede ser eh para
+Pedro Lafluf: Sí.
+lse posgrados: Sí, obvio. Sebas, si querés ándate. Si necesitas.
+Sebastian Mazzilli: hasta la pregunta.
+lse posgrados: Dale,
+Sebastian Mazzilli: No pasa nada.
+lse posgrados: dale,
+Facundo Quiroga: nada eh para Pablo,
+lse posgrados: dale.
+Facundo Quiroga: como había planteado los MCP como una amenaza. Lo digo, eh, ya que ustedes tienen datos de todos sus usuarios podrían tienen mejor, o sea, pueden armar modelos que sean más que tengan más precisión. Hay una limitante tema legal en eso. M.
+Pedro Lafluf: Eh, sí, claramente nosotros toda la parte del MCP que que estamos creando y demás Má, eh.
+
+
+02:42:39
+
+Pedro Lafluf: es solamente para trabajo de uso interno. Hoy lo estamos usando nosotros internamente. Cuando se lo damos de cara al usuario, el usuario solamente puede trabajar con sus propios datos, con regla de negocio que marca SIMA como regla de negocio de la propia plataforma, pero con los propios datos del usuario, no es que cruzan datos entre los distintos usuarios.
+Facundo Quiroga: No, no. Eh, sí, eso lo me parecía que era así, pero digo, si ustedes pueden usar los datos de todos los usuarios,
+Pedro Lafluf: Nosotros podríamos,
+Facundo Quiroga: o sea,
+Pedro Lafluf: de hecho es una de las, como digo, la amenaza vuelvo a lo mismo, la amenaza del diablito y y el ángel es lo mismo, la amenaza y la oportunidad. El productor puede trabajar muy bien toda su base de datos, lo cual a nosotros nos beneficia porque mucho de lo que está ocurriendo, el uso que se le está dando hoy es que están corrigiendo datos que tenían mal de épocas pasadas. ¿Por qué? Porque le empezó a hacer preguntas, como les decía, les mostraba hoy, le empezaron a hacer preguntas al MCP y el MSP les devolvió cualquier cosa.
+
+
+02:43:43
+
+Pedro Lafluf: ¿Por qué? Porque su base de datos estaban mal. ¿Cuál es la ventaja que tenemos nosotros? Que si nosotros anonimizamos el el dato, nosotros podemos trabajar sobre un modelo de predicción de rendimiento, podemos ponerle un parámetro a ese dato de rendimiento que el propio usuario quiere ver. Entonces, de repente un producto nuestro puede ser, este es el dato para tu zona de todos los usuarios.
+Facundo Quiroga: Claro.
+Pedro Lafluf: Nosotros tenemos como objetivo de siempre, lo que pasa que obviamente eh nuestra propia escala de recursos humanos no nos daba, era siempre quisimos trabajar en comunidad. De hecho, una solución que tuvimos en su momento fue alertas zonales, le llamamos, donde el usuario recibió una notificación cuando un vecino cerca de su lote marcaba una adversidad que para nosotros era una adversidad peligrosa. Y acá es peligrosa por dos cosas, porque genera mucho impacto a muy baja presencia. Entonces, che, te alertamos que tu que el cultivo de un vecino detectó esta enfermedad. Andáis, recorrelo porque se se dice mina por viento y o porque empieza a haber mucha problemática, entonces como que disparáamos dos tipos de alerta,
+
+
+02:44:57
+
+Facundo Quiroga: las alertas.
+Pedro Lafluf: ¿no?
+Facundo Quiroga: No,
+Pedro Lafluf: Le decíamos Facundo Quiroga,
+Facundo Quiroga: bueno,
+Pedro Lafluf: le llegaba un mail a Francisco que decía Facundo Quiroa detectó salmonela. No le decíamos, cerca de tu casa hay un local que lo denunciaron por salmonela.
+Facundo Quiroga: claro, está bueno.
+Pedro Lafluf: Y bueno, un poco ahora lo que queremos hacer es seguir trabajando esa comunidad donde la base de datos de CMA sirva como eso. Che, bueno, mi rendimiento es bueno, malo, regular en relación a no solamente mi propia
+Facundo Quiroga: Buenísim.
+Pedro Lafluf: información.
+Francisco Facchini Strohmayer: Comoña. Tam.
+Pedro Lafluf: Bueno, los chicos de Dad Crea, no sé si si los han escuchado, los chicos de Crea trabajan muy bien su base de datos, muy bien. Es de lo de lo mejor que conozco. Tengo buena relación con ellos y y de hecho nos vinculamos con ellos porque nada, teníamos un montón de usuarios que usaban esa información y lo que terminamos haciendo armando una tabla, una base de datos que pega en el sistema de ellos. realmente crea tiene una parte de inteligencia negocio que está muy buena
+
+
+02:46:12
+
+Francisco Facchini Strohmayer: Sí. Yeah.
+Facundo Quiroga: Buenísimo. Gracias.
+Pedro Lafluf: por favor. No sé si hay más preguntas, dudas.
+lse posgrados: ¿Qué dicen?
+Pedro Lafluf: Si quieren si quieren profundizar algún tema de los que pasé a las corridas, no tengo problema de volver para atrás.
+lse posgrados: Pedro, te voy a pedir que me mandes la presentación. Igual, ¿sabes qué?
+Pedro Lafluf: Sí,
+lse posgrados: Ahora nos escribimos por WhatsApp porque no tengo tu mail.
+Pedro Lafluf: dale. A ver, lo dejo. Es más, mira, lo paso acá al mail por si alguno quiere más.
+lse posgrados: Dale. Y lo puedes poner en la presentación también,
+Pedro Lafluf: Sí,
+lse posgrados: así le queda a ellos por si te pueden contactar y
+Pedro Lafluf: sí. Oye,
+lse posgrados: y bueno, porque yo se las mando en estos días. E, ¿alguien más quiere? Gracias, Pedro.
+Pedro Lafluf: por favor.
+lse posgrados: Me lo voy a guardar. ¿Alguien más quiere preguntar o hacer un comentario? Si no vamos cerrando la
+Pedro Lafluf: Muy bien.
+lse posgrados: clase de hoy.
+
+
+02:47:36
+
+lse posgrados: Bueno, Pedro, gracias eh hoy por con tu debut s
+Pedro Lafluf: Por favor.
+lse posgrados: exitoso porque ha sido una clase muy eh hablada,
+Pedro Lafluf: Bueno,
+lse posgrados: así que eso habla como de interés y está bueno. Así que gracias.
+Pedro Lafluf: bueno,
+lse posgrados: Bueno,
+Pedro Lafluf: por favor.
+lse posgrados: gracias a todos los demás que participaron. vayan pensando, por favor, en el trabajo final. Eh, ahí vi que varios me estuvieron pidiendo el acceso, así que e cualquier duda acá estoy para preguntarme y si quieren contactar alguno de los profesores, vieron que todos super disponibles, eh, Pedro también acá, así que anímense, anímense a escribirles, ellos se recopan. Yo sé que muchos les encanta esto de interactuar, así que eh espero que vayan subiendo más ideas para los trabajos. Sí. Bueno,
+Pedro Lafluf: Bueno,
+lse posgrados: Pedro,
+Pedro Lafluf: chicos, un millón de gracias.
+lse posgrados: no, no a vos,
+Francisco Facchini Strohmayer: Gracias.
+lse posgrados: a vos por participar y nos vemos con los alumnos el martes que viene. Sí.
+Carlos Villalobos: Muchas gracias, Luo.
+lse posgrados: Buenas noches.
+Gabriel Quiroga: Muchas gracias.
+Facundo Quiroga: Gracias. Buenas noches,
+Pedro Lafluf: No.
+Gabriel Quiroga: Nos vemos.
+Francisco Facchini Strohmayer: Ce?
+lse posgrados: Ah.
+
+
+La transcripción finalizó después de 02:49:00
+
+Esta transcripción editable se generó por computadora y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.

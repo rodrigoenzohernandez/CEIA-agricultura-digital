@@ -1,0 +1,1297 @@
+nov 24, 2026
+Agricultura Digital (6/8) - a255b26 - Transcripción
+00:00:09
+
+lse posgrados: Bueno,
+Facundo Quiroga: Buenas tardes,
+lse posgrados: ya vamos terminando. ¿Cómo vienen con los trabajos? Esta es la anteúltima clase.
+Lucas Didone: Yo mandé hace un rato por el form el informe y una primera versión de la presentación.
+lse posgrados: Buenísimo. Los demás, ¿alguien que quiera contar?
+Tomas Moretti: Yo mandé eh tipo la propuesta o la presentación, pero no mandé ningún PowerPoint. No sabía si hay que mandar un PowerPoint.
+lse posgrados: No, no, no, no, no,
+Tomas Moretti: ¿Qué problema con eso.
+lse posgrados: no. Lucas, porque se adelantó porque nada,
+Tomas Moretti: Ah, está bien.
+lse posgrados: todo bien, pero sí. A ver, e la idea siempre es como el ido y vuelta, como escrito y la presentación la hacen al final.
+Tomas Moretti: Claro.
+lse posgrados: De hecho, muchos la hacen unos días antes. Eh, nada, eso lo van manejando ustedes, pero pero quería saber cómo venían. Hoy vamos a tener la clase de eh lechería que viene Rocío con un expositor y bueno, y nos queda ganadería nada más. Me faltó mandarles e la última presentación, eso sí.
+
+
+00:01:34
+
+lse posgrados: Eh, pero bueno, quería saber eso, si e si todo bien con Martín, si quieren hacer algún comentario o si necesitan algo, todo bien.
+Gabriel Quiroga: Todo bien. Yo quizás mandé la primera versión dos veces. Honestamente, no me acordaba si lo había mandado y hoy lo voy a mandar.
+lse posgrados: Buenísimo. Sí, Lucas.
+Lucas Didone: No, una preguntita. Él nos contacta después porque le llegemos que enviarle un mail o algo a Martín.
+lse posgrados: No, él les contesta por mail.
+Lucas Didone: Okay, pero no hay que mandarle un mail, digamos, que ve lo que nosotros subimos y después nos escribe.
+lse posgrados: Sí,
+Lucas Didone: Ok.
+lse posgrados: porque él eh tiene habilitado. Igual voy a aprovechar mientras esperamos que lleguen los demás para pasar el e el examen. Lo voy a escribir. Bueno, ahí le escribí. ¿Pudieron ver? ¿Les sirvió ver los ejemplos?
+Tomas Moretti: Sí, 10 puntos, la verdad.
+lse posgrados: Genial.
+Tomas Moretti: Además, no sabía tamban bien la cantidad de páginas. La mayoría andaban en cuatro, cinco, se páginas o algunos ocho.
+
+
+00:03:14
+
+Tomas Moretti: Sí, sí.
+lse posgrados: Es que es como siempre Ariel dice, ¿no?, que él tiene esta flexibilidad con con esta materia, esta y la de medicina digital, que como son optativas como que no él no le pone muchas e no lo quiere hacer rígido. Entonces hay gente clase de ocho y como les conté algunos hasta crearon algunas aplicaciones y hay algunos que están en el sector entonces que lo usan para sus propios clientes. Es como muy abierto, pero tiene que cumplir simplemente que sea una idea funcional, que sea coherente, que tenga las dos patas, lo de ustedes, la tecnología y la agricultura. E y con eso eso ya es como la base. Si después ustedes vuelan porque o se copan con algún tema o tienen un cliente o quieren hacer la tesis alrededor de esto, eh, está perfecto, todo bien, pero pero la base es esa, así que es como muy libre. Sí, hay hay la verdad que cada corte es muy variada y eso es lo lindo que que es muy muy libre, muy flexible. Entonces está bueno. Bueno, Sony 7. Les paso el examen.
+
+
+00:04:35
+
+lse posgrados: M. Bueno, ahí me acaba de contestar Martín que va a empezar a contestarles, así que estén atentos. Bueno, ahí les comparto. Sí. Okay, acá estamos. Bueno, e tenemos acá como una diferencia. Así que va a estar bueno e que charlen entre ustedes. En la primera pongo más mejor. El cultivo de servicios se siembra con el objetivo de restaurar servicios ecosistémicos en los sistemas agrícolas. Entonces, eh, ¿quién quiere contar de los que pusieron verdadero para aclarar la duda del falso?
+Gonzalo Cuervo: Yeah.
+Gabriel Quiroga: Yo me acuerdo que se mencionaba el cultivo de servicio por ahí se usaba para restaurar un poco los nutrientes en el suelo, la diversidad de los microorganismos también.
+lse posgrados: Mhm. Sí. ¿Alguien más quiere agregar algo? Claro, para rotar la tierra. Sí. Bueno, acá hay otra. Un cultivo de grano de segunda es un cultivo que se siembra con baja tecnología. Entonces, a ver acá quién quiere contar también. Sí.
+Tomas Moretti: Yo del segunda me acuerdo que digamos se siembra después del primero, pero no sé si hay una relación dirta.
+
+
+00:11:51
+
+Tomas Moretti: que se usa baja tecnología o la calidad del cultivo que se use. Creo que no tiene que ver mucho por ahí. Por eso yo yo le puse falso.
+lse posgrados: Así es. Bueno, hoy va al final un montón de de dudas comparando con los otros que venían a full siempre todos sin dudas. La siembra directa es una tecnología de laboreo de suelo de escasa adopción en la región. Y acá este es
+Gabriel Quiroga: sobre ese mencionaron la presentación anterior que ya prácticamente se hacía en
+lse posgrados: refácil
+Gabriel Quiroga: todos lados la siembra directa.
+lse posgrados: total. Sí. Yo me quedo pensando como que la clase pasada es como muy importante en el sentido, no sé, al menos nosotros para los que vivimos en Argentina, ¿no? Porque es es lo que bueno, más allá que no, ganadería y lechería también, pero el suelo, tenemos tanto suelo que que era como una clase reimportante y está bueno
+Gonzalo Cuervo: Yeah.
+lse posgrados: que veamos esto si quedan dudas. Acá no hay nada con las malezas. Acá brecha de rendimiento ambientalmente sostenible hace referencia al rendimiento posible de lograr con un cultivo en un sitio, teniendo en cuenta no solo el máximo posible, sino el impacto ambiental, porque es verdadero.
+
+
+00:13:30
+
+lse posgrados: ¿Se acuerdan?
+Gonzalo Cuervo: Creo que tenía que ver por el hecho que podíamos desgastar el suelo, o sea, va de la mano de lo que habíamos hablado primero de de o sea,
+lse posgrados: Sí.
+Gonzalo Cuervo: el cultivo secundario para retribuir eh nutrientes al suelo. Creo que también va de la mano esto, digamos. Me enfoco en uno y lo destruyo como pasa con las hojas. Después es inútil el el suelo.
+lse posgrados: Tal cual. Bueno, y acá terminamos. Dejo de compartir. A ver, Rocío, ahí entra. Hola,
+Rocío Martínez: Hola, ¿cómo andás?
+lse posgrados: buenas. Justo acabamos de terminar el examen,
+Rocío Martínez: Espérate que Ah,
+lse posgrados: así que
+Rocío Martínez: bueno, perfecto. Genial. Este, buenísimo.
+lse posgrados: Bien.
+Rocío Martínez: Bien, bien, bien. Lo más bien. Este, hoy andaba manejando por todo bien.
+lse posgrados: Sí, sí, me encantó la fotito que me mandaste. Me dieron ganas de estar. A mí me encanta estar en la ruta. No sé, es algo que me queda de de cuando era chica y mi papá que no sacaba, ¿viste?
+
+
+00:15:02
+
+lse posgrados: Y vi tu foto, dije la ciudad mirando acá los edificios.
+Rocío Martínez: Igual el un poco y un poco está bien porque tampoco un exceso,
+lse posgrados: Por supuesto. Obvio, obvio.
+Rocío Martínez: ¿no?
+lse posgrados: Está bueno tener
+Rocío Martínez: Pero yo el viernes tuve una actividad en San José que es el departamento de acá al lado de Colonia y y pasé por todos los climas. Pu viste que está rarísimo. Me fui con sol, se puso negro, llovió, pero fui toda la ruta con el arcoiris acá en el medio. Dije, "Ay, no, qué divino, qué placer." Este,
+lse posgrados: hermoso. Y y allá en Uruguay también están teniendo como nosotros.
+Rocío Martínez: sí,
+lse posgrados: Bueno, igual hace un montón ya tenemos días de sol, que es como un milagro,
+Rocío Martínez: sí,
+lse posgrados: pero le le están como con mucha lluvia y todo muy nublado también.
+Rocío Martínez: sí está como muy raro, como que todos los días llueve un rato. Por ejemplo, anoche de 11 a 12 de la noche llovió un montón y después hoy estuvo soleado, pero no sé, es como lluvia que te solo para arruinarte la ropa que dejaste colgada.
+
+
+00:15:53
+
+Rocío Martínez: Acá igual en el sur falta un poquito de agua.
+lse posgrados: Ah,
+Rocío Martínez: Capaz que en el un poquito este,
+lse posgrados: okay. Viene bien.
+Rocío Martínez: pero sí muy errático está.
+lse posgrados: Rarísimo, rarísimo. No, por suerte estamos siendo, no sé, en las en las provincias hay algunos de los chicos que están en otros lugares, pero en Buenos Aires que ah fue como tan triste, tan, pero viste que hasta te cambia el ánimo y venimos creo que como 7 días por lo menos.
+Rocío Martínez: Sí,
+lse posgrados: Ah.
+Rocío Martínez: sí. No, pero ¿qué fue en octubre que hubo? No sé, como 20 días de lluvia, no sé, una cosa. Bueno,
+lse posgrados: Terrible.
+Rocío Martínez: yo en ese entonces me estaba mudando, pintando paredes, pintando muebles, o sea, todo lo que no se puede hacer con humedad. Bueno, ya estaba haciendo todo eso, pero bueno, ya pasó, ya estoy.
+lse posgrados: Ya está bien. Bueno, bienvenida una vez más, Rob, a nuestra materia de agricultura digital. Los chicos ya saben que vas a dar lechería y que tenés un invitado especial,
+
+
+00:16:49
+
+Rocío Martínez: Bien, buenísimo. Ah,
+lse posgrados: muy copado.
+Rocío Martínez: yo pensé, me puse a hablar, perdón, no les quería sacar tiempo. Pensé que estaban en un recréíito después del examen o algo, pero perdón.
+lse posgrados: No, no, no. Igual siempre algo depende cada uno. Ya hay profesores que son más serios, que no charlan y con otras con vos,
+Rocío Martínez: Ah,
+lse posgrados: con todas las mujeres en general somos más de hablar, pero pero bueno, es como también generar un poco de contexto, ¿no? No entrar.
+Rocío Martínez: bueno, claro. Bien, buenísimo.
+lse posgrados: Bueno, e paso, les voy a pasar la terminología para que vos puedas ver y ellos
+Rocío Martínez: Bien.
+lse posgrados: también de la clase que vas a
+Rocío Martínez: Espérate.
+lse posgrados: dar.
+Rocío Martínez: Ah, para. Ah, la voy a ver.
+lse posgrados: Yo después comparto pantalla ahora mientras voy buscando dónde sale.
+Rocío Martínez: Dale, bien. Vos querés que, bueno, querés que ya arranquemos, no sé si Ah,
+lse posgrados: Eh, no, porque quiero quiero esto que veas lo de la Sí,
+
+
+00:18:00
+
+Rocío Martínez: claro, que ellos lo completen primero. Bien, perfecto,
+lse posgrados: sí, porque es muy rápido.
+Rocío Martínez: genial.
+lse posgrados: Vas a ver que que es muy rápido. Mira, ya dos contestaron.
+Rocío Martínez: A ver, a ver, para que quiero ver qué va saliendo. No.
+lse posgrados: Ahora creo que
+Rocío Martínez: A ver, voy a ver cuántos son. Son cu
+lse posgrados: son nueve, pero bueno, ahí contestaron siete. Comparto.
+Rocío Martínez: son todos varones, no hay ninguna chica.
+lse posgrados: Sí, esta vez sí. Siempre hay chica, ¿viste? Pero esta vez
+Rocío Martínez: A ver,
+lse posgrados: estamos.
+Rocío Martínez: no más. Ah, bueno, bien que sí. Guachera, no. Taxi milk, no. Or voluntario. Ah, bueno, bien. Está bien. Bueno, entonces se van a sorprender con algo por lo menos.
+lse posgrados: Ahí,
+Rocío Martínez: Genial.
+lse posgrados: ahí contestó alguien más. Sí, sí, hay bastante, ¿no?
+Rocío Martínez: Ah, cambió lo de mastitis. Este,
+lse posgrados: Buenísimo.
+Rocío Martínez: bárbaro. Bueno, genial.
+
+
+00:20:20
+
+Rocío Martínez: Bueno, si les parece, eh,
+lse posgrados: Arrancamos.
+Rocío Martínez: bueno, dale, genial,
+lse posgrados: Presénate.
+Rocío Martínez: dale. Genial. Bueno, eh bueno, primero que nada, bueno, Lola, muchas gracias por invitarnos. La verdad que para nosotros es lindo y bueno, y también para mí es una forma que estoy trabajando en Uruguay hace tiempo de sentirme un poco conectada con Argentina. Este, bueno, yo soy Rocío Martínez, eh, soy de formación ingeniera agrónoma, soy egresada de la Universidad de Buenos Aires y y bueno, trabajé muchos años en la Facultad de Agronomía y bueno, ya hace 10 años estoy trabajando No. White, vivo en colonia del Sacramento, voy muy seguido a Argentina y bueno, soy de caballito. Este, y bueno, trabajo, no les voy a contar mi experiencia laboral porque es muy diversa, pero actualmente eh coordino una carrera de de la Universidad Tecnológica, que es una de las universidades públicas que hay en Uruguay y es una carrera técnica especial solo de lechería. es una carrera muy intensa y que tiene la particularidad de un un sistema de prácticas profesionales remuneradas eh en digamos en sistemas comerciales que bueno, es bastante novedoso, o sea, no hay muchas carreras en el Uruguay que tengan esa modalidad.
+
+
+00:21:28
+
+Rocío Martínez: Y bueno, más o menos conmigo vamos a estar conversando una hora más o menos. La la presentación tiene un montón de contenido y bueno, yo voy a ir pasando más rápido, más lento en función de de los tiempos, pero bueno, me interesa que igual les quede por si alguno tiene una inquietud o le interesa en particular el tema que tenga para consultarla. Y bueno, la segunda mitad de la clase la va a dar Alejandro Paladino. Alejandro también es ingeniero agrónomo. Eh, bueno, tiene un doctorado que realizó en Irlanda. posdoctorado es bueno muy muy capo. Este, bueno, y a mí me interesaba invitarlo y a Lola también le parece que es una excelente persona porque él tiene como la mirada desde la academia porque es investigador del CONISET, pero también tiene la mirada de lo que es la actividad privada. Él tiene una empresa de de consultoría y además de de bueno, de alimentos y demás. Entonces, bueno, tiene como una visión muy completa y además es de familia, su papá es productor también de leche, entonces como que tiene todas las miradas en una persona.
+
+
+00:22:24
+
+Rocío Martínez: Entonces, bueno, Alex, se va a estar sumando más sobre las 9:1 o 8:30, no recuerdo bien. Y bueno, nada, no sé si alguno de ustedes capaz me quiere contar si alguno tiene algún vínculo con la producción lechera, si saben algo, si les interesa o quizás un poco cuál es cuál es su formación como y dónde están para para saber un poquito más de ustedes. Entiendo que es una hora polémica para todos, también lo que arranqué muy temprano.
+lse posgrados: Acordate que cuando vos terminas hacemos un pequeño break
+Rocío Martínez: Claro. Sí, si yo ahora chequeo en el Lula.
+lse posgrados: antes de Ale, eh, pero bueno, sí, también los chicos saben que interrumpen directamente, que está rehabilitado, que se habla,
+Rocío Martínez: Ah,
+lse posgrados: pregunta.
+Rocío Martínez: sí puede pasar que como en el correl de la presentación yo no veo las manitos, digo, hablen.
+lse posgrados: que hablen. Sí, sí,
+Rocío Martínez: Este,
+lse posgrados: por eso mismo.
+Rocío Martínez: más o menos para ver, para organizarnos bien, más o menos hacemos hasta 8:30, hacen un corte de 15 minutos y 9 -4 se suma.
+
+
+00:23:27
+
+lse posgrados: Sí, sí,
+Rocío Martínez: Así yo voy viendo.
+lse posgrados: sí. Flexible también. No sé, si vos te es pas, todo bien
+Rocío Martínez: Está genial. Bueno, ¿algún voluntario para contarme qué hace? ¿Qué estudió? ¿Dónde vive?
+lse posgrados: para hacerlo más humano.
+Rocío Martínez: ¿Están todos en Argentina o hay alguno?
+lse posgrados: Ah.
+Rocío Martínez: Porque en otras ediciones hubo algún otros chicos de otro país.
+Lucas Didone: Buenas, Yo me presento,
+lse posgrados: Otros.
+Lucas Didone: provecho.
+Rocío Martínez: Hola.
+Lucas Didone: Eh, yo soy Lucas, yo vivo en Rafaela, Santa Fe,
+Rocío Martínez: Ah,
+Lucas Didone: que es como a 7 horas en Auto de Buenos Aires y es una zona que es como una cuenca lechera, digamos. Hay varias industrias,
+Rocío Martínez: sí,
+Lucas Didone: está Sancor, bueno, que ya están ahí en crisis,
+Rocío Martínez: sí,
+Lucas Didone: pero está ahíolay e la Verónica.
+Rocío Martínez: sí.
+Lucas Didone: Bueno, es una zona que está repleto de fábricas lácteas y tengo muchos familiares y amigos que trabajan en la industria. Yo no, yo me dedico a otra cosa completamente distinta de formación.
+
+
+00:24:21
+
+Lucas Didone: Soy ingeniero en informática y trabajo en la industria del software, pero bueno, me interesa porque ya te digo, vivo en una zona que está rodeada de todo eso y es meramente por interés y
+Rocío Martínez: Claro. Ah,
+Lucas Didone: curiosidad que estoy acá en esfuerzo.
+Rocío Martínez: qué bueno. Ah, bueno, me encanta. Eh, bueno, te cuento a modo de anécdota que en el 2005 Ale y yo hicimos unos ensayos en el Insta de Rafaela, o sea, conocemos un montón. Es es una ciudad preciosa,
+Lucas Didone: Ah, mira.
+Rocío Martínez: relinda, reprolija. Hace calor,
+Lucas Didone: Sí,
+Rocío Martínez: hace mucho calor.
+Lucas Didone: hace mucho calor. Sí, sí,
+Rocío Martínez: Este,
+Lucas Didone: sí, sí.
+Rocío Martínez: pero no tenemos recuerdos relindos de Rafaela, la verdad que y sí,
+Lucas Didone: Ah, mira qué bueno.
+Rocío Martínez: sí, sí, sí. Conocemos bien. Si es como vos decís, bien cuenca lechera. Este está buenísimo. Bueno, bárbaro, muchísimas gracias. ¿Algún otro voluntario?
+Francisco Facchini Strohmayer: Buenas. Eh, ¿cómo recibido? Yo soy Francisco eh Fachini, vivo en Argentina también, pero estuve en diferentes lugares eh en provincia de Buenos Aires y en Tierra del Fuego en particular, este vinculado a la agricultura y a la ganadería,
+
+
+00:25:27
+
+Rocío Martínez: Hm.
+Francisco Facchini Strohmayer: pero no a la lechería en particular, pero pero bueno, estoy como estoy vinculado al rubro más que nada de la gestión administrativa financiera, eh, pero bueno, como cualquiera persona que se dedica a este ruro le gusta, le interesa esta recorrer un poco al campo y y entiende algo.
+Rocío Martínez: Buení.
+Francisco Facchini Strohmayer: Y también estuve vinculado al no sé si conocés a Produsem, que es producción forrajera, que ahí sí a través de eso tienen algunos materiales que están vinculados a la las alfalfas, ¿viste?
+Rocío Martínez: Claro. Sí, sí,
+Francisco Facchini Strohmayer: Más vinculadas a la a la producción este que vos estás
+Rocío Martínez: sí.
+Francisco Facchini Strohmayer: viniendo a contar. Así que nada, eh, eso de mi lado.
+Rocío Martínez: Buenísimo. Bueno, muchísimas gracias. Está bueno que que haya gente con algún vínculo y con algún con interés. Genial. Bueno, no sé si hay alguno más o si no. Bueno, ¿les parece que arranque entonces?
+lse posgrados: Dale.
+Rocío Martínez: Bueno, tengo acá gente que sabe, así que me da más presión que otras veces.
+
+
+00:26:42
+
+Rocío Martínez: Este, espérate que vamos a compartir
+Francisco Facchini Strohmayer: Cero.
+lse posgrados: la humildad de la
+Rocío Martínez: Cerramos acá. Bueno, ahí ya lo ven en modo presentación.
+lse posgrados: Sí.
+Rocío Martínez: Este, bueno, genial. Bueno, acá brevemente yo les puse un poquito cómo va a estar estructurada la presentación, darles un contexto, un panorama mundial que me parecía importante, aunque es no es tan divertido, pero bueno, eso les quedan los los datos como para consultarlos. un poquito de algunas particularidades de la lechería en Argentina, una parte un poquito más sintética de lo que es en Uruguay, porque bueno, la realidad es que, o sea, es bastante parecido a Argentina y bueno, yo también estoy como más involucrada quizás hace unos cuantos años a la realidad de acá. Después algunas particularidades de la leche como alimento y como producto. Ya después una síntesis de lo que es la la producción de leche y al final cerramos con algunos desafíos de la actividad o del sector en la actualidad, que eso también va a dar pie a lo que a lo que va a ser la presentación de Alejandro.
+
+
+00:27:48
+
+Rocío Martínez: Sí. para hablar un poquito de de bueno, de lo que es el contexto mundial. A mí me parecía importante eh estos datos, bueno, yo los revisé, esta clase la habíamos dado en junio, bueno, no han cambiado, no se han actualizado las fuentes, pero o sea, esto estaría vigente. Eh, acá en esta gráfica lo que les queríamos mostrar es cómo va aumentando en los últimos 20 años lo que es el consumo mundial de lácteos. Sí, ahí en las barras lo tienen por por digamos per cápita y lo que pueden ver en la en la línea roja es cómo aumenta, tienen el consumo de litros y cómo va aumentando la la producción, la población mundial. Entonces, bueno, lo que se ve es es consistente que como está aumentando la la población, también está aumentando el consumo. Sí. Y lo que es importante, digamos, para nosotros, digamos, para los que trabajamos en esto, es que el consumo mundial al día de hoy está por debajo de lo recomendado por la Organización Mundial de la Salud, ¿sí? En la mayor parte de los países. Entonces, ¿esto qué quiere decir?
+
+
+00:28:56
+
+Rocío Martínez: Que hay posibilidades de crecimiento, es decir, que el consumo de leche hay una tendencia a aumentar, se espera que siga aumentando, con lo cual vamos a necesitar mucha leche y nosotros vamos a tener trabajo. Sí. Acá esto quizás no importan tanto los valores absolutos, pero sí que que ustedes vean lo que son, digamos, digamos el tamaño de las barras para que ustedes tengan consideración. Esto es lo que es lo que la producción de de distintos países, la producción de leche de cada país. ¿Sí? Entonces, pueden ver que todos los países de la Unión Europea son los más productores seguidos de Estados Unidos, la India y China. ¿Sí? Y entonces si ustedes se van para abajo, pueden ver más o menos en la mitad de lo que es Argentina y más abajo lo que es Uruguay. Como que la la producción en litros totales es muchísimo más chiquita. Sí, pero lo que tiene de importante es que estos tanto Uruguay como Argentina tienen eh digamos con lo que producen cubren todo su su mercado interno y tienen un excedente como para exportar.
+
+
+00:30:05
+
+Rocío Martínez: Sí. Y entonces van a ver que en lo que son exportadores pasamos a estar abajo, como en estas gráficas a estar muy arriba. Sí. Acá yo para este sí no es tan nuevo porque el IFCN es una fuente que es media restrictiva y yo no ahora no tengo acceso acá. Eh, estos son algunas características generales de lo que son países de América Latina porque bueno, en otras ediciones había chicos de otros países y me parecía que estaba bueno mencionarlos. Este, entonces acá, bueno, lo que pueden ver son los distintos países, más o menos, para que ustedes se den una idea de la magnitud, la producción en millones de toneladas, el número de tambos o o de sistemas de producción de leche, los tamaños del rodeo, es decir, cuántas vacas suele haber en cada establecimiento en promedio y las toneladas que produce cada vaca. Sí, acá quizás como interesante es ver que tanto Argentina como Uruguay tienen tamaños similares que rondan entre en promedio entre 120 y 150 vacas en ordeñe. Y si miramos otros países como por ejemplo Brasil o por ejemplo, no sé, Nicaragua, por decir algunos, son tambos muy chiquitos.
+
+
+00:31:15
+
+Rocío Martínez: Es decir, que hay muchas unidades productivas con menor cantidad de animales. Sí. Pero bueno, esto es como más o menos para que ustedes tengan una idea. Y otra quizás pueden ver diferencias que también hay en lo que es la producción individual. Eso está principalmente explicado por cómo se alimentan a las vacas y demás. Pero acá digo, ya que estamos todos entre argentinos y uruguayos, podemos ver que Argentina y Uruguay son muy parecidos acá. Eh, bueno, esto también tiene que ver con un poco el tamaño de de los establecimientos, pero bueno, esto capaz que lo pasamos para no detenernos tanto. Esto me parece que es importante porque es algo que para nosotros como argentinos eh es es un común diferencial, digamos, para el sector que nos si ustedes se fijan acá tenemos un mapa del mundo que está pintado de distintos colores. ¿Sí? Y lo que está representado en este mapa son los costos de producción. los dólares, digamos, por cada 100 kg de leche. Sí, esta unidad SCM quiere decir solid corrected milk y es como digamos una forma de llevarlo a a una unidad común, pero es una forma de expresar la los kilos de leche.
+
+
+00:32:28
+
+Rocío Martínez: ¿Sí? Entonces, lo que podemos ver es que en marrón oscuro el costo cada 100 kg es mayor a $60. Después en naranja, que tenemos varios países pintados de naranja, entre 40 y 50. Y lo que podemos ver es que tanto Argentina como Uruguay están en las zonas verdes. ¿Sí? Que es decir, es decir que los costos de producción son más bajos. Entonces, eso es una ventaja comparativa porque quiere decir que podemos producir de manera más barata que otros países. ¿Sí? Y eso, por ejemplo, al momento de exportar es una ventaja. Sí. Y acá esto yo se lo se los adelanté en las en el gráfico de las barritas azules. Acá lo que podemos ver es también un mapa del mundo donde vemos que hay países que están pintados de verde con con circulitos verdes y otros con rojo. Y acá lo que vemos es que los que están pintados de verde son los países que tienen un excedente, o sea, que cubren su mercado interno y que tienen un excedente para exportar. En cambio, los países que están pintados de rojo son los que tienen un déficit y que sí o sí tienen que importar la leche.
+
+
+00:33:35
+
+Rocío Martínez: Entonces, es por esto que países como Argentina y Uruguay que tienen ese excedente, o sea, cubren su demanda interna y además tienen bajos costos de producción, empiezan como a tener importancia en lo que es este rubro. ¿Sí? Y fíjense la cantidad de países, sobre todo países en vías de desarrollo que en los cuales va a aumentar la población, la población va a empezar a tener un mayor poder adquisitivo, va a poder adquirir alimentos de de mayor calidad. Entonces, bueno, o sea, hay por eso es que se espera que que la demanda, digamos, mundial continúe en aumento y por eso es importante que nosotros podamos cubrirla. Bueno, acá este es un ranking donde, bueno, podían ver pueden ver como acá subimos, como pasamos este Argentina es como un cuarto exportador, eh, y bueno, Uruguay está un poquito más abajo, no, perdón, acá en este está arriba. Esto en función de la de la fuente, digo, Argentina puede estar arriba, abajo, pero digo siempre está entre los primeros 10, al igual que Uruguay, hay distintas eh diferencias en función de la fuente. Y acá quizás comentarles a modo que de comentarles que el producto principal que se comercializa en el mundo, o sea, la leche como tal, es un alimento que tiene mucho contenido de agua, eh, y bueno, entonces no es no es como conveniente transportar agua.
+
+
+00:34:51
+
+Rocío Martínez: Entonces, bueno, el producto que más exporta es la leche en polvo entera, ¿sí? Que es en realidad es un producto que tiene poca diferenciación, tiene un montón de valor en sí mismo porque cuesta un montón producirla, pero es un producto relativamente simple. También se exporta manteca, quesos, este, y quizás productos más diferenciados, fórmulas infantiles y demás, pero bueno, lo que más se exporta a nivel mundial es la leche en polvo entera. Quizás un desafío para la industria, para estos países, es empezar a posicionarse como exportadores de lácteos con algunas como con más valor, digamos, productos que sean eh un poco más más caros. Sí. Entonces, por ejemplo, no sé, acá con Aprol está, por ejemplo, sacando una leche en polvo con un porcentaje un poquito más alto de grasa. Entonces, bueno, es un producto por el cual van a obtener un precio diferencial y demás. Bueno, para contarles un poco de Argentina. Acá lo que podemos ver es dónde está ubicada, dónde están, dónde se concentra la mayor parte de los tambos en la Argentina. Y podemos ver acá tenemos un zoom como digamos a la mitad del país y podemos ver que que bueno que está la provincia de Santa Fe como el compañero con una gran cantidad de tambos, lo que es Córdoba, lo que es La Pampa, lo que es Buenos Aires, lo que es Corrientes también, este y y en general están asociados los tambos, si bien hay un desplazamiento de la actividad porque compiten mucho las otras actividades como la
+
+
+00:36:25
+
+Rocío Martínez: agricultura y demás En general, los tambos están ubicados, tienen que estar en lugares donde el suelo sea bueno. Sí. ¿Por qué? Porque, ¿qué pasa? Porque las vacas tienen las vacas lecheras tienen requerimientos muy altos, tienen que comer alimento de calidad y esos alimentos se producen en suelos buenos. Sí. Y también con temperaturas relativamente amigables. Sí. En general las vacas son, bueno, después lo hablamos, pero en general son más mucho más tolerantes al frío que al calor. Este, quizás en Rafaela pasan un poco calor, pero bueno, hay algunas estrategias para que lo pasen mejor, pero sí están asociados en general a lugares con buenos suelos y con buenas distribuciones, en general a sus cercanos también a las ciudades como para poder garantizar el abasto, digamos, es decir, que los productos lleguen y demás. Acá nada, para que les quede un poquito cómo se cómo se distribuye lo que es la producción eh por provincia. Este más o menos un podemos decir que la mayor parte está distribuida un tercio en Buenos Aires, un tercio en Santa Fe y un tercio en Córdoba.
+
+
+00:37:33
+
+Rocío Martínez: Este y bueno, y el resto está distribuido en otras provincias. Sí. Y acá, bueno, esto sí es para que lo vea solo si alguno le interesa. Hay algunas características que diferencian estas cuencas lecheras. En general, por ejemplo, si hablamos lo que es la zona abasto, que es todo lo que bordea Buenos Aires, son tampos quizás más pequeños. Este, y podemos verlo, eh, podemos ver, por ejemplo, por eh, ah, no, acá no tengo la cantidad de vacas por tamo, pero bueno, son tirando a tambos más chiquitos y si nos vamos, por ejemplo, a lo que es la zona de Córdoba o lo que es la zona de Santa Fe, tenemos tambos mucho más grandes. Sí, en general en lo que es la forma de producir. Bueno, y acá lo que tienen que es interesante es la cantidad de tambos que hay por cuenca, por por digamos por por zona. Sí. Fíjense que lo que es Abasto Norte y Abbas Abasto Sur son más o menos unos 500 tambos, un poquito menos. Y en Santa Fe Centro hay 2500. Sí. Este, en general se observa una es ocurre tanto en Argentina como en Uruguay, que el número de establecimientos viene eh cayendo.
+
+
+00:38:44
+
+Rocío Martínez: Sí, en general se ve una tendencia a que hay menos tambciendo en tamaño. Bueno, acá también medio esto lo paso medio rápido, pero bueno, esto es una encuesta que se hizo hace un tiempo en el INTA, eh, que caracteriza, digo, no evaluó todos los tambos, pero evaluó un gran número de tambos. Entonces, bueno, acá en estas barras de arriba podemos ver lo que es el lo que son los casos y lo que es el digamos la distribución de las superficies, ¿si? el el tamaño de nectáreas. Entonces, lo que podemos ver es que cerca de un 40% están entre 100 y 200 haáreas, que serían tambos de medianos a chiquitos. Sí. Después un 20% entre 200 y 300 y los tambos grandes son muy son menos. Sí. Después acá podemos ver la cantidad de de cabezas, digamos, de vacas eh que hay en cada tambo, de vacas en ordeñe. Y también esto, esto lo que se donde se ven los mayores porcentajes, este27 y este 22 corresponden a tamaños de tambos medianos a chiquitos, ¿sí? En promedio entre 50 y 150 vacas.
+
+
+00:39:57
+
+Rocío Martínez: Este, y después sí, obviamente también hay hay tos más grandes, pero como que el promedio serían tambos medianos y pequeños. Bueno, esto de acá del costado ya es no es tan importante. Eh, bueno, y acá un poquito es a modo de como para cerrar esta parte de más numérica, como bueno, una tendencia en los últimos 15 años que fue sucediendo con con lo que es el número de tambos y con lo que es la producción. Y bueno, lo que podemos ver es que hay una tendencia a que cae el número de tambos totales. Sí, acá esto está separado en lo que son tambos pequeños de menos de de 2000 L por día de producción y tambos más grandes. Lo que se ve es que cae el número de tambos totales, aumenta la proporción de tambos más grandes y se observa como un aumento en lo que es la producción individual, pero con menos vacas, digamos. Hay como menos vacas pero más productoras. Ahora cap eso, bueno, después les queda y si alguno le interesa les pasamos más información. Este, lo bueno es que bueno, está hay una página esa de que yo saqué varias de las gráficas que es el observatorio de la cadena láctea, que tiene muchísimos datos tanto de industria como de la parte de producción primaria para Argentina y compara también con el mundo y
+
+
+00:41:17
+
+Rocío Martínez: con con Latinoamérica. Bueno, para hablar un poquito de de Uruguay, lo voy a pasar bastante rápido. Acá me parecía no más interesante contarles que la lechería en el Uruguay se encuentra como en una L, digamos, como en todo el costado que pega con Argentina, lo que es Paisandur, Rio Negro, Soriano y Colonia y lo que es el sur, ¿sí? Lo que es Colonia, San José, Florida y Canelones, digamos, como en esa L donde yo estoy medio en el medio de en el vértice, digamos, es donde se ubican la mayor parte de los tambos. Yeah. Bueno, contarles que, bueno, en Argentina estaban más cerca de 8000 tambos. Acá en Uruguay eh estos datos, estos 3000 ya no quedan. Yo le diría que estamos más cercanos a los 2000. Si bien esto lo saqué de la página actual, eh se se ve esa tendencia y que están cerrando los establecimientos y un poco lo que yo les comentaba, esta importancia de lo que es la exportación, ¿sí? Que cerca del 70% de la leche se de la de la leche que se produce en el Uruguay se exporta.
+
+
+00:42:18
+
+Rocío Martínez: Y bueno, capaz contarles que sí cada día hay más restricciones a la exportación porque hay más requerimientos de de digamos distintas garantías que se van pidiendo y bueno, a veces se cierran algunos mercados y bueno, hay que explorar otros o bueno, hay que ir, digamos, haciendo las cosas de manera diferente para para no perder el acceso y demás. Ahora acá específicamente hubo un problema con Rusia por un por un producto este pero bueno, nada, lo que todo eso tiende a que uno tenga que hacer las cosas un poco mejor. Y bueno, y en promedio, como les comenté antes, el tambo promedio tiene unas 140 vacas y unas 120 ha eh, perdón, unas 220 ha, lo que sería un tambo mediano a chico. Sí. Y algo que me parecía importante contarles es que, bueno, acá yo les muestro, les señalo un montón de instituciones públicas y privadas como bueno, el el Instituto Nacional de la Leche, que es un organismo del gobierno que que nuclea a todos los actores de la cadena, eh digamos a la industria, a la academia, a los productores, digamos, de la producción primaria, lo que se línea la el Instituto Nacional de Investigación Agropecuaria, que es el equivalente al INTA de Argentina, la Universidad de la República, acá quizás porque es un país pequeño, hay mucha articulación y en este sector en particular se trabaja mucho en conjunto.
+
+
+00:43:38
+
+Rocío Martínez: Este se investiga de manera complementaria para que no investiguen todos lo mismo. Eh, hay mucha investigación destinada a las necesidades reales de los productores. Entonces, bueno, me parece que es bastante interesante la forma en que se trabaja acá. Este, hay mucho vínculo, bueno, con gremiales, con cooperativas, etcétera. Bueno, para hablar un poquito de la leche específicamente, eh, contarles que, bueno, que es un es un alimento de muy alto valor valor nutricional, este tiene muy tiene bueno, un alto contenido de grasa y de proteína y lo que tiene que quizás es un diferencial es que tiene los aminoácidos esenciales. Sí, los aminoácidos son como la unidad que forma las proteínas, este, y bueno, en la leche están todos los aminoácidos esenciales, que son los que el cuerpo no puede producir, entonces sí o sí hay que incorporarlos en la dieta y además, obviamente, fuente de calcio, fuente de vitamina, fuente de fósforo y demás. Contarles que en el mundo la leche que más se comercializa es la de vaca, seguida por la de búfala, de cabra y de oveja.
+
+
+00:44:43
+
+Rocío Martínez: Este que bueno, hasta donde yo sé, al menos en Uruguay, solamente leche fluida se conside vaca. Este, sí. se pueden conseguir quizás quesos u otros productos de de cabra o de oveja. Bueno, para contarles un poco de genética, ahora yo les puse bastantes fotos para que después las vean. Este, contarles que, bueno, esto en Argentina y en Uruguay es muy parecido. Yo en la la el gráfico de torta es de Uruguay, pero esta tablita chiquita es de Argentina, pero es más o menos lo mismo. La raza que predomina es el Olando o el Holstein, que es la típica vaca blanca con manchas negras, la que se ve normalmente. Este, y bueno, dentro de eso hay distintos subtipos. Capaz que no no me voy a detener tanto con esto, eh, pero bueno, es la raza que predomina. Hay una variante americana que quizás es de un tamaño un poquito más grande y hay una variante neozelandesa que es un poquito más chica, pero en sí mismo son la misma raza. Sí. Y después está la vaca shersey, que es, no sé, la vaca de la heladería Munchis, no sé si alguno se acuerda, que es la vaca marroncita como con pestañas largas, este, y bueno, y después hay distintas cruzas, pero en sí predominan más o menos en un 80% o más lo que es el Orlando Holstein y sus cruzas.
+
+
+00:45:57
+
+Rocío Martínez: Bueno, acá tienen algunas fotos de distintas variedades de blando negro con blanco. Acá otra. Esto está gordito. Acá les puse que también hay colorado, este que pero digamos predomina el negro. Esas son las shersey. Estas vacas son un poquito más chiquitas y lo que tienen es por vaca producen menos litros que una olando, pero con más contenido de sólidos. Entonces, quizás esto está, digamos, el tipo de vaca está bastante eh es un poco de gusto. Quizás hay productores que les gusta más una raza que la otra, pero también en general cuando la leche se va a elaborar, ya sea para quesos y demás, ese rendimiento está asociado al contenido de sólidos. Entonces, leche con más sólidos, este, rinde más. Entonces, en general eh eso puede hacerlos que que se vuelquen quizás a esta raza. Esta es una cruza cuando se cruzan las holstin las solando con la shersey que quedan unas cosas mediadas que los pelajes quizás no son tan lindos, pero son vacas que tienen características productivas muy buenas este se adaptan mejor a lo que es el pasto, tienen mejores respuestas en a lo que es el pastoreo, a lo que es reproducción y demás.
+
+
+00:47:09
+
+Rocío Martínez: Y bueno, esto es esto es muy está muy difundido también. Bueno, este es un normando, que era un ejemplo de una cosa quizás un poco más rara que es una vaca doble propósito. Si ustedes se fijan, es un poco más gorda que las que vimos antes, porque es una vaca que también es es como de de leche y de carne también. Y acá, bueno, unos terneritos. Estos son de mi trabajo, así que como son más raros se los puse. Bueno, acá contarles esto se los paso rápido, pero obviamente, bueno, la selección genética uno puede seleccionar por distintas características que le sean de interés, como puede ser la fertilidad, la calidad de la leche, la el contenido Eso. sólidos, principalmente la grasa o la proteína. Y ahora lo que se han se están usando son como índices, o sea, indicadores, o sea, eh eh cálculos que yo hago para eh quizás predecir el mérito genético, pero en más de un carácter, eh en base a más de un carácter. Entonces, por ejemplo, en Uruguay se está usando mucho lo que es el IEP, el índice económico productivo, que tiene en cuenta el rendimiento, la grasa, la proteína, este, entonces como bueno, no solo selecciono por una cosa, sino por más de una.
+
+
+00:48:23
+
+Rocío Martínez: Sí. Y bueno, acá, bueno, obviamente hay bases de datos, digo, donde está donde muchos productores suben sus su sus valores, digamos, esa esa base de datos genéticas se va nutriendo. Bueno, ¿cómo se paga la leche? Esto no miren los valores porque este es un valor muy viejo de otro trabajo en el que yo estaba que ahora no me dieron permiso a poner el recibo, así que esto no es tan nuevo. Pero bueno, contarles que en general tenemos bonificaciones, es decir, el productor recibe más dinero en función del porcentaje de proteína de su leche, del porcentaje de grasa y el volumen es como que descuenta. Sí. O sea, porque lo que yo lo que más le interesa a la industria son los los sólidos, la grasa y la proteína. Y después hay bonificaciones. Lo que también se ve es, por ejemplo, los recuentos bacterianos es otra cosa que, bueno, hay hay límites de tolerancia que tienen que estar, por ejemplo, por debajo de 50,000 y son un reflejo de lo que es la calidad higiénica, es decir, qué tan prolijo, qué tan higiénico fue ese ordeñe, el tratamiento de esas vacas y lo que son las células somáticas.
+
+
+00:49:36
+
+Rocío Martínez: Este, que bueno, porque las células somáticas son como un reflejo de la mastitis. Sí, la mastitis es una bueno, una infección de la glándula, una inflamación de la glándula mamaria que tiene distintos grados, este, desde subclínico, clínico, este y demás. Es una enfermedad que provoca muchísimas pérdidas porque primero que nada baja la producción, la vaca está incómoda, está combatiendo una una patología, altera la calidad de la leche, sí es leche que se debe descartar, produce gastos también por tratamientos, porque las vacas se tienen que tratar, incluso hay vacas que se son crónicas, que se tratan varias veces y se va pasando por distintos tratamientos y cuando no se cubran se decide descartarlas. Entonces, bueno, es como la enfermedad como más importante desde el eh digamos en los sistemas de producción de leche. Y bueno, entonces la la la industria premia o eh o sea, digamos, no, en realidad, digamos, solicita que esté por debajo de determinada cantidad estas células somáticas este y bueno y si no empieza a penalizar y bueno, ¿qué es lo que hace que varíen estos factores? la proteína.
+
+
+00:50:49
+
+Rocío Martínez: a la grasa, las células somáticas y demás, varian genética, varian dieta, por ejemplo, la grasa sí se puede eh se puede mover eh bastante a través de la dieta. En cambio, lo que es mastitis o recuentos bacterianos están más asociados, por ejemplo, al manejo, ¿sí? A lo que son, por ejemplo, lugares donde se echan los animales. Si los animales se echan en lugares con barro, eh, sucios, están como con más predisposición a a enfermarse de mastitis. si el ordeñe no es limpio, si la máquina de ordeñe funciona mal o no es o no se lava bien. Bueno, todo eso predispone a a lo que es la mastitis. Bueno, ahora para pasar un poco a lo que es en verdad divertido, a mí me parecía como importante ir a lo básico, que en realidad es como los lo más importante de todo, que es bueno, ¿qué es qué particularidad tienen los rumiantes, o sea, dentro de ellos la vaca lechera que los hace tan importantes para para todo, ¿sí? Este, y bueno, quizás lo central acá en esta diapoo que ustedes pueden ver es una célula animal y una célula vegetal.
+
+
+00:51:56
+
+Rocío Martínez: No sé si se acuerdan esto de biología del secundario, pero quizás la principal diferencia es que las células vegetales, que en este caso es la la de mi derecha, este, tienen pared celular, ¿sí? O sea, están rodeadas de eh de pared celular y quizás y las células animales, ¿no? Entonces, la principal diferencia que tienen los rumiantes o digamos los digamos las vacas, lo que son las cabras, las ovejas y demás, a diferencia de nosotros, los monogástricos, los perros, los chanchos, es que ellas, las vacas pueden obtener energía a través de lo que es esta pared celular. Sí, nosotros no la aprovechamos, o sea, la podemos comer. Nosotros comemos lechuga y nos comemos esa fibra, pero no podemos obtener energía de esa fibra. En cambio, las vacas, bueno, los rumiantes sí pueden. Acá, bueno, esto es como un detalle, bueno, es una imagen de microscopio de lo que es una célula vegetal con sus paredes. Bueno, esto es como digamos el contenido, digamos, cómo se analizan esos componentes, pero bueno, estos son, digamos, la pared celular está compuesta, valga la redundancia, por estos compuestos.
+
+
+00:53:09
+
+Rocío Martínez: Y esto es lo que nosotros no podemos digerir, lo que es la pared celular. Lo que sí podemos digerir es el contenido, lo que hay adentro, que son almidones, azúcares y demás, pero lo de los bordes no lo podemos digerir y sí es lo que pueden digerir los rumiantes. Y bueno, ¿y cómo es que lo hacen? En realidad eh ellos ellas no tienen, digamos, ellas tienen un estómago verdadero como nosotros, o sea, un o sea donde en el cual se produce digestión enzimática, es decir, que se producen enzimas que degradan los alimentos a en a pedacitos, digamos, más pequeños que se pueden absorber. Yeah. Pero además tienen en el rumen, ¿sí? Que es es no es un estómago, se dicen que tienen cuatro estómagos, pero no, en realidad tienen tres preestómagos y un estómago verdadero. En el rumen, que es uno de esos preestómagos, lo que tienen es un montón de microorganismos. Es como una gran cuba de fermentación y en realidad esos microorganismos son los que degradan la fibra. Sí. Eh, la vaca va a rumear, que la rumia es como es la acción de, digamos, la vaca agarra un bocado, lo mastica, lo traga, lo regurgita, lo vuelve a masticar.
+
+
+00:54:25
+
+Rocío Martínez: Ese proceso de la rumia tiene como objetivo eh disminuir el tamaño de partícula, es decir, que los pedacitos sean más chiquitos y que aumente su superficie de contacto para que los microorganismos se puedan adherir y degradarlo. Sí, esos microorganismos producen unos compuestos que se llaman, bueno, ácidos grasos volátiles y esos se absorben a través de las paredes del rumen y son una fuente de energía. Sí, eso pasa en simultáneo a la digestión enzimática como la nuestra. Si nosotros a la vaca le damos una galletita, va a seguir el camino que seguiría en nosotros, o sea, una digestión enzimática, pero si le damos un pasto, sigue este camino. Sí, es un ejemplo medio brut grotesco, pero esa es como la idea. Sí. Y a su vez estos microorganismos, o sea, la primer ventaja que tienen es que aprovechan un alimento muy barato como es el pasto, o sea, que solamente necesita agua y sol para crecer. Eh, lo pueden convertir en una proteína de alto valor biológico como es la leche o como es la carne, pero además esos mismos microorganismos pasado un tiempo se van de ese rumen y van al estómago verdadero y a su vez son también digeridos.
+
+
+00:55:40
+
+Rocío Martínez: Sí. Y son una fuente de proteína para la vaca. Entonces también se dice que pueden aprovechar eh esos esa lo que se llama la proteína microbiana. Y bueno, capaz no todo es tan bueno, está bueno que también lo remarquemos porque yo eso lo tenía más largo y lo corté un poquito. Este, otra ventaja es que en general eh pueden aprovechar, bueno, está no, eso ya es muy específico, pero sí es importante saber que un subproducto inevitable de la digestión de los rumiantes, o sea, tiene la ventaja de que aprovechan el esta fibra que nosotros no podemos, la convierten en un producto de altísimo valor, pero la consecuencia es que es que ellas emiten lo que es el metano, ¿sí? a través principalmente del eructo, ellas eh producen lo que es metano, que es un gas de efecto invernadero, producen también dióxido de carbono y también lo que son las las deposiciones eh emiten, digamos, producen lo que es óxido nitroso, ¿sí? que son todos gases de efecto invernadero. Se está trabajando muchísimas estrategias, aditivos para bajar estas Pero en realidad es como algo que pasa, o sea, es como es propio del proceso.
+
+
+00:56:55
+
+Rocío Martínez: Sí, se puede disminuir o mitigar, pero nunca va a dejar de pasar. Sí. Entonces, bueno, eso es como digamos lo malo, pero bueno, en líneas generales podemos decir que si yo soy eficiente en cada parte del proceso, estas emisiones caen. A ver, por ejemplo, una cosa que es altamente ineficiente es tener una ternera o no sé, una vaquillona que se me termine muriendo antes de producir leche. ¿Porque qué? Porque esa vaca estuvo emitiendo y al final terminó sin producir nada. Sí. Entonces, bueno, si yo voy haciendo mejor todas las partes del proceso, voy de manera indirecta controlando o digamos haciendo más eficiente esa producción. Bueno, esto ya se los expliqué que que era lo de la rumia, que bueno que lo es esa remasticación y en general se dice que bueno, ¿cómo es el día de una vaca? Bueno, en promedio se dice que una vaca consume 8 horas, o sea, come 8 horas, rumia 8 horas y descansa 8 horas. Esa sería como digamos la agenda de la vaca, por decirlo de alguna manera. Y algo que es importante en ese proceso de la rumia, de esa remasticación, se produce mucha saliva y esa saliva que es en general eh, o sea, es como la idea es que mantenga las condiciones de del pH del rumen para que esos microorganismos trabajen bien y puedan degradar la fibra, el pH del rumen tiene que estar cercano a la neutralidad y esa saliva base como de buffer para regular eso.
+
+
+00:58:28
+
+Rocío Martínez: Sí, hay algunas patologías que ocurren que se llaman, por ejemplo, acidosis, que es cuando por algún motivo disminuye el pH del rumen y eso trae un montón de de consecuencias negativas. Entonces tiene como la doble función de ayudar a que se degrade el alimento y además que funcione que que funcione bien el rumen. Bueno, acá tienen una imagen de digamos de lo que son las lo que son digamos los preestómagos y el estómago verdadero. Y bueno, acá esto es un poquito una síntesis de lo de lo que ya les comenté. Ah, bueno, esta era la gráfica del metano que yo no se la está que ya se los conté antes, este, y demás. Bueno, capaz comentarles que digamos no no importa como que digamos no contamina lo mismo, no sé un no sé un un litro de metano que un que, o sea, no es no es lo mismo, pero bueno, se trabaja en general, se lo lleva unidad a una unidad común para poder comparar. Bueno, ¿cómo se produce la leche? Esperen que voy a mirarla ahora para no pasarme.
+
+
+00:59:39
+
+Rocío Martínez: Estamos bien. Bueno, ¿qué es lo primero que tiene que ocurrir para que se produzca la leche? A ver si alguno se le ocurre. M. Me voy a tomar un mate así, así no muero en el camino. Ay, perdón. Lo primero que tiene que ocurrir para que se produzca la leche es que tiene que haber un parto, ¿sí? O sea, tiene que nacer un ternero, ¿sí? Y en el momento del parto es que comienza lo que es eh el ciclo productivo de la vaca. Normalmente, bueno, en la actualidad la mayor parte de los sistemas utilizan lo que es la inseminación artificial, que es la foto que yo les puse acá abajo. Este, y bueno, pero igualmente en algunos sistemas, este, sí habiendo toros o por ejemplo lo que es bastante común es que se deje un toro de repaso, o sea, las vacas se inseminan, eh, una persona las insemina y, bueno, en el caso de que alguna vaca no haya quedado preñada, el toro lo detecta y, bueno, en realidad él después termina montándola.
+
+
+01:00:42
+
+Rocío Martínez: Entonces, bueno, ahí de esa manera te aseguras que todas las vacas se preñen. El objetivo general es que todas las vacas se preñen y que todas las vacas tengan un ternero por año. Sí, la gestación de una vaca, para que se den una idea, es dura 9 meses y 10 días. ¿Sí? Este, entonces, bueno, un objetivo es lograr un parto por año, es decir, por año tener un ciclo productivo. Sí. y la vaca, bueno, una vez que pare, enseguida la, digamos, los primeros ordeñes se apartan porque se produce lo que es el calostro, que es este, digamos, lo que son, por ejemplo, los rumiantes nacen con no nacen con inmunidad. La mamá en la panza no le pasa inmunidad. Este, a nosotros en los seres humanos sí la mamá ya le pasa al bebé inmunidades de la panza. En la en el caso de los rumiantes, ¿no? Pero sí le pasa en esa primer secreción que es el calostro. Sí, que para que el ternero quede bien inmunizado es importante que lo tome rápido, o sea, apenas nace.
+
+
+01:01:44
+
+Rocío Martínez: Este, también que el calostro de la mamá sea de buena calidad y demás, pero es importante que lo tome y esa leche, digamos, no puede ir al no puede mezclarse con la otra leche porque que no eso se ordeña aparte y bueno, en función de cómo trabajen se puede almacenar o se puede descartar porque digamos el ternero no toma todo el calostro que produce la mamá. Bueno, esta curva es media complicada, pero es como bastante importante porque quizás una diferencia de lo que son sistemas ganaderos de carne a lo que son los sistemas de producción de leche es como que conviven muchos estados fisiológicos en en un mismo momento. S. Entonces, es como que hay muchas cosas que tener en cuenta a la vez. Sí, es como, no sé, para mí es bastante interesante, pero bueno, porque a mí me gusta, pero es como es más complejo. Acá lo que podemos ver en el momento cero, digamos, tenemos lo que es el parto, ¿sí? y 12 meses después tenemos otro parto. Entonces, estos serían los meses. Yo quiero que haya un parto y a los 12 meses haya otro.
+
+
+01:02:50
+
+Rocío Martínez: ¿Sí? Entonces, acá lo que podemos ver, vamos a mirar primero la roja, la gráfica roja, que es la curva de producción de leche. ¿Sí? Cuando la vaca pare, la empieza a producir leche y esta empieza a aumentar de manera gradual. Sí. se produce un pico cercano a los a los dos meses más o menos y después empieza naturalmente a decaer. Sí, va bajando, va bajando, va bajando, va bajando y llega un momento sobre el mes 10, bueno, la leche va bajando, pero ¿qué pasa si yo quiero volver a tener un parto al mes 12 de este primer parto? La vaca en algún momento de estos 12 meses se va a tener que volver a preñar. Entonces, eh, ¿qué va a pasar? Esa vaca que parió, yo le voy a dar un tiempo y la voy a volver a a inseminar. Sí. Entonces, a los más eso va a ser más o menos a los 3 meses, porque a los 9 meses, digamos, cuando vuelva a ser el mes 12, la vaca va a tener su nuevo parto.
+
+
+01:03:59
+
+Rocío Martínez: Sí. Pero, ¿qué pasa acá? ¿Qué tiene que pasar? Yo quiero que esa vaca vuelva a parir en buenas condiciones, ¿sí? Porque esta vaca va a estar muy exigida porque producir leche es costoso energéticamente. Entonces, más o menos dos 2 meses antes del siguiente parto, yo la seco, es decir, le corto la producción de leche de manera artificial y la dejo dos meses sin producir leche para que se recupere. Entonces, yo acá voy a tener una vaca que no tiene ternero en la panza, pero que produce leche. Acá voy a tener una vaca que tiene un ternero en la panza del mes 3 al 12 y del mes 3 al 10 vaca que tiene un ternero en la panza y que también produce leche. Entonces, se se combinan tres situaciones, ¿sí? diferentes. Por otra parte, ¿qué pasa con el peso? ¿Qué pasa con el perdón, con la curva azul? lo que es el consumo de materia seca. Acá la vaca cuando pare, acuérdense que su demanda empieza a aumentar porque esa producción de leche empieza a crecer y son animales que están genéticamente seleccionados para producir leche, es decir, que todo lo que coman lo van a mandar a leche.
+
+
+01:05:15
+
+Rocío Martínez: Este, pero vienen como con el consumo restringido. Sí. Acá vamos a ver que en lo que es el periparto, que lo vamos a ver más adelante, el periparto, lo que es el periodo de transición, que son los días antes del parto y los días posteriores, es un momento de mucho estrés para el animal porque porque le ocurren un montón de cambios y el consumo no está en su máxima expresión, está en parte limitado. está en parte limitado porque la vaca tiene un ternero gigante que le está ocupando un montón de volumen y que no le deja consumir en su máxima expresión y además por cuestiones hormonales, pero bueno, empieza a estar exigida energéticamente con el consumo restringido. Entonces, ¿qué qué hace? ¿Qué qué ocasiona eso? Que el peso corporal caiga, ¿si? Que la vaca pierda estado, ¿sí? Entonces, yo lo que esta caída es también inevitable, sería como la producción de mi tano, no la puedo evitar. Lo que sí puedo hacer es disminuirla, ¿sí? es hacer h tomar medidas de manejo para hacer que esta caída sea lo menos posible y que se estabilice y revierta también lo antes posible.
+
+
+01:06:21
+
+Rocío Martínez: Entonces, ¿cómo hago esto? Bueno, empezando a estimular el consumo de materia seca. ¿Sí? Si ustedes ven, el consumo empieza a crecer y esto, esta tendencia al descenso se empieza a estabilizar cuando el consumo está en su baja, en su máxima expresión. Entonces acá sigo con consumos altos. Como la producción de leche va bajando, la vaca se empieza a acomodar y al final cuando yo ya la seco es donde ella donde cuando se está acercando al final de la lactancia, digamos, a partir del mes 8, que ya gasta destina menos a la producción, ella puede empezar a recuperar reservas corporales. Sí. y así y ya con este estos dos meses ya digamos de en la mejor condición, es decir, sin producir es donde ya se recupera y alcanza el siguiente parto en buenas condiciones. Sí, esto es muy importante y es como un poco la clave de todo porque en los momentos cercanos al parto es donde ocurren la mayor parte de las enfermedades, la mayor parte de la mortandad, la mayor parte de patologías que quizás no maten a la vaca, pero afecten mucho lo que es la lactancia siguiente.
+
+
+01:07:30
+
+Rocío Martínez: Entonces bastante clave el manejo en esos momentos. Esto lo voy a ah no, lo que viene después sí lo voy a pasar un poquito más rápido. Este contarles un poco, bueno, cuáles son los requerimientos de una vaca lechera. Como ya lo comentamos, lo que es la fibra para obtener energía y para que el rumen funcione correctamente, tienen requerimientos de energía que se cubren con la misma fibra, pero también yo necesito suplementar con alimentos energéticos, por ejemplo, con grano de maíz y necesitan proteína. Sí, que la proteína en realidad tiene una función estructural, o sea, todo el organismo es, o sea, el hueso, o sea, el músculo, todo es proteína y además para la producción, o sea, para producir leche necesitan también proteína. Y si pensamos en el destino de estos nutrientes de digamos de la energía y de la proteína, estos se destinan para mantenimiento, que es decir, para mantener los procesos vitales como la respiración, la digestión, este la movilidad, lo que es la actividad voluntaria, ¿sí? Que es la actividad de caminar, de desplazarse, de echarse lo que es la producción y lo que es la gestación.
+
+
+01:08:42
+
+Rocío Martínez: O sea, es esa energía se va a destinar a estas a va a tener estos destinos acá. Este un ejemplo de una tabla de requerimientos. Esto se usaba cuando cuando Ale y yo estudiábamos. Ahora, esto obviamente se lo puedes pedir a un programa, pero bueno, eh vos tenés acá, por ejemplo, tabulados, cuáles son los requerimientos de todos los nutrientes para vacas en función de su peso corporal y de su nivel productivo. Entonces, bueno, vos buscas cuánto necesitas y buscas cómo se lo aportas en la dieta. Bueno, esto capaz, bueno, esto es interesante, capaz contarles que que bueno, tanto en Argentina como en Uruguay, la mayor parte de los sistemas son de base pastoril, es decir, de base pastoril a cielo abierto. Sí, quiere decir que las vacas salen y consumen, pastorean y consumen el pasto de manera directa. Sí. En hay otros países en los cuales predominan los sistemas eh estabulados o encerrados que ahora en más en las diapo más adelante los tenemos, pero quizás una particularidad de lo que son los sistemas pastoriles. Acá lo que podemos ver es cómo varían en la en las barras verdes y celestes cómo varían las necesidades de la los kilos de alimento que necesitan vacas y vaquillonas.
+
+
+01:10:02
+
+Rocío Martínez: Sí, vaquillonas son, digamos, las vacas que que están en su primer parto y las vacas son las que tienen más de más de un parto. Entonces, vemos que esto varía a lo largo del año, si no es igual siempre tenemos picos de consumo que están asociados a picos de producción y después lo y en la en la curva roja lo que podemos ver es cómo crece el pasto, ¿si? El alimento más barato y el que es la base de la alimentación y vemos que esa producción tiene picos también. un pico en el otoño y un pico en la primavera, pero vemos que esa esa demanda de las barras celestes y verdes no está sincronizada con lo que es la producción de forraje. ¿Sí? Entonces, en algunos momentos yo voy a tener un excedente de forraje, como por ejemplo acá en la primavera, y en algunos momentos voy a tener un déficit, como por ejemplo acá o en el invierno. Sí, para esto en general las estrategias que se utilizan es suplementar con alimentos comprados como puede ser maíz, distintos tipos de suplementos.
+
+
+01:11:07
+
+Rocío Martínez: Y otra estrategia que se usa es diferir el forraje, es decir, pasar de los momentos en los que me sobra, reservarlo de distintas maneras, que una es el encilado y otra es el el la confección de eno para utilizarlo en otros momentos en que me falte. Sí. Bueno, acá esto es una descripción de alimentos, pero esto capaz que sí lo pasó medio rápido. Este, bueno, y tienen ahí algunas fotos. mirando la hora. Este, entonces, bueno, tenemos estos, por ejemplo, son ejemplos de un forraje conservado. Es es un eno, si es que es un un pasto, digamos, que se conserva por deshidratación, se le va el agua. Entonces, por eso es que Acá tenemos esto que probablemente lo hayan visto en la ruta, que son los silobolsa, este, que acá se pueden almacenar distinto tipo de alimentos como silajes, se puede eh se puede almacenar grano húmedo, se puede almacenar grano seco y demás. Digamos, el silobolsa es como la forma de conservar, digamos, sería el contenedor. Adentro puede haber distintos alimentos. Después acá tenemos una pastura de alfalfa, tenemos granos, tenemos un pelet, que pelet es la forma de presentación.
+
+
+01:12:22
+
+Rocío Martínez: Este pelet puede estar compuesto de distintas cosas, puede tener más proteína, puede tener más energía y después, bueno, hay distintos tipos de de aditivos. Bueno, acá algunas fotitos de vacas en pastoreo. Estos son ejemplos de de silajes. Este, así como les comenté que eleno es un forraje que se conserva por deshidratación, los silajes se conservan por acidificación. Sí. El material que el más frecuente es el la planta entera de maíz, o sea, la planta con con los con los con los digamos con los maíces, se pica con una determinada cantidad de humedad, se compacta para eliminar el oxígeno y se produce eh unas reacciones que bajan el pH y esa acidez conserva el alimento. ¿Sí? Entonces, en tanto no le entre no le entre agua y no le entre aire, que se mantenga ese medio anaerobio, o sea, se mantenga ese pH bajo, el forraje puede durar un montón un montón de tiempo. Sí, para eso hay que cuidar que las bolsas no se rompan, no estén agujereadas. Este, este, por ejemplo, está perfectamente cubierto y con peso.
+
+
+01:13:33
+
+Rocío Martínez: Bueno, la verdad es que no es tan común ver esto porque en general está, no sé, medio destapado cuando llueve se moja y demás, pero bueno, es una forma de de conservar forraje y de cubrir esos baches que tengo en el año. Estos son otros tipos. Bueno, acá en la sobre la derecha tengo enos en forma de rollos, que son los circulares, y en forma de fardos, que son los rectangulares. Y acá en Uruguay se usa bastante lo que es el silopac, o sea, que es el rollo envuelto. Esto tiene como contra, bueno, obviamente el costo del empaquetado y el costo del nylon, pero tiene la ventaja que no se que no se moja y que dura mucho más. Por ejemplo, este fardo de acá se va a mojar. Posiblemente la capa de arriba se pudra en los primeros, no sé, 20 cm. En cambio, esto dura mucho más. Sí. Bueno, acá algunos ejemplos de concentrados energéticos y proteicos. Este, tenemos, bueno, la soja y sus sus subproductos, tipo la harina de soja, son como el alimento proteico por excelencia y lo que es el grano de maíz es el el concentrado energético también, digamos, como más representativo, pero bueno, hay otros también.
+
+
+01:14:39
+
+Rocío Martínez: Esto es la forma de entregar la comida. Acá lo que podemos ver es eh las vacas pastorean de manera directa y y bueno, en algunos tambos eh No se les da nada afuera, pero en otros tambos se puede dar lo que se llama ración mezclada, eh, o TMR, eh, donde en este mixer, que es, digamos, como una gran procesadora, se mezclan los distintos alimentos y se entregan en algún comedero, por ejemplo, como este de acá de la derecha, ¿sí? Y ahí puede haber, por ejemplo, ¿qué puede haber ahí? Puede haber silaje, puede haber una fuente de fibra como algún eno, puede haber grano de maíz, puede haber eh, no sé, afrechillo de trigo, puede haber eh otros componentes y y bueno, y ahí se suministra la dieta. Y la idea es que esto también mezcla porque la idea es que las vacas seleccionen lo menos posible, o sea, que digamos que coman un bocado con todo lo que yo le puse y no que se pongan a separar. Este, y bueno, y también otra, esto es bastante es puede o no eh darse ración en sala.
+
+
+01:15:46
+
+Rocío Martínez: Sí, algunos eh en general acá eh digamos es depende. Hay gente que no le gusta dar nada en el ordeña y hay gente que que sí da ración en sala y acá normalmente se dan alimentos peleteados este que se suministran en el momento del ordeña. Sí. Y acá comentarles que, bueno, lo más frecuente es que se ordeñen dos veces por día. En algunos tambos se ordeña tres y en otros hay algunas experiencias de trabajar con un solo ordeña al día, pero lo más común es que se ordeñe dos veces por día. Bueno, acá esto es medio a modo de gráfico. Si yo voy a un campo, a un tambo, ¿qué me voy a encontrar sembrado? Que voy a encontrar en pie acá. Esto es un un ejemplo de un tambo real. Lo que yo voy a encontrar, lo más probable es que encuentre pasturas, que son los potreros pintados de verde. Probablemente algunas de esas pasturas estén ya cerradas, es decir, que los animales no entren a comerlas y yo las reserve para hacer un eno o un o un silopac y probablemente haya algún cultivo para para hacer eh para hacer algún silaje, digamos, algún alimento con más densidad energética, como por ejemplo un maíz o un zorgo para después hacer ese proceso de conservación y y entregar en otro momento del año.
+
+
+01:17:03
+
+Rocío Martínez: O sea, me voy a encontrar potreros con distintos cultivos o o especies en pie. Bueno, para pasar un poquito a lo que son sistemas de producción, este, les comenté que que bueno, el más frecuente es lo que se en Uruguay y en Argentina son lo que son sistemas pastoriles a cielo abierto, donde ¿Qué es lo que los caracteriza? En parte dónde está la vaca, o sea, dónde pasa tiempo la vaca y qué es lo que come. Si, esa es quizás la lo que lo que diferencia los sistemas de producción. En un sistema pastoril, el alimento principal es el pasto. Eh, se suele dar, se puede o no dar concentrado en la sala de ordeñe y se suplementa eh se puede suplementar con ración parcialmente mezclada. Yeah. Es decir, esa mezcla que se daba con el mixer de distintos tipos de alimentos. Si acá vemos un ejemplo de las vacas, bueno, pastoreo y comiendo en una pista de alimentación. Por ejemplo, donde yo trabajo, en el tambo que yo trabajo, se da se da pastoreo, digamos, las vacas pastorean y reciben concentrado en la sala, no se les da nada aparte.
+
+
+01:18:11
+
+Rocío Martínez: Sí, porque es un tambo que bueno que se pretende que sea lo más pastoril posible, pero por ejemplo yo hoy estuve en dos que tenían pista de alimentación y que sí daban esta ración complementaria con el mixer, pero siempre lo central es priorizar el consumo de pasto. Y después están los sistemas encerrados o estabulados. Y hay tres tipos de comunes de encierro que son los encierros eh digamos a cielo abierto, los dryots, que son básicamente corrales este con con comederos que bueno, obviamente tienen que tener sombra, tienen que tener acceso a agua y demás. Eh, están lo que son las camas calientes, que acá, bueno, en Uruguay están creciendo bastante. Estas vacas están en general en un corral, o sea, no salen a pasto y reciben una dieta mezclada que tiene todos los nutrientes. Sí, estas vacas no pastorean. Sí. Y lo que hay abajo es un sustrato que suele ser acerrín, este puede ser algún tipo de afrechillo y demás, que eso en determinadas condiciones de de humedad y y de temperatura mezclado con la bosta genera como un, o sea, un se generan reacciones que hace que digamos que no esté contaminado y que los animales se puedan echar
+
+
+01:19:28
+
+Tomas Moretti: M.
+Rocío Martínez: ahí. Obviamente para que las vacas estén acá de manera confortable, esto tiene que estar dimensionado de manera tal que tienen eh tienen indicaciones de metros cuadrados por animal, se tiene que lograr determinada temperatura, no le tiene que entrar agua porque a veces si llueve de costado se hace un barrial, el sustrato se cambia periódicamente, o sea, hay que tener tiene un cierto mantenimiento. Sí. Y acá en la derecha lo que podemos ver es un fristol, este que acá las vacas este tienen es lo mismo, es digamos lo que cambia es dónde se apoyan. En general pueden ser camas de goma o camas de arena. Está es importante también que estén bien dimensionadas, por ejemplo, no sé, que tengan el largo suficiente para echarse cómodas. A veces si están mal dimensionados, no sé, se les sale como un poco la cola para fuera y están incómodas. Y bueno, y ellas acá pueden circular por los pasillos, este, y demás. Y acá a veces lo que se hace en Uruguay es como una cosa medio a medias, si se quiere.
+
+
+01:20:32
+
+Rocío Martínez: Estos sistemas encerrados tienen costos de producción más altos que lo que son los quizás los pastoriles, este, pero a veces en alguno y y la idea es que tengan que digamos se pagan, si se quiere con altas producciones de leche. Sí, porque todos estos movimientos, estas dietas y demás son caras. Muchas veces lo que pasa es que si las vacas en la cama caliente no están produciendo tanto, no sé, la sacan un turno a pastorear, entonces es como un híbrido este. Entonces, bueno, por eso aquí les puse la aclaración que puede haber pastoreo eventual, digamos, no está bien ni mal. Lo ideal sería que que no sé la verdad. Bueno, y acá un sistema que es más novedoso es este es un es un plano de una vista superior de lo que es un sistema robotizado voluntario. Ustedes imagínense que el ordeño es una tarea que es tediosa, o sea, las vacas se ordeñan todos los días, se ordeñan en invierno, en primavera, en Navidad, de, o sea, todo después de tu cumpleaños, después de tu fiesta de 15. Es un trabajo bastante sacrificado y bueno, por eso es que en el mundo están creciendo lo que son los robots de Ordeñe.
+
+
+01:21:47
+
+Rocío Martínez: Y un sistema particular que acá en en Uruguay hay es son los sistemas voluntarios de, o sea, es robot, pero la vaca se va a ordeñar de manera voluntaria. ¿Sí? ¿Cómo se logra esto? Acá lo que podemos ver es un anillo que tiene, estas son puertas de aparte. Las vacas están identificadas de manera están de manera individual y estas puertas se setean en función de los permisos que tiene la vaca. Entonces, por ejemplo, eh si no se ordeñó, yo no la dejo seguir, por ejemplo, para acá porque yo quiero que venga para acá. Entonces, bueno, es voluntario, entre comillas, o sea, yo voy seteando las puertas de manera tal que siempre haya un un estímulo que la mande a donde yo quiero. El estímulo suele ser la comida, suele ser una parcela sin pastorear. Este, entonces, bueno, se va logrando que vayan solas. Sí. Bueno, esta es la vista, digamos, así es es el es voluntario. Este, digo, es el el robot de Iña la Estanzuela, que es una estación experimental que acá está acá 20 km.
+
+
+01:22:58
+
+Rocío Martínez: Esta, bueno, esto es una vista de arriba. Acá, por ejemplo, tiene a modo de estímulo, este es un comedero donde se les da ración, pero si por ejemplo esta vaca, ya comió la ración que le tocaba, no le abre la puerta. Ella puede intentar entrar 500 veces que no la va a dejar. Y por ejemplo, si le vuelve a tocar ración a las 6 horas, ahí sí le da permiso. Sí. O lo mismo con el permiso para ir al ordeña. Esto, bueno, coloca las pesoneras solas. Eh, también tiene sensores como, por ejemplo, de conductividad eléctrica, que es una manera indirecta de de detectar si tiene mastitis, etcétera. Obviamente se mide la producción de leche al momento y este es un este es un robot que no es voluntario. Sí. en este sistema. Esta es una calecita, pero acá una persona, digamos, en el lo que es voluntario, la persona tiene que fijarse si que alguna vacación ordeñar que se haya quedado rezagada en la parcela y demás, pero no está ordeñando, ¿sí? Ni está llevando ni trayendo vacas en este sistema de producción robotizado.
+
+
+01:23:59
+
+Rocío Martínez: Sí, una persona tiene que llevar y traer las vacas. Sí. Este, pero fij esto, imagin, fíjense todos los puestos de ordeñe que hay. Y acá había dos. Sí, este son distintas escalas, son distintas distintos objetivos también. Sí. Bueno, esta es una vista de atrás, cómo se ve. Y bueno, a modo como de síntesis, quizás pensar en qué se diferencian estos sistemas. Este, bueno, quizás que tienen costos diferentes, este, tienen distinto riesgo ante escenarios climáticos, este, variables, porque, por ejemplo, los sistemas los los sistemas pastoriles, digamos, y las bases del pasto son muy sensibles a la a lo que son los los efectos climáticos, pero pero un sistema en el cual yo tengo que dar el 100% de la comida, que en algún momento también tuve que producir y cosechar, también tiene riesgos. Este, quizás los sistemas encerrados tienen más riesgo ante cambios en los precios de insumos. digamos, ante las cosas que se compran tienen distintos niveles de producción. En general, los sistemas de producción pastoril son trabajan con producciones más moderadas y los sistemas de producción encerrados con producciones más altas.
+
+
+01:25:13
+
+Rocío Martínez: tienen distintas necesidades de infraestructura, distintos requerimientos de personal, distintos desafíos ambientales, porque imagínense que vacas en pastoreo están, digamos, bosteando en la parcela, están como devolviendo parte de los nutrientes al suelo. En cambio, en sistemas encerrados, todos esos, toda lo que es la bosta y todo lo que es la orina queda almacenado en algún en un lugar y yo lo tengo que lo tengo que tratar, o sea, tengo que hacer algo con eso. hay distintas alternativas, pero no lo puedo dejar ahí amontonado. Entonces, bueno, requieren sistema de tratamiento de fluentes, después esos efluentes se tratan, se aplican, etcétera. Este, y bueno, quizás como una reflexión, no hay ni buenos ni malos. Incluso desde el punto de vista del bienestar animal, uno asocia quizás el animal en pastoreo en una situación más natural, pero imagínense una vaca en una parcela que no tiene agua en pleno verano, que no tiene sombra, no está bien. Y quizás una vaca que está en un sistema estabulado con un ventilador, con una con un spray o digamos con eh digo, puede estar mejor, o sea, que que todo es relativo, digamos.
+
+
+01:26:17
+
+Rocío Martínez: Realizadas bien las cosas, todos los sistemas son buenos, incluso todos los sistemas dan plata porque uno puede ganar plata con bajas producciones, pero muy bajos costos, o puede bajar ganar plata con mucha producción y costos muy altos. ¿Cómo estamos de ahora? Ah, párate que Ale me dio, me pidió permiso para que alguien entre. Le dieron, perdón.
+lse posgrados: Sí,
+Rocío Martínez: Ah, está genial.
+lse posgrados: sí, sí. Ya está dentro.
+Rocío Martínez: Ah, está genial. No, lo recién veo el celu. Perdón. Este, y bueno, acá esto capaz que lo paso medio rápido para ir a una parte que me parece interesante. Bueno, ¿qué animales o categorías me encuentro en un tambo? O sea, esto es otra complejidad, otra diferencia quizás con los sistemas ganaderos, que yo voy a tener un montón de animales de distintas de distintas edades. Sí, yo voy a tener lo que son las vacas en producción o las vacas en ordeñe, o sea, vacas que se están ordeñando dos veces por día. Voy a tener vacas secas, o sea, vacas que ya no están en producción, pero que están gestando en lo que es el preparto, que es ese periodo que la dejábamos sin producir para que recupere estado corporal.
+
+
+01:27:28
+
+Rocío Martínez: Y voy a tener vacas en lo que se llama periodo de transición o periparto, ¿sí? que es más menos, o sea, 21 días antes y 21 días después del parto. Además, voy a tener todo esto implica distintos. Imagínense que voy a tener las vacas en producción en un lugar, las vacas secas en otro lugar, las vacas en periparto en otro lugar, o sea, tengo distintos ambientes, tengo distintas dietas, tengo que tener distintos cuidados, voy a tener las terneras, que son, digamos, las vacas más chiquitas, digamos, que son las futuras vacas en producción. Voy a tener la recría, que son, digamos, las terneras un poco más grandes, que son las hembras que decido conservar para que sean mis futuras hembras en producción. Voy a tener o no toro, si si lo utilizo para algo, esto puede no estar. Y el ternero macho hay distintas alternativas. Este, más o menos la proporción de nacimiento cuando una vaca pare más o menos es 50% y 50 de que sea macho, 50 de que sea hembra. A veces se utiliza el semen sexado, que es inseminarla con un semen que hay más probabilidades de que la que digamos que el ternero sea hembra, este que en general se utiliza en baquillonas, este, pero bueno, los machos es una decisión de la empresa y es muy variable criarlo y venderlo como ganado
+
+
+01:28:47
+
+Rocío Martínez: de carne y otras empresas lo que hacen es se lo tratan de sacar de encima lo antes posible y eso en general está asociado al precio de la carne y al precio de los concentrados. Sí. Este eh y en general hay personas que que digo que se dedican solamente quizás pequeños productores que que van comprando en distintos tambos a medida que nacen los machos los van comprando, entonces juntan y lo y los crían. Sí. Entonces, bueno, acá algunas imágenes de lo que son las vacas en producción que pueden estar a pasto o en un sistema encerrado. Esto lo que son las vacas secas. Este, bueno, esto ya es muy específico, pero en general las vacas en este periodo de de preparo y transición no tienen que pastorear por, bueno, por cuestiones metabólicas. Este, en general están con dietas eh sin acceso a pasto, con dietas con otros eh con otros componentes y en general, imagínense, piensen en una mujer que está por tener un bebé, o sea, son vagas que tienen que estar en un ambiente cuidado. Oh. limpio, este, con reparo, o sea, con sombra, o sea, tienen que estar tranquilas, este, no tienen que estar en un barrial, este es como un periodo muy sensible porque porque está la vaca está sometida, o sea, tiene muchas exigencias eh físicas, tiene también el tema del cambio de grupo porque un en el momento del parto va a dejar de estar con su grupo de prepararto y va a pasar a estar con con las vacas en ordeñe.
+
+
+01:30:18
+
+Rocío Martínez: Entonces, es un momento en que hay que tener mucha atención. Bueno, estas son terneritas acá. Bueno, estas se pueden criar de manera individual. Este es un ejemplo de una amamantadora automática donde también está seteada para que toman determinada cantidad de leche, están identificadas con con esta caravana en la orejita y bueno, si ya tomó lo que le toca, va a intentar entrar y no le va a dar hasta que vuelva a tener permiso, porque también si toma mucho también le puede hacer mal si toma mucho de golpe y demás. Es es un ejemplo de una guachera muy linda, donde huachera es el lugar donde están las terneras que que se van a quedar. Entonces, acá lo que podemos ver es que el ambiente está seco, que el ambiente tiene pasto, que tienen reparo tanto como para el viento como para la sombra. Este, bueno, tienen agua, justo ahí en la foto no sale, pero acá podemos ver que tienen capitas también como para se pueden poner eh capitas para darles más abrigo. Obviamente en la realidad se puede, lo que podemos ver es muy variable, se pueden ver cosas muy lindas y se pueden ver también cosas bastante espantosas, pero pero bueno, la idea es que cada vez las cosas espantosas pasan menos porque bueno, pues también se está trabajando mucho en lo que es bienestar animal y básicamente porque se está intentando convencer a los productores de que haciendo las cosas mejor y y garantizando bienestar animal también se se produce más.
+
+
+01:31:42
+
+Rocío Martínez: Entonces, bueno, como esa es la herramienta que tenemos los técnicos como para hacer que los productores hagan mejor un las cosas. Este, bueno, esto como algunas reseñas, que qué tenem qué es importante, por ejemplo, en las vacas en producción que se ordeñan en general en la mayor parte de los tambos dos veces al día. Tengan en cuenta lo que es esta exigencia para las personas. Sí, porque Ale les va a contar que parte de lo de lo que son eh tecnologías nuevas están quizás no tan pensadas en aumentar la producción, sino quizás más pensadas en hacerle la vida más fácil a la gente que trabaja. Yo diría que ahora es más lo central eso que que otra cosa. Estas vacas en producción lo que tienen que hacer todo el día es comer, rumear, tomar agua de calidad y en cantidad suficiente, descansar en lugares secos y y confortables. Se tienen que ordeñar rápido. Eso es importante para la vaca y es importante para las personas. En promedio, un ordeñe no debería durar más de dos horas, pero a veces hay tambos que ordeñan 5 horas.
+
+
+01:32:45
+
+Rocío Martínez: Este, entonces esas vacas que están esperando están esperando 5 horas paradas. en una superficie que posiblemente no se acomómoda, como es el hormigón. Es son vacas que no están comiendo, que no están descansando. Entonces, bueno, el ordeñe tiene que ser ágil para el animal y también para las personas. Tienen que caminar también lo menos posible y en caminos adecuados. O sea, una vaca que camina mucho es una vaca que está exigida, que está incómoda, que está gastando energía en la caminata y no la está destinando a o a recuperar sus reservas o a producir leche. Muchas veces hay tambos que tienen son muy grandes y tienen parcelas que están muy alejadas, que capaz la vaca tiene que caminar 4 km, pero si yo pienso es que esa vaca camina 4 km y se ordeña dos veces por día, va y son cuatro, vuelve y son ocho, va de vuelta y son 12 y va de vuelta y son 16 km por día. Entonces, eso no está bueno y a eso a veces hay que sumarle que los caminos no están están llenos de barro, están rotos y demás.
+
+
+01:33:42
+
+Rocío Martínez: Todo eso juega en contra del bienestar animal y juega en contra de la producción y tienen que esperar lo menos posible porque la lo que tiene que hacer es comer, rumear y descansar. Bueno, acá tenemos, bueno, ejemplos de cosas lindas, pistas de alimentación prolijas, pastoreo, agua en bebederos en condiciones, sombra, espacio para echarse. Acá lo que podemos ver es que, bueno, justamente también ella, esto es el corral de espera. Acá esperan antes de entrarse a ordeñar. Lo que podemos ver es que tiene sombra y tiene también, bueno, los ventiladores estarían como de frente a ellas, pero acá podemos ver, por ejemplo, acá hay aspersores que que y pueden ver que el piso está mojado, entonces cuando se van a ordeñar les dan como un como una refrescada que sumada al ventilador les ayuda a perder calor y como que las las reconforta en ese momento. Y bueno, para la vaca en producción, ¿qué es lo que hay que atender? la formulación y la calidad de la dieta. Una cosa que es bastante quizás obvia, pero que que lo que formuló el técnico, el nutricionista, termine llegando de verdad a la boca del animal.
+
+
+01:34:55
+
+Rocío Martínez: Acá yo no me detuve mucho en las imágenes, pero llenar ese cargar ese mixer que yo les mostré tiene un orden eh determinado. Es importante la limpieza de los comederos, la limpieza de esas pistas de alimentación, cosas tan simples como que le emboquen adentro la comida y no la emboquen afuera. Este, pero bueno, la verdad que a veces hay pérdidas, no sé, 20, 30% de comida porque se pone afuera o no sé, por ejemplo, esos racionadores en la sala de ordeña a veces están mal dimensionados y una vaca le come a la comida a la otra o tiran comida o el comedero es muy chiquito y y cuando meten la cabeza tiran para afuera. Entonces, no sé, nosotros, por ejemplo, teníamos una estudiante que se puso a barrer con una escoba y una palita toda la ración que quedaba tirada y encontraba que eran como, no sé, 60 kg de ración y ya le puso el costo. Entonces, bueno, son todas cosas que que digamos que van como atentando en que las cosas se hagan bien. Bueno, como les comé de las distancias de caminata, el estado de esos caminos, la presencia de barro, el correcto dimensionamiento de todas las áreas de los corrales, pistas de alimentación, áreas de espera, etcétera.
+
+
+01:36:02
+
+Rocío Martínez: Bueno, y acá hay unos ejemplos de las cosas que no deberían pasar, por ejemplo, comederos sucios, este, o sea, si yo le pongo la comida sobre esos restos, o sea, el alimento empieza como a perder calidad. Acá en este caso se lo están dando en la en la franja. Eso puede, o sea, esto es malo porque tiene un alto desperdicio, pero puede ser bueno porque puedo ir rotando el el espacio en el caso de no contar con comederos. Entonces, hoy les tiro, les doy acá y mañana les doy en otro lado. Entonces, me aseguro que coman siempre sobre algo limpio. Bueno, esto lamentablemente es más común de lo que parece, es muy frecuente, que es lo que es barro, barro, barro, barro, barro, barro. Y bueno, agua en este en este estado. Este también, bueno, parte de de lo que yo les hablaba del dimensionamiento que tienen que las vacas tienen que en general tener acceso a lo que son comederos. En general también puede haber competencia que las vacas más grandes sean predominantes sobre las más chicas, o sea, las vacas sobre las vaquillonas y demás.
+
+
+01:37:07
+
+Rocío Martínez: La manera en que yo minimizo eso es, por ejemplo, haciendo lotes, por ejemplo, de vacas y de baquillonas, pero también a veces separar en muchos grupos complejiza la operativa. Entonces, otra forma de de minimizar la competencia es garantizando una el tamaño adecuado de de los comederos. Este, y capaz me dio que yo voy a terminar con esto, pero eh es importante un poco que yo ya se los adelanté. Este periodo de transición o periparto es clave. Meo que acá se juega, diría que casi el partido porque porque es el momento en que ocurre un montón de estrés y es lo que yo les hablé que bueno, ocurre un cambio de grupo, o sea, la vaca está con sus compañeras de prepararto y pare y se suma al grupo de vacas en ordeñe. Tiene un cambio abrupto en su alimentación. Yo les comenté que las vacas en prepararto no no pastoreaban y posiblemente en en producción si están en un sistema pastoril pasen a comer pasto, tienen un cambio de ambiente porque simplemente pasan de estar en un potrero a estar en otro.
+
+
+01:38:07
+
+Rocío Martínez: Comienza el ordeñe, hay un estrés propio metabólico y hormonal, eh cambian las rutinas, este, la vaca, por ejemplo, pasa a estar tranquila en el preparto, a ordeñarse dos veces por día, a llevarse y a traerse y demás. y es donde ocurren la mayor parte de las patologías. Este, bueno, acá hay unas imágenes de este, bueno, esto quizás es más gráfico, pero bueno, esto es una relación entre todas las muchas patologías que ocurren en ese periodo de transición y cómo están relacionadas, cómo la ocurrencia de unas se asocia a otras. Sí. Y una cosa que es importante, que también lo que es el consumo está en el preparo. A mí me interesa maximizar ese consumo pese a que la vaca está con algunas limitantes, porque está asociado de manera directa el consumo postparto con el consumo preparo. ¿Sí? Entonces, si una vaca que come mucho en el preparto, va a comer mucho en el postparto. Si va a comer mucho, va a tener más nutrientes que va a poder destinar a la producción de leche. Bueno, este es otro preparto, digamos, lindo.
+
+
+01:39:20
+
+Rocío Martínez: Este, esta la saqué yo en Florida este año. Este, bueno, este es un ejemplo también de otro preparto lindo donde lo importante es que no haya barro, que haya tranquilidad y bueno, capaz que estoy medio nora, pero bueno, la etapa de guachera o de crianza es bueno, apenas nacen son separadas de la mamá. Este, y bueno, lo importante acá yo les comenté del calostro, bueno, que era esa secreción que la que la la hembra la mamá le pasa la la inmunidad al a la ternerita, eso se puede hacer de manera natural, que es dejar a la ternera con la mamá unas 24 horas, este, y después sí se separa la ternera va a la guachera, que es el espacio donde van las terneritas y la madre se suma a las vacas de producción. Y otra cosa que se puede hacer es apenas nace el ternero, separarlo de la mamá, ordeñar el calostro y suministrárselo de manera artificial al ternero. ¿Que qué tiene de ventajoso? Que al suministrárselo yo con una mamadera o con una sonda, me aseguro que tome la cantidad adecuada, ¿sí?
+
+
+01:40:29
+
+Rocío Martínez: Porque hay una cantidad necesaria que tiene que tomar y es importante también que ocurran en las primeras horas. Sí. Y dentro de eso también en general cuando se hace calostrado artificial se analizan las características de ese calostro. O sea, hay una forma de digamos un método, un una implemento sencillo de campo para medir la calidad del calostro y en general se almacena el calostro que es de determinada calidad. Entonces, yo me aseguro de que a las terneras le doy el mejor calostro que tengo. Sí, acá obviamente esto se suma una tarea porque es una persona que tiene que estar monitoreando los nacimientos porque tiene que ir a separar a la mamá apenas el ternero nace porque es importante que ese calostro lo consuma en las primeras horas de vida. Entonces, bueno, es todo una operativa distinta. Sí. Por ejemplo, donde yo trabajo, como los resultados en este en la hachera son buenos con el calostrado natural, o sea, no tenemos mortandad de terneros. importante. Eh, decidimos mantenernos con el sistema natural. Si bien desde lo técnico quizás es mejor lo artificial, pero bueno, como nosotros si decimos, si no se nos muele ninguna ternera, ¿por qué nos vamos a meter en este baile de de generar el banco de calostro, de separar a la madre, de sondearlo y demás?
+
+
+01:41:37
+
+Rocío Martínez: Bueno, y acá hay un ejemplo. Bueno, yo les había mostrado crianzas colectivas, o sea, donde estaban todas las terneritas juntas. Esto es un ejemplo que quizás cada vez se ve menos o se debería ver menos, que es la ternera sola atada en una estaca. De hecho, en algunos países ya está prohibido que estén solas por por aspectos de sociabilidad. De mínima se espera que estén de a dos, donde las terneras están atadas en una estaca y se les suministra agua, leche y después algún eh algún alimento iniciador. Sí. Este es un mil taxi que es un es un digamos es como un un gran surtidor si se quiere que es autopropulsado, que pasteuriza la leche y que esto es bueno tanto del punto de vista de la persona porque no porque es digamos digo, hay no sé, yo he ido a ambos que llevan la leche en un en un carro, en una tarrina que se les va volcando en el camino, que llega frío. Es malo para la persona que está haciendo el trabajo porque tiene que recorrer una distancia larga desde quizás desde el ordeñe hasta la guachera.
+
+
+01:42:37
+
+Rocío Martínez: Tiene que estar cargando, llega frío, llega sucio, llega se vuelca. En cambio, esto llega a 39 gr, que es la temperatura ideal. mantiene la temperatura homogénea, es autopropulsado, entonces la persona no lo está cargando. Si necesito mezclar sustituto de lácteo porque porque mi dieta porque digamos no voy a dar solo leche, ya me calcula cuánto le tengo que poner. Este y bueno, es como digamos acá, por ejemplo, hay un montón de tambos que lo usan y nosotros por ejemplo para nuestros estudiantes tenemos esto porque queremos que todos lo sepan usar. Y bueno, y estas terneritas, este, bueno, esta crianza individual cada día debería verse menos. Desde el punto de vista de la sanidad es mejor relativamente porque al no estar en contacto con otras no se contagian eh de cosas, digamos. Pero bueno, desde el punto de vista del bienestar animal no es lo recomendado porque son animales sociales, este y está bueno que digamos garantizando un buen calostrado y y una buena alimentación y demás pueden estar eh se pueden no enfermar aún estando juntos. Sí. Bueno, acá hay una persona que está, digamos, sondeando un ternero, eh, perdón, sí, calostrándolo, una ternera.
+
+
+01:43:51
+
+Rocío Martínez: Este, bueno, hay crianza colectiva, es más bien mejor bienestar animal, pero bueno, mayores desafíos sanitarios, pero digamos bien hecho, está bien. Bueno, estos son estudiantes de mi carrera que están alimentando terneras. Nosotros por suerte lo que tenemos es mucha mano de obra, entonces podemos hacer cosas más artesanales. Por eso les dan, por ejemplo, con estas con estas tetinas este individuales y demás. ¿Ven? Acá por ejemplo se ve un ternerito que está tomando. Entonces, de esta manera, lo que yo puedo garantizarme es fijarme que ese ternerito tome todo. Parece que vendo mil taxi, pero no. Este, bueno, esto es también una amamantadora automática. Este, bueno, está esta es una guachera colectiva donde también podemos ver que hay reparo que es importante, hay techo, hay camitas de paja. Entonces, este, bueno, son cosas que aseguran bienestar. Esta es otra. Ese día hacía muchísimo frío y muchísimo viento. Pero bueno, son podemos ver también los bebederos. Acá en este tambo, por ejemplo, está toda la información del grupo, cuándo entró, cuándo sale, que come y demás, cuándo se controló.
+
+
+01:45:00
+
+Rocío Martínez: Entonces, bueno, eso habla un poco de los protocolos de trabajo y bueno, ya para ir cerrando y darle paso al recreído, bueno, de bienestar animal, nada, se hablan de las cinco libertades del bienestar animal, que es que los animales estén libres de hambre, sed y desnutrición, libres de temor y angustia. Eh, digamos, los animales son seres sintientes, o sea, tienen miedo, tienen frustración, tienen ansiedad. Este, bueno, la idea es que estén libres de todo esto, libres de lesiones, dolor. O sea, tener un animal que yo no le pego ni le hago nada, pero no le estoy tratando una lesión, ese animal está siendo está eh le falta bienestar animal. Yo tengo que tratar una lesión si si la tiene. Sí. Bueno, la mala noticia que a muchas personas no les importa, pero eh bueno, lo que yo les dije que desde el punto de vista técnico, este trabajar en que con bienestar animal los animales producen más es como el mejor argumento. Bueno, de la mastitis ya hablamos. Este, esto acá si quieren leer después un poquito más.
+
+
+01:46:03
+
+Rocío Martínez: Y acá yo les puse unos valores, este, quizás de algunos márgenes o algo, pero esto eh digamos estos son algunos indicadores sencillos de fácil cálculo, porque si yo quiero llegar a la rentabilidad de una empresa lechera o de un índice de capital de un eh sí, de unic, tengo que hacer un montón de cálculos, pero bueno, estos son en general indicadores que se calculan fácil, sería, por decirlo de alguna manera, y no no menospreciando, pero digo, es como una cuenta de almacenero donde yo sumo lo que gasté en darle de comer y y sumo lo que me lo que me entró de producción, le resto lo que va a extenderle de comer, me queda un un margen de alimentación que es un valor que relaciona muy bien, que correlaciona muy bien con el resultado de la empresa. Este, entonces y es una cosa de fácil de de cálculo sencillo. Y acá, bueno, algunos objetivos de de la parte reproductiva. Bueno, y acá desafíos de la lechería con estos cierros más que nada lo que más está trabajando es lo que es el capital humano.
+
+
+01:47:02
+
+Rocío Martínez: Es una tarea que no tiene buena prensa, por decirlo de alguna manera, que es sacrificada. Entonces, bueno, se está trabajando mucho en mejorar eso para que las nuevas generaciones quieran seguir en la actividad. se está trabajando mucho en en recambio generacional porque hay productores o productoras que les va muy bien, pero los hijos no quieren seguir. Entonces, bueno, se se exploran formas alternativas de contratación o de asociación entre los trabajadores y los dueños, etcétera. Formación de capital humano porque porque bueno, hay cada vez más tecnologías disponibles, pero eso tiene que estar acompañado de gente que sepa hacer uso de esas tecnologías. Bueno, bueno, el recambio generacional que ya me adelanté, hay que trabajar mucho en lo que es la percepción de los consumidores. Quizás a nosotros en estos países todavía no nos toca tanto, pero en otros países y sí, lo que es la percepción de los consumidores sobre en aspectos de bienestar animal, de uso de agroquímicos, de sistemas pastoriles asociados a a ese bienestar relativo, este, bueno, y cuestiones ambientales que son también un gran desafío, todo lo que son gases de efecto invernadero en sistema de producción lechera.
+
+
+01:48:09
+
+Rocío Martínez: El tema de la contaminación del agua y de los efluentes es un problema serio. Este, por suerte, digamos, o sea, no por suerte no, pero la realidad es que las regulaciones están, pero se controla muy poco y hay lugares que hacen las cosas de manera muy desprolija. Este, bueno, hay que trabajar mucho en eso. Una cosa que la pasé medio rápido al principio es que no les comenté, pero mucha parte de la de lo de los tambos están sobre tierras arrendadas, o sea, alquiladas, que digamos no es de los productores. Si bien en general son contratos largos, al no ser propio eso puede limitar algunas inversiones que el dueño dice, bueno, no sé, no voy a gastar $100,000 en una pileta de tratamiento de fluentes y no sé cuánto tiempo voy a estar acá. Entonces, bueno, eso es un aspecto que que al menos en el tema de fluentes, que son inversiones grandes, pueden ser determinantes en que se realicen o no. Este, y bueno, como mensaje general, este, todo lo que es ambiental, lo que, o sea, digamos, si uno es eficiente en lo en en cada parte del proceso, termina como como siendo, digamos, como impactando menos en el ambiente.
+
+
+01:49:18
+
+Rocío Martínez: Y bueno, yo dejo por acá y bueno, le dejo, estoy atenta si tienen alguna pregunta y bueno, y los dejo de torturar.
+lse posgrados: Gracias.
+Rocío Martínez: De nada. Este, bueno, ya se durmieron. Este, hola Alex, ¿dónde estás? ¿Estás?
+lse posgrados: Yo
+Alejandro Palladino: Hola. Hola. Estaba estaba muteado,
+Rocío Martínez: Hola.
+Alejandro Palladino: perdón.
+Rocío Martínez: Bueno, te cuento que tenemos un eh participante de Rafaela, o sea, que sí conoce y sabe qué es.
+Alejandro Palladino: Por lo menos pasa por la ruta.
+Rocío Martínez: Sí, no, y le conté de nuestra experiencia en el 2005 que estuvimos allá,
+Alejandro Palladino: Está bien.
+Rocío Martínez: este, así que bueno, buenísimo. Bueno, muchas gracias.
+Alejandro Palladino: Sí,
+Rocío Martínez: Este,
+Alejandro Palladino: quedó la historia no más porque del INTA creo que ya no queda casi nada.
+Rocío Martínez: no queda nada. Estoy la verdad triste, pero bueno. Este, bueno, Lola, ¿te parece que ya arranque? Ah, el Hay que hacer el cortecito.
+lse posgrados: Sí, sí, sí, sí. Yo digo que 9:5.
+Alejandro Palladino: Bien, nos comunicamos 95, no hay problema.
+
+
+01:50:28
+
+lse posgrados: Sí,
+Rocío Martínez: Está genial.
+Alejandro Palladino: Sí, sí.
+lse posgrados: hay un recreo y si les queda alguna pregunta o algo para Rocío a la vuelta,
+Alejandro Palladino: No.
+lse posgrados: ¿les parece?
+Rocío Martínez: Está bárbaro. Buenísimo.
+lse posgrados: Bueno, ahí nos vemos.
+Rocío Martínez: Gracias.
+lse posgrados: Yeah. Bueno, aquí de vuelta.
+Alejandro Palladino: Buenas. Bueno, listo. A ver, esperen que me voy a poner la cámara.
+Rocío Martínez: Está está joven con ese lado,
+Alejandro Palladino: No se pierden nada,
+Rocío Martínez: ¿vale?
+Alejandro Palladino: pero eh
+Rocío Martínez: Joven con ese lado.
+Alejandro Palladino: sí, sí, la juventud es algo que ya no recuerdo de qué de qué se trata. Bueno, ¿cómo cómo están?
+lse posgrados: Volvieron.
+Rocío Martínez: Vivos.
+lse posgrados: Están por ahí.
+Rocío Martínez: Bien. Vivos. Vivos. Vivos. Bien.
+Alejandro Palladino: Vamos a hacer una cosa a ver si se despiertan para que no sea, ¿cómo se llama? El discurso del Papa que habla solo entre millones de personas. Si quieren antes de empezar les cuento un poco qué es lo que hago y rápidamente eh me van contando ustedes un poco cuál es qué es lo que hacen y cuál es el interés en particular en esto que están cursando.
+
+
+02:04:37
+
+Alejandro Palladino: ¿Les parece? Lola, estamos así.
+lse posgrados: Me parece buenísimo. Así que sí,
+Alejandro Palladino: Así despiertan.
+lse posgrados: si se despiertan después del recreo.
+Alejandro Palladino: Tenemos hasta las 10, ¿no?
+lse posgrados: Sí.
+Alejandro Palladino: Dale, así vamos. Perfecto. Bueno, para los que bueno, no me conocen, por supuesto, Alejandro es mi nombre, paladino. Trabajo en Lechería desde que prácticamente me gradué. Eh, y bueno, siempre estuve muy involucrado en esa interacción que está o que hay entre la entre la investigación y la producción. Eh, lo que más me gusta hacer es investigación y un poco por necesidad y otro tanto por gusto, eh, siempre dando vuelta un poco alrededor de las tecnologías que sobre todo tienen que ver con lo que con la parte que a mí más me tocaba, que tenía que ver con la alimentación y con el bienestar animal. Rocío les estuvo hablando de un montón de cosas de aspecto del tambo, que van desde obviamente el trabajo con los animales hasta que tienen que ver con con el uso de los efluentes, desde tratarlos para tirarlos hasta tratarlos para obtener energía.
+
+
+02:06:01
+
+Alejandro Palladino: Eh, el otro día estaba en una reunión de productores, de una reunión de los grupos Crea, que no sé si alguno los conocerá, pero bueno, son grupos que se que trabajan en conjunto varios tambos para varias empresas, no no pueden ser tambos, pueden ser otras cosas para para mejorar, para eh resolver inquietudes, etcétera. Y y justo me me estaba llamando la atención que de repente por un lado, en un rato hablan de alimentación, otro rato hablan de reproducción y después están hablando de cuántos KBA o qué potencia necesitan bajar y cuánto se pueden ahorrar con los paneles, si usan o no baterías y qué sé yo. Entonces digo, bueno, es una actividad muy compleja y yo de repente por ahí voy a hablar de algunos aspectos que están más relacionado con el manejo animal. Así que hecho la presentación, me gustaría que me vayan contando brevemente quiénes son, qué hacen y si hay algún interés particular en la parte de agro o de, bueno, en este caso ganadería leche, pero para entender un poco el público del otro lado. Yo los voy a ir nombrando, así no hay silencios esperando que alguien hable.
+
+
+02:07:23
+
+Gonzalo Cuervo: Yeah.
+Alejandro Palladino: El primero que me aparece acá es Tomás Moretti. Todo suyo. Acá vamos a descubrir quién está durmiendo, quién dejó la tele prendida.
+Rocío Martínez: Ahí te salió tu costado de profesor de la Facultad de Agronomía.
+Alejandro Palladino: No, más que costado de profesores, no me gusta hablar, eh, a la nada misma. Tomás está bien. Sacá no más el si querés y contanos un poco qué hacés, qué interés tenés en particular con respecto a
+Tomas Moretti: Bueno,
+Alejandro Palladino: esto.
+Tomas Moretti: te cuento, eh, yo vivo en Rosario, trabajo en una empresa de software que hace RP y tenemos muchos clientes que están abocados al campo porque tenemos muchos clientes en Marcos Juárez, en Montemaíz,
+Alejandro Palladino: Hm.
+Tomas Moretti: en las parejas, que son empresas que fabrican sembradoras o o algún tipo de de maquinaria similar. Entonces quería meterme un poco porque yo estoy mucho en la parte de ingeniería, sobre todo en la parte desarrollo de productos, explosiones, implosiones de de toda la máquina. Y bueno, creí que meterme acá en esta materia me iba a dar algunos conocimientos más.
+
+
+02:08:42
+
+Alejandro Palladino: Perdóname. ¿Qué es RP?
+Rocío Martínez: Sí, eso iba a preguntar. M.
+Tomas Moretti: RP es un software de gestión empresarial integral en toda la empresa. Va desde,
+Alejandro Palladino: Ah.
+Tomas Moretti: no sé, desde compra las ventas, la parte de ingeniería, la parte de producción, engloba todo, todo el los procesos dentro de una empresa.
+Alejandro Palladino: Bien, bien. Tengo varias preguntas, pero serán para otro momento, porque si no te voy a Monapol, te voy a hacer a dar la clase a vos. Bien. Bueno, gracias Tomás.
+Tomas Moretti: No,
+Alejandro Palladino: Gonzalo Cuervo. Ah.
+Gonzalo Cuervo: Buenas, ¿cómo andan? Eh, bueno, yo soy de Mendoza, soy ingeniero mecatrónico y en donde trabajo estamos más que nada metidos de lo que es máquina agrícola. eh nos dedicamos como al desarrollo de implemento, le hacemos todo software a esa parte, software y parte electrónica, sensores, todo eso. Entonces, más que nada nosotros trabajamos para Brasil e para fábricas como alguna vez seguro escuchado Fend, eh parece conglomerado que es y bueno,
+Alejandro Palladino: Hm.
+Gonzalo Cuervo: entonces nosotros le metemos un poco de software y pantalas de inteligencia a lo que es el implemento para que se comunique con el tractor y toda esa parte.
+
+
+02:09:53
+
+Alejandro Palladino: Bien,
+Gonzalo Cuervo: Entonces también como que tengo mucho de software y a veces hablan de parte de toda la parte agrícola y y agua, digamos.
+Alejandro Palladino: son son maquinarias agrícolas, digamos, de siembra, de cosecha, ¿no? No, para para cultivos extensivos.
+Gonzalo Cuervo: Claro, o sea, digamos todo lo supongamos e parte de la que es preparación de suelo, subsoladores,
+Alejandro Palladino: Claro.
+Gonzalo Cuervo: toda esa parte y también la parte de sembradoras, pulverizadoras,
+Alejandro Palladino: Bien, bien. Sí, pero es agricultura extensiva,
+Gonzalo Cuervo: lo que te pidan digamos.
+Alejandro Palladino: digamos, más que nada.
+Gonzalo Cuervo: Claro, claro.
+Alejandro Palladino: Bueno,
+Gonzalo Cuervo: Pero el tema es que como que mucha de esa parte y después hablan del campo y y no entendemos nada.
+Alejandro Palladino: bien, bien. Perfecto. Tampoco. Esperemos que por lo menos después de esto puedan hablar un poco más.
+Gonzalo Cuervo: No, sí, vamos, vamos enganchando poco.
+Alejandro Palladino: Bien, Lucas Didone,
+Lucas Didone: Buenas, ¿cómo va?
+Alejandro Palladino: Lucas,
+Lucas Didone: Yo bien.
+Alejandro Palladino: ¿cómo estás?
+Lucas Didone: Bueno, me presento. Yo soy Lucas. Eh, había mencionado antes cuando me presenté con Rocío que soy de Rafaela,
+
+
+02:11:00
+
+Alejandro Palladino: Ah,
+Lucas Didone: Santa Fe.
+Alejandro Palladino: Rafalino.
+Lucas Didone: No tengo, sí, no tengo ningún tipo de vinculación, digamos, con el mundo agro, ni lechería, ni nada del estilo. Yo soy de formación ingeniero en informática. Me especialicé acá en la UA en inteligencia artificial en 2022 y hace ya unos cuantos años trabajo en la industria del software. Trabajé, bueno, varios años en Mercadoolbre y ahora hace un añito y algo trabajo en Mural, que es una startup basada en Estados Unidos, que hacemos un software eh de colaboración, digamos, visual. Y yo me dijo,
+Alejandro Palladino: Mural.
+Lucas Didone: "Sí, Murel, sí.
+Alejandro Palladino: Mural. Sí, yo lo lo he usado.
+Lucas Didone: Ah, mira. Bueno, yo trabajo ahí eh haciendo la parte de AI, data science, eh desarrollo software,
+Alejandro Palladino: Bien,
+Lucas Didone: bueno, todo un poco eso.
+Alejandro Palladino: bien, bien. Muy bueno. Porf interesante hasta ahora. Carlos Villalobo.
+Carlos Villalobos: Hola, ¿qué tal? Mi nombre es Carlos electrónico. La especialidad del año pasado también no estoyado en el área realmente
+
+
+02:12:09
+
+Alejandro Palladino: Se te entrecorta un poco en soporte. ¿En qué me dijiste?
+Carlos Villalobos: con una compañía de educación Blackbard. No estoy en el área, pero
+Alejandro Palladino: Bien, bien, bien. Perfecto. Genial. Gabriel Quiroga,
+Gabriel Quiroga: ¿Qué tal? ¿Cómo va?
+Alejandro Palladino: Gabriel, ¿cómo estás?
+Gabriel Quiroga: Yo también soy del área de soy ingeniero en mecatrónica de Mendoza, igual que Gonzalo, pero no lo conozco de la facultad.
+Alejandro Palladino: Bien.
+Gabriel Quiroga: Este tampoco estoy relacionado con el área, simplemente tenía interés, tengo interés todavía. Buscaría en un momento poder moverme para este lado, por eso estoy acá.
+Alejandro Palladino: Bien. ¿Y actualmente qué hacés?
+Gabriel Quiroga: de todo un poco en el software,
+Alejandro Palladino: Bien en software.
+Gabriel Quiroga: más que nada Sí,
+Alejandro Palladino: Perfecto.
+Gabriel Quiroga: imagínate con gentes.
+Alejandro Palladino: Bien, bien. Emanuel Cardoso.
+Emmanuel Cardozo: Perdón, estoy estoy en una llamada con gente de China, así que voy a tratar de hacerlo lo más rápido posible, no sé si se escuchó, así que silencié esto. Mi nombre es Manuel Cardoso,
+
+
+02:13:24
+
+Alejandro Palladino: Si no problema.
+Emmanuel Cardozo: soy ingeniero electrónico, eh me desempeño actualmente y estoy hace 11 años como jefe de área en IRAM, el Instituto de Argentina de Normalización y Certificación.
+Alejandro Palladino: Sí, sí, sí.
+Emmanuel Cardozo: Y ligado al agro, eh estoy tengo ahora un proyecto con una empresa argentina llamada Bioter. Eh,
+Alejandro Palladino: Sí.
+Emmanuel Cardozo: estoy haciendo un sistema de pesado de ganado vacuno y por si no este con prisión artificial. Ya estamos trabajando hace unos 3 meses aproximadamente. Este, bueno, nos estamos digamos desempeñando con un ex justamente compañero de Liam este haciendo este trabajito. De hecho,
+Alejandro Palladino: Sí, sí,
+Emmanuel Cardozo: creo que lo voy a presentar como trabajo final de la de de esta materia.
+Alejandro Palladino: bien. En Boter, ¿no?
+Emmanuel Cardozo: No,
+Alejandro Palladino: La la empresa de nutrición.
+Emmanuel Cardozo: exactamente.
+Alejandro Palladino: Sí, sí.
+Emmanuel Cardozo: Estamos trabajando con Bioter hace más o menos unos 3 meses y firmamos contrato en abril. De hecho,
+Alejandro Palladino: Bien.
+Emmanuel Cardozo: entrenamos un par de modelos. Es un sistema híbrido entre, digamos, un modelo de computer vision y eh digamos una estimación tridimensional con dos cámaras del volumen del animal que multiplicado por una constante entra dentro de una ecuación.
+
+
+02:14:45
+
+Emmanuel Cardozo: Entonces, se hace una especie de una especie de suma ponderada de digamos,
+Alejandro Palladino: M. Yeah.
+Emmanuel Cardozo: de lo que predice la inteligencia artificial, más un conteo de píxeles, estimación de volumen, de digamos del ganado bovino y porcino y tuvimos un máximo error absoluto hasta ahora
+Alejandro Palladino: Bien,
+Emmanuel Cardozo: de 8 kg, que parece ser, digamos, bastante conveniente para esta gente y lo
+Alejandro Palladino: te cuento. Por la duda te paso el chivo. Yo coordino el área de investigación de un tambo experimental en el cual pesamos los animales dos veces por día.
+Emmanuel Cardozo: Buenísimo.
+Alejandro Palladino: Los los 400 animales,
+Emmanuel Cardozo: Eso.
+Alejandro Palladino: nada, ahora son 300 vacas nordeña,
+Emmanuel Cardozo: Bueno, la cuestión es que depende, o sea, eso es un tambo, pero digamos en un fitlot promedio son 8000, 50,000 y hasta 100000 animales.
+Alejandro Palladino: obvio. Sí,
+Emmanuel Cardozo: Entonces,
+Alejandro Palladino: sí.
+Emmanuel Cardozo: a la idea que tiene, quizás estoy hablando demasiado,
+Alejandro Palladino: No,
+Emmanuel Cardozo: no debería serlo,
+Alejandro Palladino: a ver, a ver, me interesa interactuar porque porque me parece que es
+Emmanuel Cardozo: pero la idea sí
+
+
+02:15:46
+
+Alejandro Palladino: más empieza a notar que tienen más ustedes para decir que yo, pero eh pero nada, me parece que que está bueno. Estola es donde son los temas. Eh,
+Emmanuel Cardozo: eh un Sí,
+Alejandro Palladino: entonces me decías, pasan 8,000 animales.
+Emmanuel Cardozo: perdón, me e la cuestión es la siguiente, son muchísimos animales y ahora es obligatorio el uso de la caravana electrónica,
+Alejandro Palladino: Exacto,
+Emmanuel Cardozo: con lo cual podemos tener una identificación de los animales, una identificación biunívoca de los animales.
+Alejandro Palladino: claro.
+Emmanuel Cardozo: La idea de ellos es como obviamente no hay forma de poder controlar el digamos la evolución del peso de los animales de forma digamos unitaria. La idea es trazar la curva de engorde de cada uno de los animales y brindarles una alerta temprana para que ellos sepan cuándo vacunaron los animales o si hay algún animal que hay que cambiar de corral porque es es tímido, porque no podía creerlo yo, pero realmente digamos es una sociedad en miniatura y puede haber animales que no son
+Alejandro Palladino: Obviamente.
+Emmanuel Cardozo: animales alfa, entonces hay que cambiarlos de cambiarlos de coral.
+
+
+02:16:58
+
+Alejandro Palladino: Bueno, te cuento rápidamente porque va con la clase y no te quiero no quiero que te quedes esperando con los chinos, pero el nosotros en en el en el en el tambo la balanza se utiliza para lo mismo, para identificar alerta. Nosotros tenemos identificación electrónica ya de hace rato en todos los animales.
+Emmanuel Cardozo: Claro.
+Alejandro Palladino: Además tenemos mucha sensorización con collares de actividad, etcétera. Eh,
+Emmanuel Cardozo: Sí.
+Alejandro Palladino: además de la balanza, producción de leche, la medimos individual, trajimos un sistema de Europa para medir consumo individual, nada, o sea, como que lo tenemos todo muy sensorizado y obviamente una una variación de peso drástica lo que más importa es la pendiente más que el peso absoluto, te diría. En el caso del tambor,
+Emmanuel Cardozo: Claro, exactamente. más que el peso absoluto, lo que ellos necesitan es justamente la pendiente del engorde, porque lo que quieren conocer a fin de año en realidad es la conversión.
+Alejandro Palladino: Exactamente.
+Emmanuel Cardozo: ¿Por qué? Porque justamente como es una empresa que lo que hace es diseñar comida para Fitlots, ellos lo que quieren es conocer justamente qué alimentos y para qué animales la curva de engorde es más empinada o la derivada es más grande.
+
+
+02:18:11
+
+Alejandro Palladino: Sí, sí, obvio. Bien.
+Emmanuel Cardozo: Así que bueno, justamente tomé esta electiva por el trabajo que que estoy realizando este y para tener, digamos, un poquito más de de formación y hablar el mismo idioma,
+Alejandro Palladino: más de vocabulario, hablar el mismo idioma.
+Emmanuel Cardozo: porque me estoy enterando de muchísimas cosas que ni siendo ingeniero electrónico ni con la formación en informática que ya tuve con la especialización porque además el electrónico también programa pero mucho más mucho más bajo nivel que obviamente yo no no conocía. Eh,
+Alejandro Palladino: Bien.
+Emmanuel Cardozo: qué sé yo, hay muchísimo del laburo del día a día. Eh, te comento, el primer este el prototipo que instalamos ya lo instalé justamente el fin de semana estuve en La Pampa instalándolo y obviamente las las condiciones no son las condiciones ideales de una fábrica o de la ciudad de Buenos Aires. Entonces,
+Alejandro Palladino: Yo he tenido gente que que ha colocado sensores y se los han comido las vacas,
+Emmanuel Cardozo: nos enfrentamos Bueno,
+Alejandro Palladino: así Yeah.
+Emmanuel Cardozo: yo te cuento lo último porque porque me están poniendo los chinos, pero te voy a contar lo último.
+
+
+02:19:13
+
+Emmanuel Cardozo: Hicimos toda una instalación eléctrica que yo obviamente le haga muchísima más pelota al hardware porque el sistemita, el modelo lo embíso nano que es una especie de digamos una especie de Raspberry, pero está diseñada para eh para que se le puedan ver modelos de computer
+Alejandro Palladino: Hm.
+Emmanuel Cardozo: vision y que sea mucho más eficiente el digamos la inferencia. Después se pensará, digamos, en dejar el modelo en la nube y este, pero bueno,
+Alejandro Palladino: Sí,
+Emmanuel Cardozo: de momento eso será posterior.
+Alejandro Palladino: es por posterior.
+Emmanuel Cardozo: La cuestión es que hicimos la instalación eléctrica, que no podía creer que era lo que más al final me costó, eh, y claro, habremos sido tres o cuatro personas, pero en un fitlot vos tenés la salida de de de tensión de redésida de un inverter asociado a un panel fotovoltaico, porque en general es es así como ellos obtienen 220 V 50 Hz. Eh, hace dos semanas estaba haciendo una instalación eléctrica. Por un segundo dejé el gabinete donde estaba Jetson Nano y tenía toda la electrónica asociada. Me alejé 2 segundos del corral, fui a a mirar otra cosa que cuando volví a los 5 minutos las vacas se habían comido los cables.
+
+
+02:20:36
+
+Emmanuel Cardozo: Y yo digo, "¿Cómo este animal que parece tan manso se puedan comer los se puedan comer cables?"
+Alejandro Palladino: Son curiosos, son mansos, pero son curiosos.
+Emmanuel Cardozo: Bueno, todo esta este tipo de cosas que la verdad es que obviamente yo no lo tenía en cuenta, no lo tenía en cuenta. Me estoy enfrentando ahora la necesidad, por ejemplo, de poner un bollero alrededor de todo el sistema
+Alejandro Palladino: Sí, sí. Bueno,
+Emmanuel Cardozo: electrónico. Así que bueno, no quiero encordear más al resto de los chicos que necesitan presentarse,
+Alejandro Palladino: por favor,
+Emmanuel Cardozo: pero bueno.
+Alejandro Palladino: me diste pie diste pie a uno de los puntos que
+Emmanuel Cardozo: M.
+Alejandro Palladino: generalmente terminan siendo ríspidos. Generalmente la tecnología, mucha de la tecnología en el agro llega desde gente como ustedes que viene de afuera, que viene con ideas disruptivas, pero que después cuando lo querés aplicar eh obviamente eh falla muchas veces la implementación de una buena idea, porque de repente las condiciones, como decís vos, no son las de la fábrica, ni siquiera son muchas veces las de un cielo abierto como puede ser agricultura.
+
+
+02:21:43
+
+Alejandro Palladino: Porque acá hay animales, entonces bueno, tiene sus bemoles,
+Emmanuel Cardozo: Sí,
+Alejandro Palladino: así que bueno.
+Emmanuel Cardozo: sí, sí, totalmente.
+Alejandro Palladino: Gracias, Emanuel.
+Emmanuel Cardozo: No,
+Alejandro Palladino: Seguimos.
+Emmanuel Cardozo: por favor. Chao. Hasta luego.
+Alejandro Palladino: Facundo Quiroga,
+Facundo Quiroga: Hola, Alejandro, buenas noches.
+Alejandro Palladino: ¿cómo estás?
+Facundo Quiroga: ¿Cómo estás? ¿Todo bien? Bueno, yo soy de ingeniero electrónico, soy de Tucumán y hace un tiempo que trabajo para una empresa que hace
+Alejandro Palladino: Hm.
+Facundo Quiroga: balanzas y sistemas integrales de pesaje para mixers y tolva, vas, silos y mangas también.
+Alejandro Palladino: Mira,
+Facundo Quiroga: y bueno, más que nada han sido por eso mi inquietud de hacer esta materia para embverme más en también para hablar el mismo idioma y ya que ellos me estaban ayudando a hacer esta especialización, eh quería hacer algo con inteligencia artificial para bueno, para la empresa, digamos, algún modelo,
+Alejandro Palladino: A ver.
+Facundo Quiroga: algo que sirva y y nada, como en la empresa tenemos un sistema que recolecta datos de de dietas y de las reacciones que se entregan y se mezclan en en el mixer y que se entregan a cada lote en un fitlot
+
+
+02:23:02
+
+Alejandro Palladino: Mhm.
+Facundo Quiroga: en porque el sistema de gestión se usa mucho en feedlots, también se usa para lo usan mucho en tambos y
+Alejandro Palladino: Mhm.
+Facundo Quiroga: y nada, más que nada es hacer un modelo de consumo. había querido empezar por ahí. Eh, algo simple, va, que no está siendo tan simple, pero eh un modelo que que predica consumo a a cierta a
+Alejandro Palladino: No,
+Facundo Quiroga: determinado tiempo para calcular la materia seca que que se va a necesitar en los próximos 7 días, por lo menos.
+Alejandro Palladino: ¿cómo se llama el producto?
+Facundo Quiroga: Eh,
+Alejandro Palladino: A ver si lo tengo.
+Facundo Quiroga: eh, ¿cómo producto? Ah,
+Alejandro Palladino: El sistema.
+Facundo Quiroga: Fed Manager. Fin manager es de Balanza Hook.
+Alejandro Palladino: Ah, sí, sí, sí. de balanza h presenta lo conozco bien.
+Facundo Quiroga: Sí. Ah, mira.
+Alejandro Palladino: Conozco Además, sí, por supuesto.
+Facundo Quiroga: Ah, de Benado tuerto o de otro sucursal.
+Alejandro Palladino: Sí, sí, sí. Ahí Agustín es el uno de los chicos,
+Facundo Quiroga: Ah, sí,
+Alejandro Palladino: no sé si es dueño gerente.
+
+
+02:23:58
+
+Facundo Quiroga: los vendedores, el gerente comercial.
+Alejandro Palladino: Exacto. Bien. Bueno, bueno, pequeño desafío, Facundo.
+Facundo Quiroga: Sí.
+Alejandro Palladino: Bueno, gracias Rodrigo Hernández.
+Facundo Quiroga: Nada, gracias a vos. Yeah.
+Rodrigo Hernández: Hola, buenas noches. Yo soy ingeniero en sistemas. No tengo nada que ver con el mundo del agro. Me anoté en esta materia justamente para aprender. Me dedico al desarrollo de software para una empresa uruguaya que se llama Roustrap. Y en paralelo tengo un emprendimiento, tengo una empresa con tres amigos de la facultad que se llama Tong Solutions. Y nada, me anoté acá como para aprender y ver si puedo desarrollar algo e intentar venderlo.
+Alejandro Palladino: Bien, bien. A ver si hay una ventana de oportunidad.
+Rodrigo Hernández: Sí.
+Alejandro Palladino: Está perfecto. Debería haber en esto o en petróleo o en minería. Los tres, ¿no? Cualquiera de las tres debería. Bueno, Rodrigo, muchas gracias. y Francisco.
+Francisco Facchini Strohmayer: Buenas, ¿cómo va? Yo soy ingeniero industrial de formación y finanzas como maestría ni bien terminé y me dedico básicamente a dentro de lo que tiene que ver con el rubro a la administración y finanzas eh desde hace mucho tiempo, distintos ángulos, ¿no?, en empresas multinacionales como Luis Drefus o después en proyectos más eh más puntuales de de gestión de de campos.
+
+
+02:25:36
+
+Francisco Facchini Strohmayer: eh agrícola, ganadero, de producción tradicional y también desde el aspecto
+Alejandro Palladino: Mhm.
+Francisco Facchini Strohmayer: público. Eh, tuvo una experiencia en en Tierra del Fuego. Y bueno, nada, obviamente que uno cuando está en este rubro de ir haciendo de la del aprendizaje tecnología o tecnología del aprendizaje, este, acá estoy y claramente eh la materia tiene sentido para mí, ¿no? Eh, pero siempre vinculado de la del ámbito administrativo. Puntualmente,
+Alejandro Palladino: Bien,
+Francisco Facchini Strohmayer: como hoy le contaba Rocío, si no me equivoco, estoy vinculado a Produsem, que es una empresa que produce este Claro,
+Alejandro Palladino: semillas.
+Francisco Facchini Strohmayer: bueno, estoy vinculado en varios aspectos a esa empresa y lo que toco directo con con el ámbito de la producción ganadera para para lo que es este tambos ahí. Así que nada, acá escuchando.
+Alejandro Palladino: Bueno, genial. Viviste en el sur porque dijiste experiencia en Tierra del Fuego.
+Francisco Facchini Strohmayer: No, sí. Yeah. Viv en el sur 6 años en Tierra del Fuego. El resto de de mi vida lo viví en Buenos Aires, en capital y alrededores,
+
+
+02:26:58
+
+Alejandro Palladino: Bueno,aste
+Francisco Facchini Strohmayer: entre Ríos, Victoria, Ríos.
+Alejandro Palladino: bastante.
+Francisco Facchini Strohmayer: Buenos Sí. Después Dolores, Cuenca Salado para ganadería,
+Alejandro Palladino: Ah,
+Francisco Facchini Strohmayer: 25 de mayo,
+Alejandro Palladino: bueno. Sí, sí. La cuenca,
+Francisco Facchini Strohmayer: distintos.
+Alejandro Palladino: la cuenca la la la cuenca deprimida.
+Francisco Facchini Strohmayer: Sí, claro.
+Alejandro Palladino: una una vuelta me dijo un un tambero que tenía tiene tambo en la zona de Casteli y habían alquilado un tambo en
+Francisco Facchini Strohmayer: Mira, sí, en la esquina.
+Alejandro Palladino: Tandil, eh,
+Francisco Facchini Strohmayer: Claro.
+Alejandro Palladino: y cuando iban de Tandil a Castel y me dice, "Ahora me di cuenta por qué le llaman la cuenca deprimida." Dice, "Porque cuando voy de Tandil para allá me deprimo", me dice,
+Francisco Facchini Strohmayer: Diagonal. Claro,
+Alejandro Palladino: "Claro, no, si lo No, si los campos son así que bueno.
+Francisco Facchini Strohmayer: sí, totalmente.
+Alejandro Palladino: Bueno, muchas gracias,
+Francisco Facchini Strohmayer: No,
+Alejandro Palladino: chicos.
+Francisco Facchini Strohmayer: por favor,
+Alejandro Palladino: Gracias a todos.
+Francisco Facchini Strohmayer: est
+Alejandro Palladino: Sé que me tomé un tiempo, no sé cuánto, me imagino que entre ustedes se conocían.
+
+
+02:27:49
+
+Alejandro Palladino: Para mí, eh nada, digamos, comparado con otras camadas, me parece que esta es la una de las que más relación eh tiene con con con las cosas que o o te diría más que relación potencial, por lo que veo. Obviamente esto de la tecnología cambia tan rápido que probablemente los que tuvimos hace un o dos años ya estén en la misma que ustedes, capaz, pero pero bueno, nada. me me viene bien entender también para para poder intentar darles información que a ustedes les sirva para lo que lo que están haciendo, ¿no? Eh, yo la la miada es desde el usuario está desde un usuario de tecnología y por ahí una persona que por ya les digo, por investigación me toca conversar, charlar y tratar de adaptar. y ayudarles a desarrollar tecnologías para, en este caso, el tambo. Yo no soy un tecnólogo, el contrario, digamos, yo vengo del lado de la biología, digamos, no de la fisiología animal, pero bueno, soy usuario. Como les mencionaba, lo que les voy a pedir porque que es mucho más interesante es que me frenen todas las veces que sea necesario para preguntarme, para agregar y y les voy a tratar de dar la visión lo más rápido posible, ya que veo que además ustedes de esto entienden bastante más de lo que imaginaba.
+
+
+02:29:26
+
+Alejandro Palladino: Eh, voy a hablar un poco de lo que son sensores de actividad animal, que es eh básicamente eh el uso de de estos sensores para poder identificar conductas. Eh, uno de ustedes, eh, Manuel, bueno, él contaba, por ejemplo, el tema del uso de de las imágenes para estimar peso Pero en realidad el peso no necesariamente siempre con una variable respuesta a en términos de insumo producto que por supuesto está la conversión, pero también como puede ser como como una alerta temprana para identificar animales problemas, para identificar eh animales que son en lugar de un problema que que que son eh superiores, por ejemplo, en cuanto a ganancia de peso, conversión, etcétera. Entonces, bueno, hay varios usos. Claramente mi intención es hablarles un poco más de los usos que le pueden dar y dónde para mí puede haber ventanas de oportunidad para lo que ustedes hacen. Eh, lo tendrán claro porque esto es transversal a todas las industrias, pero cuando vayan al campo, eh, obviamente que por qué alguien adoptaría una nueva tecnología. Eh, bueno, claramente resolver un problema, ¿no?
+
+
+02:30:53
+
+Alejandro Palladino: Eh, el ejemplo típico de resolver un problema puede ser algo relacionado con esto de poder identificar animales que se enferman eh eh que se enferman y que están en un rodeo muy grande. Entonces, digamos, visualmente es difícil de identificarlos. Si yo puedo identificarlos rápidamente, voy a tener una una acción más rápida y probablemente menos pérdida. el margen de mejora, o sea, digamos, a veces no necesariamente hay que resolver un problema, sino por ejemplo, como les mencionaba recién, yo así como puedo identificar un animal problema, puedo identificar un animal superior. Entonces, si yo tengo la cámara, voy a usar el ejemplo de la cámara que que ya charlaron bastante, tengo la cámara y puedo identificar un animal que crece con la misma dieta un 20% más. Bueno, este, puedo seleccionar genéticamente, genéticamente puedo seleccionar el individuo, por ejemplo, para ver si eh puedo eh generar eh mejoras genéticas. Espacios por tomar. ¿A qué me refiero con espacios por tomar? En los tambos, en la Argentina, eh el costo de la energía, como en toda la industria, ha sido es cara.
+
+
+02:32:15
+
+Alejandro Palladino: Hoy eh existe la posibilidad por me imagino que ha bajado mucho los precios y por eso lo veo cada vez más presente. Muchos tambos están incorporando toda la parte de tecnología solar de paneles. Los animales, además necesitan sombra. Entonces, muchas veces las sombras se pueden hacer con los paneles directamente. En muchos casos hoy la tecnología les permite eh soportar, por ejemplo, todo el uso diario. No, necesitan necesariamente eh, las eh eh las baterías eh por estoy tocando un poco de oído porque les cuento lo que ve y por el otro lado apareció la posibilidad y ustedes lo deben saber mejor que yo, de inyectar energía en la red. Entonces, de repente eh había un espacio que digamos que por ese espacio por tomar ya no fue solamente el ahorro, sino también la generación de un ingreso nuevo. Entonces, digamos, si bien hoy, digamos hay un ahorro porque usan menos, también hay un ingreso que se netea, obviamente con la con la factura de luz, en la cual ya no solamente ahorran, sino que además, digamos, pagan menos porque están haciendo un balance eh interesante entre lo que inyectan y lo que utilizan.
+
+
+02:33:39
+
+Alejandro Palladino: Eso hoy ya ocurre en varios stand y después el futuro con respecto. Bueno, acá voy a darir rápido para no para no aburrirlos con esto, pero digamos hay en el sector siempre una cuestión de la mirada del consumidor, como puede ser esto que ya tiene sus años, pero que, por ejemplo, en Europa y en muchos lugares Estados Unidos y todos los los países del primer mundo están preocupados por el bienestar animal. Hay una mirada muy antropocéntrica de lo que es el bienestar animal. Eh, Rocío hace un rato decía, "Uno tiende a pensar que la vaca está mejor en la pastura y la realidad en el pasto, cuando dependiendo de la del clima, la vaca muchas veces elige el techo, eh, la mitad de las veces, de hecho, elige el techo y no la pastura. Entonces, esa mirada es muy eh antropocéntrica, no necesariamente relacionada realmente con lo que el animal necesita. Si vamos al ejemplo que tenemos puesto todos los días en la calle, la gente poniéndole abrigo a los perros por el invierno o cortándole el pelo a un ovejero alemán porque supuestamente tiene calor y le están sacando toda la cobertura que lo aislaba, pero bueno, nada, eh, no vamos a tener esos temas, pero sí, la verdad es que el futuro va a demandar, por ejemplo, entre otras cosas, mayor eh un mayor grado grado de trazabilidad, un mayor grado de sensorización,
+
+
+02:35:15
+
+Alejandro Palladino: ya no para tomar decisiones, sino para mostrarles, por ejemplo, en al a un consumidor de dónde viene la leche, qué pasó con esa vaca, qué está haciendo esa vaca, digamos, no me extrañaría que en un futuro muy cercano y conozco casos de gente que, por ejemplo, vende productos lácteos y tiene cámaras eh en el campo y cualquiera que entra con un QR puede ver, eh, o hasta hace poco podía ver la sala de ordeñe, las vacas en el pasto, etcétera, ¿no? Entonces, bueno, obviamente su leche vale un poquito más también eh dentro de esto. Bueno, obviamente enfrentamos este tipo de de de desafío, bioseguridad, regulaciones, los que están ustedes no están al tanto, pero por ejemplo o no lo sé, quizás sí, pero ahora apareció una nueva regulación de la Unión Europea que para poder exportar carne a Europa eh hay que tener un certificado de que proviene de campos que no han sido desmontados en los últimos, no sé, 100 años y hay que tramitar trazar, eh, darle trazabilidad para poder asegurar que eso no ocurre. Y la verdad que es un curro grande como una casa, pero la pero si no lo tenés, tu hacienda vale un 5 o 6% menos.
+
+
+02:36:44
+
+Alejandro Palladino: Es muy probable que ese mercado represente menos del 5% del total de las exportaciones Argentina, pero le pone el precio al 100%. Eh, entonces hoy todos los frigoríficos están, digamos, pagando hasta un 15% menos si vos no tenés ese certificado o amenazando con pagar hasta un 15% menos. Entonces, eh ese es un desafío porque además tendrías que implementar tecnologías para poder trazar eso. Hoy es una declaración jurada, mañana no sabemos, eh, pero digamos podrías estar teniendo que implementar una tecnología solamente para tener precio de mercado. El cambio climático, ¿no? Y y hay un montón de tecnologías asociadas al cambio climático. La primera es el manejo del ambiente en el sentido que cuando manejamos el ambiente, ya sea estrés por calor o estrés por frío, pero sobre todo el estrés calórico, eh nosotros podemos ser mucho más eficientes produciendo, entonces tenemos más cantidad de leche, por ejemplo, para la misma cantidad de metano emitido. Eh, de nuevo también el tema de la trazabilidad, eh, la mirada pública. Hace un tiempo escuché una frase que me pareció genial, que es la agricultura es la más pública de todas las actividades privadas.
+
+
+02:38:09
+
+Alejandro Palladino: O sea, todo el mundo pone el ojo sobre qué se hace en el campo, si se contamina o no se contamina, si ganan bien o ganan mal los agricultores. Nadie se pregunta si hay muchos chicos muertos en el África tratando de sacar litio de las minas y todo el mundo cambia el teléfono una o dos veces por año, pero de repente en en la agricultura están de repente todos preocupados, sin entender demasiado qué se hace y y por qué se hace. Y después la calidad en la toma de las decisiones. La realidad es que imagino que en todas las industrias es difícil tomar decisiones. Yo creo que en el en la agricultura o la ganadería, digamos, en general, al tener la variable climática muy expuesta, eh, y y que las previsiones climáticas son mucho más complejas, difíciles, creo que le pone una barrera o un desafío muy bastante más importante. es muy difícil eh tomar decisiones eh y en función de escenarios, ¿no? Los escenarios que uno se puede plantear son muy diferentes porque a todo el escenario económico que uno puede tener en cualquier otra industria, se agrega la incertidumbre climática.
+
+
+02:39:40
+
+Alejandro Palladino: Eh, entonces cualquier herramienta que colabore con esa toma de decisiones va a ser muy bien recibida. Después esto ya casi que quedó viejo, pero bueno, es es lo que está pasando ya. Esto ya no es un desafío futuro, es presente. Eh, la gente con la que trabajamos hoy es muy diferente a lo que ocurría hace 10 o 15 años atrás. Eh, en los tiempos de los tiempos que de permanencia en los trabajos son mucho más bajos. Eh, me animo a decir inclusive que desde el lado de la empresa, del lado del empresario, tener una persona más de 4 o 5 años, tampoco sé si es un buen indicador. Digamos, hace años atrás quizás alguien decía, "Bueno, yo quiero tener un empleado para toda la vida. Yo no sé si hoy una empresa que tenga empleados durante mucho tiempo, eh, ese es un indicador positivo de la empresa. Eh, pero bueno, nada, o sea, digamos acá hay más incertidumbre que certezas también. Eh, está claro como que que como dice ahí, no todo es renta en el sentido de que muchos de estas generaciones están buscando otros desafíos o tienen otros propósitos que no es solamente el dinero.
+
+
+02:41:11
+
+Alejandro Palladino: Y la realidad es que las empresas, entre comillas, tienen dos tipos de clientes. un cliente es el consumidor final o el no importa, digamos, su consumidor que el quien quién utiliza, quien adquiere el producto. El otro cliente que es interno para mí es sin dudas el las personas que trabajan, digamos, las empresas tienen que ser atractivas para tratar de atraer a los mejores y tenerlos por el tiempo que consideren que sea el correcto. E y a veces hacer eso no necesariamente implica maximizar la renta, sino que lo que queré maximizar es la permanencia en el en el mercado, ¿no? O sea, eh hoy lo por ahí para en otras industrias es es más difícil de verlo, pero para que ustedes se den una idea, hoy conseguir gente desde hace mucho tiempo ya conseguir gente para trabajar en los tambos es muy difícil y eso implica, obviamente que aquellos tambos que quieren subsistir probablemente tengan que tengan que tener más gente para la misma cantidad de trabajo porque antes obviamente se trabajaba mucho, probablemente más de lo que se debía. Entonces, hoy se está dimensionando correctamente eso creo y por el otro lado, pagar mucho mejor, digamos, para obtener el mismo resultado, eh, o para intentar tener el mismo resultado.
+
+
+02:42:45
+
+Alejandro Palladino: Con lo cual, digamos, hoy no solamente renta, sino permanencia en el negocio. Bien, esta parte rápida para para poder decir dónde yo veo o dónde veo que están los oportunidades de trabajo para ustedes que hacen software, que hacen hardware, eh y básicamente dónde están las industrias hoy. Y por supuesto que si ustedes tienen ejemplos o inquietudes, creo que es el lugar donde espero que que interactúen más. E hay ahí son tres puntos los que estoy poniendo, pero en realidad yo divido usualmente las tecnologías que podemos eh adquirir o o tener disponibles eh en dos. Por un lado es todo lo que hace a individualización del animal. Eh, el el cuando me preguntan, "Che, ¿cuál es el futuro de la producción animal?" Yo siempre digo, "Es la individualización del animal." ¿Por qué? Porque yo no trabajo con tornillos que son todos iguales en una fábrica. Yo trabajo con animales que son eh eh digamos todos distintos, todos con con una genética que puede ser muy similar, pero no necesariamente lo que expresan va a ser exactamente lo mismo.
+
+
+02:44:11
+
+Alejandro Palladino: O sea, dos gemelos, entre comillas, no necesariamente expresan lo mismo por esa interacción con el ambiente que es bastante desconocida e incierta. Entonces, poder identificar a los animales y medir individualmente es sin dudas el primer paso. La idea es poder entender la variabilidad con la que uno cuenta para poder utilizarla. Obviamente uno trabaja siempre en pos de reducir esa variabilidad para poder predecir mejor el output, la ganancia de peso, la producción de leche, pero en algún punto tener 100%. Vamos genidad es prácticamente imposible. Entonces, poder individualizar, tener idea de qué animal convierte mejor y qué animal convierte peor me permite a mí después a través de otros procesos, por ejemplo, dar de comer distinto, utilizar otros inputs que me permitan maximizar aquel animal que paga muy bien y minimizar costos en aquellos que no pagan tan bien. Después si quieren puedo dar ejemplos más concretos. La digitalización, la visualización de los datos, el análisis de los datos, obviamente va en en esa primera en esa primera parte. Lo puse aparte de todas formas porque es un cuello de botella.
+
+
+02:45:35
+
+Alejandro Palladino: Eh, hoy, por ejemplo, un robot de Ordeñe, no sé si llegaste a hablar algo de robot de ordeñes, pero un robot de ordeñe puede estar produciendo 500,
+Rocío Martínez: M.
+Alejandro Palladino: 600, no sé, depende de la cantidad de sensores que tenga, hasta 1000 datos por día por animal, digamos. No todos sirven, pero puede generar hasta 1000 datos por animal. Entonces, la pregunta es, eh, ¿qué hago con esos datos y y para qué me sirven y cómo puedo optimizar? la producción a partir de eso y quizás yo compré los robots porque me automatizan el ordeñe, pero en realidad gran parte del valor de tener ese robot pasa por una mejor utilización de esos datos y mejores decisiones, ¿no? O sea, la automatización no pasa a ser el beneficio principal. Y después, bueno, lo otro que sí que tiene que ver con la automatización es el segundo punto o o la la segunda parte de la estrategia. Primero mido bien, después lo utilizo para tomar buenas decisiones y una vez que sé qué tengo y qué puedo decidir, veo que automatizo, ¿no?
+
+
+02:46:44
+
+Alejandro Palladino: Entonces, ese sería el camino lógico. Hay hay ejemplos del camino contrario que lo podemos ver donde quizás el dato no es tan importante e y la automatización me agrega mucho valor. cuando tenía un amigo que dice que trabaja en cuestiones de de innovación en en agricultura y me decía que el agro está lleno de soluciones para problemas que no existen. Y tiene que ver justamente con que hay muchas entradas de empresas de tecnología que de repente ven un problema o les parece que hay algo que en algún lado hay un problema y no necesariamente eso es un problema para el productor, ¿no? Eh, entonces nada, para ver a mí me parece que este tipo de de guías es interesante, ¿no? Digo, "Che, ¿dónde pongo el énfasis?" Bueno, a ver. La pregunta que tengo que responder tiene que ser relevante. En el momento que yo voy a hacer una tecnología, a ver, esto es transversal a todos, pero digamos, bueno, tengo que buscar aquella que realmente sea un punto de dolor para para un productor. Hm.
+
+
+02:48:09
+
+Alejandro Palladino: Les doy un ejemplo que les puede ser que que le puede ser eh, ¿cómo se llama? eh clarificador. Eh hace 25 años atrás, 30 años atrás, las caravanas electrónicas existían. Sin embargo, no no solucionaba ningún problema relevante. ¿Por qué? Porque en ese momento tampoco se podía hacer mucho con la identificación electrónica. Sí, tengo un animal individualizado, pero no podíamos medir. Medir era caro, no era que no podíamos medir producción de leche individual era caro, pesar individual era caro. Entonces la la la tecnología existía, pero no no era un punto de dolor. Lo que lo otro es que la respuesta tiene que ser contundente. En este sentido, lo que quiero decir es hay muchas tecnologías que se han quedado a mitad de camino. Voy con otro ejemplo. Los collares de actividad que hablamos, que después les voy a mostrar bien, miden varias actividades de la vaca. Miden si la vaca camina, si la vaca está rumeando, si está echada, etcétera. Pero los primeros collares que había medían solamente movimiento.
+
+
+02:49:21
+
+Alejandro Palladino: Entonces decían, "Si se mueve mucho, eh, está en celo, si se mueve poco, está enferma." La verdad es que eso explicaba muy poco de, o sea, digamos, no era un buen predictor. Entonces, los primeros collares no tenían una respuesta contundente y el éxito de esos collares fue bajo, ¿no? Los collares empezaron a tener de actividad, los sensores de actividad empezaron a tener eh más relevancia y más penetración, más adopción cuando empezaron a medir la rumia en particular, que es un muy buen predictor de muchas de las cosas que le pasa a la vaca y la combinación con otros sensores que en conjunto mejoraban la predicción de lo que ya sea de las cuestiones de reproductivas como de salud. Alinear expectativas con las tecnologías. Esto es otro punto importante. El ejemplo claro es el del robot. La gente piensa que cuando los tamberos piensan que cuando o pensaban, ya por suerte aprendieron que cuando ponían robot de orden iban a necesitar más gente. Y la realidad es que eso no necesariamente fue así. Y les diría que en el promedio no lo fue.
+
+
+02:50:36
+
+Alejandro Palladino: Hay gente que pudo sacar algunas personas del del ordeñe y otras que tuvieron que agregar y además agregar personas, entre comillas más caras, porque manejar el Robot. quería otro input intelectual eh que no necesariamente las personas que tenía eh previo al robot eh lo tenían. Y lo último acá, pero no debe haber más puntos, pero esto la tecnología condicionada a la estrategia y no al revés, salvo algunas excepciones que obviamente valen la pena, ¿no? Que pero que implican realmente hacer un cambio en el sistema productivo. Cuando yo estoy adicionando tecnologías a un sistema que ya está funcionando, no puedo cambiar toda mi estrategia productiva para poner una tecnología. Y digamos eh ahora no sé si tanto, pero en su momento había muchos eh les voy a dar un ejemplo que no tiene que ver con con tecnología, con hardware y software. Apareció una un producto para alimentación animal que tenía un aditivo que restringía el consumo, ¿no? Para que los animales no comanitum y la eficiencia de conversión sea mejor. medido en un autoconsumo. ¿Qué es un autoconsumo?
+
+
+02:52:00
+
+Alejandro Palladino: Le tiro la comida en un silito que tiene un comedero y los animales pueden comer todo lo que quieran, pero si le pongo un limitador, limitan. Resulta que el producto generaba acostumbramiento y entonces eh al principio funcionaba y con el tiempo se iba eh diluyendo ese efecto. Entonces, ¿cuál fue la solución que propuso la empresa? que pongan los hilos lejos del agua, porque entonces el aditivo cuando le iba a dar seda, sed, se tenía que ir más lejos, entonces tardaba más en volver, entonces al final terminaba comiendo menos, entonces eso yo tenía que ir alejando el comedero con el un chino que era cambiar un sistema que tendría que ser plug and play por andar moviendo los comederos para terminar adaptando eh el sistema de la estrategia y no al revés. Está buenoamos. Hay múltiples ejemplos. Se me vino a la cabeza porque lo escuché hace poco y además está bueno porque no es ni hardware ni software. Bien, en dónde poner el énfasis, yo veo acá una gran eh oportunidad que es esto de gestionar el riesgo, ¿no?
+
+
+02:53:16
+
+Alejandro Palladino: ustedes probablemente, bueno, escuche, algunos que trabajan en finanzas, digamos, me parece que tienen desde la ingeniería tienen mucho más eh claro el tema de del riesgo en en la producción agropecuaria, en la agricultura sí, en particular, porque la el peso climático es importante y de hecho, obviamente se contratan seguros de riesgo climático, etcétera. La lechería no es un espacio donde la gente tenga, no es que no lo administre, no es que no lo gestione, pero es más inconsciente. No está tan puesto sobre la mesa la palabra riesgo, no está tan puesta sobre la mesa la palabra administrar esa variabilidad. Eh, y acá es donde creo que hay, digamos, una una ventana interesante de oportunidad. todas las tecnologías que permitan, entre comillas, poder administrar esa variabiledad, obtener el dato, individualizarlo y accionar en consecuencia, eh, es sin duda un espacio para ganar. Había un productor que cuando yo empecé a trabajar con él empezamos a medir dispersión, digamos, y y nada, usualmente en el campo todo el mundo habla de promedios y cuando entendió lo que estábamos haciendo, eh, Solito un día me dijo, "Lo que más me gusta de saber, de de conocer mi desvío estándar es que todo lo que está por debajo del promedio es plata mía que tengo que ir a buscar, eh, Y bueno, yo creo que esto de de esto se trata, ¿no?
+
+
+02:54:59
+
+Alejandro Palladino: A veces en el tambo estamos todos buscando que la vaca de 50 L de 60 y hay un montón de vacas de 20 L que podrían podrían dar 30 de forma mucho más fácil y más barata. Hm. Bien, dentro de lo que son tecnologías, les voy a mencionar algunas que existen. Eh, arranco por arranco al revés por la automatización, pero digamos hay eh hay algunas tecnologías, por ejemplo, como esta que es esto es un mixer, no sé si Rocío mostraste algo vos de mixer. Bueno, este es un mixer que en lugar de bien,
+Rocío Martínez: solo un mixer común horizontal.
+Alejandro Palladino: en lugar de estar tirado por un tractor y que lo carga una persona, es un robot autónomo, ese robot se ubica debajo de de de unas bandejas que y de unos hilos que lo cargan. carga las dietas de forma automática, están grabadas, eh reparte el alimento en los distintos eh comederos donde están las vacas y eh además por el formato que tiene también sirve de arriador. ¿Por qué sirve de arriador? Porque las vacas cuando comen van osiqueando la comida, tratando de buscar lo que más les gusta y van empujando el alimento hacia delante y llega un momento en el que el alimento les queda lejos.
+
+
+02:56:21
+
+Alejandro Palladino: Entonces sabemos que si arrimamos la comida, la vaca va a comer más, desperdiciamos menos comida, eh es un punto importante de eficiencia. Entonces este este robot no solamente reparte, sino además arrima. Este que ven acá no solamente arrima, sino que además eh genera un poco de de de remezclado, con lo cual le devuelve un poco de palatabilidad Yeah. La dieta también funciona de forma autónoma. Y acá lo que tienen esto que se ve acá, esta plataforma es una balanza de peso al paso. Está diseñado para que vaya una vaca vaya pasando y en tres pasos al caminar resuelva el peso del del animal. Y lo que se acá no se ve muy bien, pero acá hay una puerta apartadora. hace una puerta de puede ser de tres o de cuatro vías que lo que hace es puede quedar abierta y la vaca pasa por el medio. Se puede para abrir para un costado y volver a un corral, se puede abrir para el otro costado y sacar a la vaca para otro corral, para otro para otro potrero, etcétera.
+
+
+02:57:35
+
+Alejandro Palladino: Entonces yo, por ejemplo, puedo decirle a esta puerta, si un animal bajó 50 kg desde el último ordeñe, eh, encerrámela en este corral de este lado porque la voy a ir a revisar por si tiene algo. Y si pesa, y si no pasa nada, mandala derecho a la pastura. está. Y puede ser que también tenga anotado tres animales que quiero tratar por un problema de patas y le digo, "Sepármelo" para la otra vía, porque ahí está el pieinero para tratarlas, por ejemplo. Hm. Ahí tienen una un ejemplo de de automatización. Temas sensores acá también tienen automatización. Espérme un segundo, un minuto. E hay algunos ejemplos también de de automatización porque está justo acá el la el robot de Ordeñie, pero yo les decía que el robot de Ordenie al final del día es una máquina de sensores, mide, por ejemplo, el flujo de cada cuarto, obviamente la producción de leche, puede medir calidad de leche, puede medir metabolitos en leche que estén asociados a la salud, eh mide, dispensa cuánta comida le da y eventualmente Mire el tiempo que está comiendo, eh, o sea, digamos, está lleno de sensores el robot de orden después, obviamente tengo los collares de actividad.
+
+
+02:59:09
+
+Alejandro Palladino: Estos collares, esto que ven acá, es una pesa para que el collar no se dé vuelta, pero del otro lado, ahora está tapado, está del lado derecho, en este caso tiene un sensor. Usualmente son giróscopos y como que se llaman los otros que tienen los teléfonos.
+Gonzalo Cuervo: Acelerado.
+Facundo Quiroga: acelerómetro.
+Tomas Moretti: Sí. Giroscopio.
+Alejandro Palladino: acelerómetros,
+Emmanuel Cardozo: Acelerómetro.
+Alejandro Palladino: giróscopos y a veces algunos inclusive gracias, algunos tienen también algún micrófono, entonces puede distinguir los movimientos y saber si la vaca está echada o está parada, si está quieta o se está moviendo, si está rumeando o está comiendo. Mm. Eh. Hay cámaras, por supuesto. Yo estoy hablando sobre el animal, los drones hoy hay tecnologías que permiten ir a medir cuánto es el crecimiento de la disponibilidad de pasto. Eh, bueno, obviamente hay sistemas que hoy están trabajando eh en identificar a los animales por sus rasgos particulares, pero además a través de la de la visión de las cámaras. pueden, por ejemplo, estimar el consumo de materia seca porque se ponen enfrente del comedero y identifican a la a la a la vaca por por la cara, básicamente y hacen una identificación facial y miden cuánto tiempo está comiendo y cuánto es el material que se va removiendo y pueden predecir, por ejemplo, cuál es el consumo individual.
+
+
+03:00:46
+
+Alejandro Palladino: E bien, hablo un poco de comportamiento animal. Les voy a tomar 10 minutos más. Sé que estamos en hora, pero no mucho más que esto. El comportamiento animal, eh, lo que les mencionaba, mide movimientos, sonidos, es importante. ¿Por qué? Porque a partir de esos movimientos, esos sonidos, se pueden predecir distintos tiempos. el tiempo que se está alimentando, el tiempo de rumia, el tiempo que está echado, eh inclusive el jadeo en situaciones de estrés calórico. Hos datos todos integrados me pueden dar alertas de un animal que está entrando en celo y reproductivamente activo o que se está enfermando. ¿Con qué precisión? Por ejemplo, sabemos que los algoritmos de salud en muchos casos, dependiendo de la enfermedad se adelantan entre dos y hasta 5 días a eh la, ¿cómo se llama?, a la a la aparición clínica, al signo clínico que uno puede encontrar como veterinario, como como operario. Entonces, por ejemplo, acá tenemos el efecto de los días relativos al parto, o sea, este el cero es el día que parió la vaca.
+
+
+03:02:09
+
+Alejandro Palladino: el alrededor del parto. Creo que Rocío Algo habló del tema de transición, que es una etapa compleja para el animal donde se puede enfermar rápidamente. Y bueno, tengo por ejemplo una vaca en azul que viene rumeando unos 480 minutos por día antes del parto. Siempre el día del parto los animales comen menos y rumian menos, pero fíjense que rápidamente recupera la rumia y alcanza niveles altos superiores a la a los previos después de la semana. En naranja tengo otro animal que bajó también. la rumia al momento del parto, pero bajó durante mucho más tiempo y mucho más, mucho más profundo fue la caída, ¿no? Y fíjense que tardó en recuperarse. Bueno, este animal se enfermó, por eso bajó su punto más bajo no es el día del parto, sino el día 3 cu, o sea, que ese fue el día que estuvo enfermo. Se curó o lo curaron, lo atendieron y recuperó. Y fíjense que recién recién alcanza el mismo nivel a los 45 días. Y el animal que está en gris se enfermó, pero no se recuperó y el día 25 26 pasó a mejor vida, está entonces fíjense que yo digamos si el día del parto un animal bajó la rumia y el día dos, tres, cuatro la rumia no se recuperó, la probabilidad de que ese animal esté enfermo es muy alta.
+
+
+03:03:46
+
+Alejandro Palladino: Entonces, integrando rumia con actividad, con tiempo de vacachada, con producción de leche, etcétera, yo puedo predecir bastante bien si el animal está enfermo. Hoy no se puede predecir tamban bien de qué está enfermo, pero esto es lo suficientemente importante para que un tipo en un rodeo de 10,000 vacas pueda identificar los 20 o 30 animales que por ahí tien enfermos durante el día y los puede separar. para ir a revisarlos. Encontrar 1000 animales, encontrar 20 animales enfermos en 1000 mirándolos es muy difícil. En cambio, esto estoy escuchando directamente a la vaca. Estos son otros ejemplos con una enfermedad que se llama hipocalcemia. Esto es antes del parto y esto es después del parto. Y fíjense que los animales que que tuvieron el problema de hipocalcemia en rojo rumearon menos. cuánto menos y entre 50 y 70 minutos menos, inclusive hasta 100 minutos menos por día los primeros 4 o 5 días. Estos son datos de Estados Unidos. Y fíjense, en producción eh en actividad pasa lo mismo. Las vacas que tuvieron hipocalcemia se movieron, fueron mucho menos activas que las vacas que estuvieron con una calcemia normal.
+
+
+03:05:15
+
+Alejandro Palladino: Esto después se traduce en más litros de leche, no solamente en una vaca enferma, porque una vaca que tuvo una hipocalcemia en este momento, por ahí produce 300 o 400 L menos de leche en su lactancia, o sea, entre 2 y 3 L menos de leche por día por haber sufrido esta esta problemática que es metabólica. Si yo lo puedo identificar al día uno o al día dos o inclusive antes del parto, yo puedo tratar preventivamente a esta vaca y que pase de la línea roja a la línea celeste. que ahí es donde yo entiendo que estas tecnologías se pagan. Cuando yo empiezo a, entre comillas leer la la vaca, tengo el dato, tomo una decisión, genero una acción y obviamente esa acción me genera un output positivo. O sea, si yo me quedo en medir y obviamente contar que la vaca estaba enferma y por eso dio 400 L menos, eh, no no no sirve de mucho. En Argentina tenemos varios, yo he hecho varios trabajos de esto y los datos son muy parecidos. Los sistemas son distintos, pero estos valores, por ejemplo, nosotros tenemos medido que cualquier vaca que está en el día 4, tres o cuatro por debajo de 400 minutos de rumia, que es más o menos por acá, sabemos que eh hay una probabilidad muy alta de que tenga una hipocalcemia subclínica.
+
+
+03:06:44
+
+Alejandro Palladino: Si yo puedo generarle alerta, el veterinario va, la revisa, le pone un calcio por vía endovenosa y el animal automáticamente va a salir a producir más leche y a mejorar. Acá este es otro sistema que eh muestra las eh la los las distintas actividades por día. Entonces, por ejemplo, en amarillo es el tiempo que la vaca está echada, ¿no? A lo largo de los días, 5 horas, 4 horas. Bueno, nada, esto esto en realidad se ha acumulado, ¿no? Y después el tiempo de el tiempo de Rumia, ¿no? 10 horas, 9 horas, 8 horas y después en gris, eh, no, esto que es azul, que se ve medio gris acá en realidad, pues está es el tiempo que está alimentándose. Y lo que ven acá es, por ejemplo, que la vaca estaba en celo y alguien fue y la inseminó. Entonces puso el dato y marcó el celo, la línea verde. Acá hubo un celo y lo que marca es la calidad del celo. Cuanto más alto es este valor verde, más alto es la intensidad del celo.
+
+
+03:07:57
+
+Alejandro Palladino: Supuestamente es un celo más eh, ¿cómo que se dice? Es un mejor celo,
+Rocío Martínez: Fertil.
+Alejandro Palladino: digamos, para para para inseminar y que el animal quede más fértil. No me sale la más fácil. Y bueno, nada, en el sistema la persona que que la inseminó avisó. Entonces, yo visualizo esto, que este animal el día 13 o 14, no sé, de no sé qué mes, eh, presentó un celo y a las x horas lo inseminé. Esta es una tiene sus años, no sé si seguirá siendo, si realmente se va a cumplir, pero en ese momento creo que sí era así. Decía, algunas tareas se volverán más simple con la automatización. Yeah. Y otras se van a hacer más complejas, ¿no? Porque más datos, más complejo se va a volver el sistema. Y a veces no es que se vuelve más complejo, a veces es que pasa esto. Estos son las vacas como tendrían que estar en el tambo, todas echadas rumeando. Esta es la foto ideal. Ahora, cuando nosotros empezamos a medir, por ejemplo, con los collares, nos podemos encontrar con esta situación.
+
+
+03:09:14
+
+Alejandro Palladino: Fíjense acá, la mitad de las vacas están estresadas. ¿Cómo sabemos que están estresadas? Porque eso de poner dos patas arriba de la cama y dos abajo se llama perching y es una es una señal de estrés por parte del animal, que el animal está incómodo. Entonces, muchas veces nosotros como no medimos, no sabemos, ¿no? Entonces, cuando empezamos a colocar sensores, no es que el sistema se conflejiza, sino que ahora sabemos y no nos queda otra que que actuar. Por eso a mí me gusta decir que la ignorancia es la base de la felicidad. Lo primero que diría es, yo no pondría a medir nada, por lo cual después no voy a actuar. Bien, ya medio terminando tecnologías, eh, algunas de las que existen más o menos desarrolladas. Los medidores de leche, por supuesto, ya electrónicos, hace ratos, años que están las cámaras de condición corporal, así como están con las de están las de ganancia de peso que están en pleno desarrollo, las de condición corporal, ya vienen desde hace por lo menos 10 años de un uso bastante importante todavía.
+
+
+03:10:33
+
+Alejandro Palladino: No, no puedo decir que están adoptadas. El problema más grande es que la gente no sabe muy bien qué hacer con el dato de condición corporal, pero eso sería para otra clase de nutrición, no de no de esto, pero pero tiene uso. Balanzas electrónicas, por supuesto, los collares, eso está, eso sí está niveles altos de adopción, las balanzas del mixer con los software que le corresponden, el uso de drones y bueno y estaciones meteorológicas que debería haber mucho más, más que nada eh apuntando a tomar mejores decisiones. En automatización, los retiradores de Ordenie deben tener 50 años, los robó de Ordenie también, pero se masificaron en la última en el último tiempo. Las balanzas de paso son una tecnología, a mi entender, muy interesante para tomar decisiones. Bueno, todo lo que es pastoreo cercas virtuales está en los últimos dos años, les diría, explotó, eh, y y cada vez hay, digamos, mejores hay más y mejores eh sistemas de de Virtual Fence y quizás hoy no es Uh. tan eh tan fácil de de adoptar en ganadería de carne porque el costo todavía es alto, pero por ejemplo para lo que es tambo hoy el costo podría ser es totalmente eh digamos aceptable.
+
+
+03:12:09
+
+Alejandro Palladino: Eh les diría que más que aceptable. Eh, las puertas arriadoras son una gran una gran eh tecnología muy sencilla, muy sencilla, pero que permite en rodeo grande separar animales de forma muy fácil. Bueno, los arrimadores, que son los arrimadores que les mostré, tipo los robotitos que van arrimando, que eso, digamos, por ejemplo, hay muchos datos que muestran que de dar dos veces de comer por día a dar dos veces más arrimar seis o siete, por ahí tienen entre 1 L y 2 L más por día. Entonces, una tecnología que que tienen repago muy muy de muy corto plazo, jeringas electrónicas que que dosifican en función del peso y del animal del Entonces, digamos ustedes, la jeringa identifica al animal, sabe el peso porque lo tiene cargado y le y directamente dosifica la dosis correcta. Eh, estos son alguna de las tecnologías y por ahí donde además creo que ustedes tienen mucho para aportar por lo que he escuchado eh hablar, yo creo que el gran problema hoy de todos los tambos es integrar la tecnología. Hoy están en un montón de de software, digamos.
+
+
+03:13:37
+
+Alejandro Palladino: Eh, cualquier tambo medio pelo, para decirlo de esa forma, tiene que tener cuatro o cinco ventanas abiertas. el software del mixer, el software del de la cuestión reproductiva, el de los collares, el de la máquina de ordeñar, nada, o sea, es un montón de software y bueno, eso lo que hace es ponerle mucha barrera de adopción porque la gente no tiene ni el tiempo ni y y no y necesariamente tampoco la habilidad para ir cruzando esos datos. de forma correcta. Hoy existen estas herramientas que ya creo que a esta altura hasta puede llegar a ser vieja como N8N que permite integrar. Si yo le pongo obviamente un motor de día, ustedes lo saben mejor. Puedo no solamente tomar la información sino también procesarla. Hoy creería que ya ustedes me sabrán decir mejor que yo, pero creo que ni siquiera hace falta N8N. pero o habrá mejores herramientas, no lo sé, pero bueno, digamos hoy hoy inclusive se hacer house fácilmente. Eh, bueno, esto también ya es viejo. Esta charla la di hace 5 meses, seis y me llamaba la atención que Claud esté trabajando en mi computadora.
+
+
+03:15:03
+
+Alejandro Palladino: Ya no me llama nada la atención porque la tengo trabajando todo el tiempo. Este es un software de integración, justamente hace todo lo que todo lo que yo les mostraba que pretendía que lo hagan con N8N. Bueno, hay una empresa que cobra 50 centavos de dólar por vaca por mes y ya les permite integrar todo esto con un motor de donde directamente los los tableros de comando pasan a ser anecdóticos. Yo directamente le pregunto lo que quiero saber, ¿no? Eh, acá hay mucho, acá hay mucho para hacer eh, sobre todo de parte de ustedes, ¿no? el análisis de los datos y y la interface en como la los productores y los operarios se relacionan con con el con la información, me parece que es el el gran punto a a tomar. ¿Y qué se viene? Eh, hoy hablamos de automatización del ordene. Esto es lo que hay. son estos boxes tipo peaje, eh, que tienen muchas ventajas, pero también muchas desventajas. Una es el costo, otra es el cambio de sistema. Un robot de eso vale $150,000 más quizás otros entre 80 y $100,000 más de de anexos para ordeñar 60 vacas.
+
+
+03:16:39
+
+Alejandro Palladino: Y ya hace rato que en California está este robotito que por $,000 se lo llevan a casa y mucho mejor por $500 lo tienen todo el mes trabajando, o sea, no lo tienen que comprar. Le puso el precio a todos los empleados domésticos de California. Ya ninguno debería ganar más de 500. Trabaja 247. Obviamente tiene un montón de limitaciones. La pregunta que yo me hago es, ¿a cuántos años estamos de que estos robots, que no necesariamente tiene que ser un humanoide, pero se pueda poner en la fosa de ordeñe y con el precio de un robot probablemente compre cinco de estos tipitos que estén ordeñando 3,000 vacas todos los días. Entonces, digamos, la la hoy si yo tuviese hace 10 años tenía que comprar un robot de orden me salía de la vaina por comprarlo. Hoy yo no compro un robot de ordeñe, digamos, ni a punta pistola y estoy esperando que salga una tecnología mucho más barata que me permita adaptar, por ejemplo, mi sala actual de ordeno. Y lo otro es el tema que que nada, esto lo lo muestro más como si quieren una una sensación, una algo de época que que a veces también hace difícil tomar decisiones a largo plazo.
+
+
+03:18:17
+
+Alejandro Palladino: Seguro que muchos de ustedes lo conocen. Este gráfico es en rojo es el valor del, ¿cómo que dicen? Samp, ¿no? 500 que vendrían a ser las 500 mejores empresas de la evaluación de las mejores 500 empresas, corríjanme, en Estados Unidos. Y en la línea azul es la oferta de de trabajo, o sea, las vacantes laborales informadas por las empresas. Históricamente estos indicadores siempre fueron de la mano. Cuando subía uno, subía el otro. O sea, cuando aumentaban el valor las empresas, obviamente las vacantes laborales aumentaban, las empresas valían más, trabajaban más, necesitaban más gente. Desde que salió chatt no no es porque salió chatt, pero claramente hay una eh tendencia a cuestiones que tienen que ver con el uso de inteligencia artificial y la automatización de un montón de tareas. eh el número de esa relación se rompió y se hizo inversamente proporcional. A medida que aumentan las empresas, el número de vacantes baja. O sea, antes una empresa echaba gente y esa empresa pasaba a valer menos porque uno pensaba que estaba produciendo menos.
+
+
+03:19:40
+
+Alejandro Palladino: Hoy las empresas echan gente y pasan a valer más porque lo que uno está pensando es que están implementando inteligencia artificial y automatización, cambios de época. Bueno, a esto, barreras para la adopción, hemos hablado bastante. Les voy a mencionar dos o tres que para mí son importantes. El tema de datos, propiedad, privacidad y calidad de los datos. Creo que es una problemática que todavía casi no se habla, diría que no se habla en agricultura, pero pero va a ser un punto álgido en algún momento. Hoy todos los que generan tecnologías, que utilizan datos, se van nutriendo de los datos de sus clientes y después se dan vuelta, obviamente, y le venden una actualización. La pregunta es, ¿cuánto debería valer esa actualización? cuando mucho de esa de esa actualización tiene que ver con los datos que generó el cliente, de quién son los datos. No tengo la respuesta. No sé si responde, sé que es un punto complejo y para ustedes que trabajan con datos muchos sobre todo, algo importante tener en cuenta. Infraestructura, internet dejó de ser un problema con todo lo que es la tecnología de satélite de órbita baja, energía y caminos en la Argentina sigue siendo un problema.
+
+
+03:21:12
+
+Alejandro Palladino: regulaciones, las habilidades que hoy, digamos, hace un tiempo uno pensaba en que esto era clave y digamos hoy no tenemos idea de con la implementación de inteligencia artificial cuán necesario va a ser que la gente realmente sepa o no utilizarlo. Esto es un punto todavía fuerte, no sé por cuánto tiempo, pero la confianza, la realidad es que he visto muchas empresas con muy buenas soluciones, pero que les cuesta penetrar el mercado porque son nuevas y pelean contra empresas que por ahí tienen 150 años en el sector del aval o más quizás que quizás no tengan una solución superadora, pero tiene la confianza de los años y bueno, eso es es no sé, es más marketing que tecnología, pero bueno. Y sí, sin dudas creo que la tecnología tiene que ser eh APB, ¿no? A prueba de boludos. Cuanto más plaga andan play sea, eh la barrera de opción baja contundentemente. Habilidades requeridas. Yo creo que si hoy tengo que tomar una persona, no me interesa tanto qué es lo que sepa o qué es lo que sabe, sino qué actitud tiene el tipo con respecto a a los nuevos conocimientos, a a a aprender.
+
+
+03:22:49
+
+Alejandro Palladino: Eh, comunicación y empatía creo que va a ser el diferencial que nos va a quedar. no nos queda mucho. Todo el resto aparentemente va a ser bastante fácil de de programar, por decirlo de alguna forma. Y bueno, yo creo que con esto ya medio termino. Creo que es importante para usted que que está en todo el tema de datos, sobre todo que lo que importa por ahí no es tanto el dato, la información que quieren recolectar, sino la pregunta que quieren responder. Digamos, yo me, digamos, esto ustedes lo tienen lo tienen claro, pero vale la pena reforzarlo. A veces uno mira algo y dice, "Che, a ver acá, ¿dónde puedo tomar un dato? ¿Qué puedo automatizar?" Y y la verdad es lo que realmente importa es qué pregunta estoy respondiendo, qué qué problema estoy atacando. Parece obvio, pero me parece importante destacarlo. Termino con esto. No les agregué nada más que incertidumbre. Probablemente creo que hay muchos desafíos que exceden la tranquera. Entonces, yo le mostré mucho tranqu, pero la realidad es que seguramente hay muchísimo para hacer también tranquas afuera con todo esto que yo les hablé, por ejemplo, del tema de trazabilidad, de llegar al consumidor de forma más directa, más clara, eh digamos ya no solamente para el tambo, sino para la industria.
+
+
+03:24:25
+
+Alejandro Palladino: La tecnología avanza y no espera el negocio, sobre todo en la Argentina los últimos años con el tema de la inflación, eh, pasan todas las industrias, era como todo se iba tapando, ¿no? Y y bueno, eso ahora se se dio vuelta. Entonces, el tema de eficiencia es claramente crítico para la salud de las empresas. Eh, hay espacios donde si no existe tecnología no existe eficiencia. y el que no la adopta eh va a terminar quedando eh por fuera. Administrar variabilidad para reducir el riego. Recuerden el el el toda la agricultura, ganadería, lechería, no son actividades donde ustedes pueden eh homogeneizar la pueden disminuir la variabilidad, pero es imposible homogeneizar. Entonces, todo aquella tecnología que ayude a medir y gestionar esa variabilidad va a reducir el riesgo y seguramente manteniendo eh niveles de rentabilidad, inclusive está más alto. Y hace un tiempo puse esto, las personas seguirán siendo parte fundamental del sistema. Hoy lo tengo totalmente en duda. Termino con esto. Eh, este hombre que está acá con la escoba era un tambero que empezó ordeñando en Córdoba cuando era chico a mano.
+
+
+03:25:58
+
+Alejandro Palladino: Eh, pasó por la máquina y hoy es el encargado. se jubiló el año pasado, pero cuando este tambo pusieron seis robots de orden y este que está acá es el dueño bonico, este tipo había venido de ordenear a mano y terminó siendo el encargado del tambo robot, uno de los primeros tambo robot de Córdoba. Así que esta frase me parece más que interesante, eh, que nos quede a todo grabado, ¿no? Los analfabetos del siglo XXI no van a ser los que no sepan ni leer ni escribir, sino aquellos que no sepan aprender, desaprender y volver a aprender, que es lo que creo que estoy haciendo casi todos los días. Con esto termino, me pasé media hora, así que les pido disculpas. Eh, pero bueno, si hay preguntas Eso, obviamente estoy disponible y si quieren salir corriendo a ver Netflix, me parece que están en todo su derecho.
+lse posgrados: Gracias, Ale. E yo me quedo pensando en el enorme ejercicio de resiliencia que tenemos que hacer. Esto que vos decís de aprender es como qué fuerte, qué fuerte.
+Alejandro Palladino: Sí.
+
+
+03:27:18
+
+lse posgrados: Sobre todo para los que ya somos más grandes, ¿no? No sé, yo tengo una hija de 20 y pico, pero que que ya se se empiezan a educar con esto, pero nosotros que estamos como más encasillados en sí, sí, o sea, aprender de grande es una resiliencia pero enorme, ¿no? Un poquito, es como todo.
+Alejandro Palladino: Sí, sí, sí,
+lse posgrados: Es increíble.
+Alejandro Palladino: sí. Aprender a reconvertirse va a ser todo un tema.
+lse posgrados: Y como vos decís constante, porque no es que, okay, me reconvertí y ya está,
+Alejandro Palladino: No.
+lse posgrados: porque me reconvertí y y pero para porque va a pasar esto y lo otro y ay, ay,
+Rocío Martínez: No, no nos vayamos con un mensaje apocalíptico.
+lse posgrados: no es no no es apocalíptico, para mí es eso, aprender a eso. Yo estoy en esa también.
+Rocío Martínez: Sí.
+lse posgrados: Eh, yo con mi inteligencia artificial me quedé sin trabajo como directora de arte.
+Alejandro Palladino: Claro.
+lse posgrados: Y ahora veo veo cosas que locura, o sea,
+Rocío Martínez: Yeah.
+lse posgrados: maravillas que real que me maravillo, o sea, no, por un lado me da mucha bronca y por otro lado digo, Dios mío, qué maravilla.
+
+
+03:28:29
+
+lse posgrados: Eh, pero sí y pienso mucho en esto, en en lo humano y en las manos, ¿no? Siempre me quedo con lo de las manos, o sea, nosotros tenemos dos manos, así que no sé saber que las manos van a seguir siendo importantes,
+Alejandro Palladino: Bueno,
+lse posgrados: ¿eh?
+Alejandro Palladino: si a mí me preguntas, yo soy agrónomo de base y yo creo que el agrónomo se va a quedar sin trabajo porque todo lo que hace el agrónomo hoy, que tiene que ver más que nada con diagnosticar y tomar decisiones, no sé diagnóstico con la mano. O sea, vos mirás, observás, hoy todo lo hace eso, lo puede hacer la inteligencia artificial con los sensores y con la automatización. Ahora, un veterinario que tiene que manipular un animal, que es una actividad muy difícil de automatizar porque no es algo estandarizable, eh digamos, es muy probable que tenga un una ventana de de oportunidad mucho más larga, ¿no? Eh, sin duda las manos como herramientas son muy difíciles de de imitar, entiendo.
+lse posgrados: Sí,
+Alejandro Palladino: Había que escuchar a alguien que sepa de robótica mejor,
+
+
+03:29:45
+
+lse posgrados: sí.
+Alejandro Palladino: pero lo veo como por lo menos en los ejemp
+lse posgrados: Sí, hablo tal vez de lo básico porque en la en la otra materia en medicina digital eh estuve escuchando a y acá hay algunos que que ya la
+Alejandro Palladino: Hm.
+lse posgrados: vieron eh ya la hicieron e de que existen robots que ya operan. Obvio que sí, pero yo hablo más desde lo más eh sencillo, ¿viste? No sé, cocinar, eh, jardinería, cer, no sé, cosas como comer como más a lo básico de de las manos.
+Alejandro Palladino: Sí. A ver, y por ejemplo, una de las cosas que todo el mundo dice es el el plomero,
+lse posgrados: Claro.
+Alejandro Palladino: ¿no? Ahora la eso es hasta que las casas empiecen a ser modulares y cuando a vos se te rompa la canilla venga un modulito que lo sacás y lo ponés. Entonces, digamos, la realidad que nunca no no sabes. Eh eh a ver, es muy difícil. Yo lo que veo es que estamos probablemente en el punto más alto de incertidumbre probablemente la historia de la humanidad.
+
+
+03:31:01
+
+lse posgrados: Sí,
+Alejandro Palladino: A a qué punto?
+lse posgrados: re.
+Alejandro Palladino: Al punto de que los CIO y gerentes de Silicon Valley creen que hay un 16% de probabilidad que ocurra una catástrofe a nivel eh mundial con probabilidades de exterminar la raza humana. en los próximos 50 años. ¿Cuánto? 16% de la ruleta rusa. Una bala en un tambor de seis. Digamos, no sé, capaz que están relocos, pero son un montón de locos que además se sientan y hablan con Trump,
+lse posgrados: Claro.
+Alejandro Palladino: que está loco.
+lse posgrados: Ay, ay,
+Alejandro Palladino: Eh, no sé.
+lse posgrados: ay.
+Alejandro Palladino: Eh, yo sí soy tengo una mirada un poco apocalíptica, eh, pero bueno, estamos más para Netflix ya, como dije, que para seguir hablando de tambo, así que nada, si no hay consulta o comentario, ya los los vamos abandonando.
+lse posgrados: Bueno, te voy a pedir lo
+Rocío Martínez: Yo tampoco.
+lse posgrados: traumamos a Gabriel.
+Alejandro Palladino: Bueno, existen las pastillas también, por suerte, la industria farmacéutica también avanza, así que
+lse posgrados: Sí.
+Alejandro Palladino: bueno.
+lse posgrados: Bueno, oye.
+
+
+03:32:26
+
+lse posgrados: Te voy a pedir esta presentación nueva porque tiene veo que tiene cosas nuevas. R, ¿puedo usar la tuya de de la vez pasado o lo cambiaste algo?
+Rocío Martínez: Ah, le cambié algunas algunas fechas.
+lse posgrados: Bueno, entonces los dos me mandan.
+Rocío Martínez: No te la mando.
+lse posgrados: Sí,
+Alejandro Palladino: Sí,
+lse posgrados: los dos.
+Alejandro Palladino: sí, yo te mando por ro así, por las dudas. Creo que cambié de dos cosas, eh. No, no hay mucho cambio,
+lse posgrados: No,
+Alejandro Palladino: pero paso bien.
+lse posgrados: pero no vi había varias slides que que estaban buenas las últimas. Sí. Así que bueno,
+Alejandro Palladino: Dale.
+lse posgrados: gracias como siempre y esperemos, por lo menos esperemos en marzo volver a vernos.
+Rocío Martínez: Que no venga el Neo por bastante tiempo.
+Alejandro Palladino: Sí, sí,
+lse posgrados: Algunos de nosotros.
+Alejandro Palladino: dicen que es para dentro de más tiempo.
+Rocío Martínez: Bueno,
+Alejandro Palladino: Hm.
+Rocío Martínez: muchas gracias por todo.
+Alejandro Palladino: Bueno, chicos, muchas gracias a todos. Chicas,
+Rocío Martínez: Nos vemos.
+lse posgrados: Gracias por la clase.
+Alejandro Palladino: hasta luego.
+Rocío Martínez: Que descansen.
+Facundo Quiroga: Gracias.
+Rocío Martínez: Chao.
+Facundo Quiroga: Buenas noches.
+Rocío Martínez: Chao.
+Alejandro Palladino: Muchas gracias.
+lse posgrados: Chao.
+Rocío Martínez: Buenas noches.
+Gabriel Quiroga: Gracias.
+Alejandro Palladino: Disculpen que me pasé.
+Gabriel Quiroga: Buenas noches,
+lse posgrados: Bueno, nos vemos, chicos.
+Emmanuel Cardozo: Ya.
+lse posgrados: Ahí Martín va a estar contestándoles por los trabajos.
+Emmanuel Cardozo: Okay,
+lse posgrados: Bueno,
+Emmanuel Cardozo: gracias.
+lse posgrados: chao.
+Carlos Villalobos: Gracias.
+lse posgrados: Gracias.
+Carlos Villalobos: Hasta luego.
+lse posgrados: Yeah.
+
+
+La transcripción finalizó después de 03:33:34
+
+Esta transcripción editable se generó por computadora y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.

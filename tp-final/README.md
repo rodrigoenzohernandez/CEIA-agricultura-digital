@@ -42,6 +42,24 @@ Lola va a mandar ejemplos de trabajos finales anteriores en un mail aparte.
   - probar en el agro modelos liberados para otra cosa: el de Meta que usó para dibujar rodales "no tenía casos de uso" en forestal;
   - para imágenes conviene entrenar un modelo propio: la generativa "inventa" y no se controla.
 
+## Consejos (clase 5)
+
+- Lola: el formulario lo armó Ariel y quedó con permiso de edición para todos: no tocarlo, solo subir los archivos. Martín contesta rápido. Al cierre pidió ir subiendo ideas y animarse a escribirles a los docentes, Pedro incluido: "todos súper disponibles".
+- Sebastián Mazzilli: en una reunión replicó con Claude un modelo de fertilización que alguien quería vender caro. "Antes lo difícil era programar y ahora lo difícil es tener la idea": pensar qué valor agregado no se copia con un prompt.
+- Pedro Lafluf (SIMA): con Claude armó un MVP en una semana, cuando antes llevaba 6 meses. Es una oportunidad para probar rápido y una amenaza, porque el cliente lo puede copiar. Lo que no se improvisa es la estructura de la base de datos, la escala y la seguridad.
+
+## Proceso y consejos (clase 6)
+
+- Lola: todavía no hace falta un PowerPoint. El ida y vuelta es por escrito con Martín, que lee lo que se sube al formulario y contesta por mail; la presentación se arma al final ("muchos la hacen unos días antes"). Los ejemplos tienen de 4 a 6 páginas, algunos 8. La materia es flexible: alcanza con una idea funcional y coherente que tenga las dos patas, la tecnología y la agricultura.
+- Alejandro Palladino (expositor), para elegir qué desarrollar ("el agro está lleno de soluciones para problemas que no existen"):
+  - una pregunta relevante, que sea un punto de dolor real del productor;
+  - una respuesta contundente: los collares despegaron cuando midieron la rumia, no solo el movimiento;
+  - expectativas alineadas con lo que la tecnología hace de verdad;
+  - la tecnología se adapta a la estrategia del productor, no al revés;
+  - el valor está en medir → decidir → actuar: medir para contar lo que pasó no sirve. "Lo que importa no es el dato, sino la pregunta."
+  - en el campo, el hardware falla por las condiciones: a un alumno las vacas le comieron los cables del prototipo.
+- ✎ Para la propuesta de FAMACHA: las cámaras de condición corporal existen hace 10 años y no se adoptaron porque nadie sabe qué hacer con el dato. Conviene que la foto termine en una decisión concreta: desparasitar o no a ese animal.
+
 ## Ideas
 
 <!-- Anotar acá ideas que surjan en cada clase, con referencia a la clase -->
@@ -55,3 +73,7 @@ Lola va a mandar ejemplos de trabajos finales anteriores en un mail aparte.
 - (Clase 3, propias) Alertas de helada según el estadio fenológico y modelos de horas de frío; conteo de flores y frutos para planificar el raleo; detectar larvas de *D. suzukii* dentro de la fruta antes de cerrar un contenedor; contar machos fértiles y estériles en las trampas adhesivas de la TIE; predecir la vida útil en atmósfera controlada; optimizar recorridos de robots de cosecha o poda.
 - (Clase 4, casos de Santiago) Diagnóstico de plagas y enfermedades del vivero por visión (severidad por hoja y por video); geolocalizar los plantines y explicar la mortalidad con clima y suelo; aplicaciones puntuales con IA generativa para planificar y controlar operaciones; volumen de madera apilada con el celular (deep learning + LiDAR); detectar rajaduras y corteza; optimizar rutas de extracción; inventario con drones LiDAR; detección temprana de incendios por satélite; agentes que validan reportes y alertan por WhatsApp o Telegram; aplicaciones sobre el SDK de los drones.
 - (Clase 4, propias) Predecir la reposición de plantines con clima, suelo y la ubicación de cada planta; reentrenar la clasificación de una plaga nueva con 30–50 imágenes en la misma trampa; SAM sobre Sentinel-2 o vuelos de dron para delimitar rodales y áreas quemadas; detectar caídas de rendimiento por operador en los reportes HPR; comparar un modelo propio contra uno generativo en la misma tarea con imágenes.
+- (Clase 5, casos de la clase) Aplicación selectiva de herbicidas con visión, que distinga la maleza y no solo verde/no verde, a velocidad de trabajo (Mazzilli); estimar el rendimiento con NDVI desde los 60 días de la siembra, como el modelo de SIMA con NASA Harvest; semáforo de condiciones de aplicación cruzando las órdenes con las estaciones meteorológicas (el MVP de Pedro); detectar silobolsas por satélite como garantía de créditos; alertas zonales cuando un vecino marca una plaga peligrosa; la temperatura satelital como predictor de enfermedades, que "nunca se transformó en un predictor".
+- (Clase 5, propias) Normalizar los insumos que cargan los productores contra el registro oficial (principio activo, concentración); estimar el rendimiento por zona tomando solo lo sembrado y usar el radar Sentinel-1 cuando hay nubes; clasificar cultivos de primera, de segunda y de servicio con series satelitales; modelar la dispersión de la chicharrita y las royas con los monitoreos de la región; indicadores de degradación del suelo (pH, cationes, balance de nutrientes) para acreditar un manejo sostenible.
+- (Clase 6, casos de la clase) Alertas de enfermedad con collares (menos de 400 minutos de rumia al día 3–4 posparto → hipocalcemia subclínica); pesaje con dos cámaras para la curva de engorde en feedlot (Emmanuel, con Bioter); predicción del consumo de materia seca a 7 días con los datos del mixer (Facundo, Feed Manager); integrar los 4 o 5 programas del tambo con un LLM para preguntar en lenguaje natural; consumo individual por reconocimiento facial en el comedero; reglas para las puertas apartadoras.
+- (Clase 6, propias) Anomalías en las series de rumia y actividad contra la línea de base de cada vaca; clasificar qué enfermedad es combinando el collar, la producción y la conductividad eléctrica del robot; visión para el bienestar (perching, barro, espera en el corral); balance entre la oferta de pasto (drones, NDVI) y la demanda del rodeo para decidir suplementos y reservas.

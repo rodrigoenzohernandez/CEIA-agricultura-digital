@@ -16,8 +16,8 @@ Materia optativa de la Especialización en Inteligencia Artificial (UBA).
 | 2 | 27/10 | Georgina García Inza · invitado: Claudio Biale | Vegetal intensivo: horticultura · IoT en horticultura (Huerta IoT) | [resumen](clases/02-horticultura/resumen.md) · [red conceptual](clases/02-horticultura/red-conceptual.md) | [Drive](https://drive.google.com/file/d/1HchkqUlRgCPfbryj7eILFi-TvHL3Hiou/view) |
 | 3 | 03/11 | Georgina García Inza · invitado: Luciano Ciminari Smith | Vegetal intensivo: fruticultura · Separación de machos y hembras para la técnica del insecto estéril (SITIA) | [resumen](clases/03-fruticultura/resumen.md) · [red conceptual](clases/03-fruticultura/red-conceptual.md) | *(falta el link)* |
 | 4 | 10/11 | Santiago Ferrando | Vegetal extensivo (II): forestal | [resumen](clases/04-forestal/resumen.md) | *(falta el link)* |
-| 5 | 17/11 | Sebastián Mazzilli | Vegetal extensivo (I): anuales | | |
-| 6 | 24/11 | Rocío Martínez | Lechería | | |
+| 5 | 17/11 | Sebastián Mazzilli · invitado: Pedro Lafluf | Vegetal extensivo (I): anuales · Monitoreo agrícola digital (SIMA) | [resumen](clases/05-extensivos-anuales/resumen.md) | *(falta el link)* |
+| 6 | 24/11 | Rocío Martínez · invitado: Alejandro Palladino | Lechería · Tecnología en el tambo | [resumen](clases/06-lecheria/resumen.md) | *(falta el link)* |
 | 7 | 01/12 | Fiorella Cazzulli | Ganadería | | |
 | 8 | 08/12 | Martín Horn | Trabajo práctico final | | |
 
