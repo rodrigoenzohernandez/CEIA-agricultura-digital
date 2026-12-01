@@ -10,6 +10,58 @@
 4. Documento con la propuesta completa en **Google Docs**, compartido con los docentes y subido a un **Google Forms** (nombre, email, link) que pasa Lola a mitad de cursada.
 5. Presentación personal de 10–15 min con cámara prendida y PPT (propuesta aprobada previamente por los docentes).
 
+## Entrega
+
+[Formulario de entrega](https://docs.google.com/forms/d/e/1FAIpQLSfVQYLUpnSgb1hpRW4iRzs5MJ5nQLtqq4tazklHzhDf6xPdMw/viewform). Pide iniciar sesión con Google y registra el nombre, el email y la foto de la cuenta.
+
+| Qué | Plazo | Archivo |
+|---|---|---|
+| Primera versión de la propuesta | **martes 24/11** (máximo plazo) | `TF-<APELLIDO>-<NRO DE VERSIÓN>.docx` |
+| Versión final de la propuesta | martes 01/12 | ídem, con el número de versión siguiente |
+| Presentación final aprobada | viernes 04/12 | `PRESENTACIÓN-<APELLIDO>-<NRO DE VERSIÓN>.pdf` |
+
+- Cada archivo, hasta 10 MB. Si la propuesta recibe comentarios, se vuelve a completar el mismo formulario con la versión nueva.
+- Campos: email; integrante 1 (nombre y apellido, email, institución o empresa); integrante 2, opcional; título del trabajo final.
+- Se sube el **.docx**, no un link a Google Docs como se dijo en la clase 1.
+- La exposición es en la última clase (08/12).
+
+## Mi propuesta
+
+**Desparasitación selectiva de ovejas y cabras con visión por computadora:** adaptar y validar en Argentina las herramientas que ya estiman el grado FAMACHA© con fotos de celular (StopVerme, SheepEye) y completarlas donde no alcanzan.
+
+| Versión | Fecha | Archivo |
+|---|---|---|
+| 1 | 24/11 | [TF-HERNANDEZ-1.docx](TF-HERNANDEZ-1.docx) |
+| 2 | 27/11, no se subió (la reemplaza la 3) | [TF-HERNANDEZ-2.docx](TF-HERNANDEZ-2.docx) ([PDF](TF-HERNANDEZ-2.pdf)) |
+| 3 | 01/12, falta subirla (plazo 01/12) | [TF-HERNANDEZ-3.docx](TF-HERNANDEZ-3.docx) ([PDF](TF-HERNANDEZ-3.pdf)) |
+
+- **Caso piloto:** Granja Don Mario (Ministro Rivadavia, Almirante Brown), granja educativa con ovejas, cabras y otras especies. Se habló con uno de los dueños, pero no hay confirmación formal y la entrevista no se hizo. Desde la versión 3, formalizar el acuerdo es el primer objetivo específico y el primer paso del relevamiento. La granja tiene que cumplir tres requisitos: *Haemonchus* confirmado como parásito principal, revisiones quincenales con extracciones de sangre y consentimiento por escrito. Si no se confirma, el piloto pasa a otra granja (una escuela agraria con majada o un productor de la zona); si la majada es chica, se suma una segunda.
+- **Versión 3, otros cambios:** el comité de ética para el uso de animales en la prueba en la granja, y el 82 % que le atribuye a StopVerme una nota de prensa de septiembre de 2026, sin aclarar la métrica ni la referencia, junto al 72 % de sensibilidad en campo.
+- **Antecedentes clave:** StopVerme (Embrapa y UFC: se usa en Brasil, pero no está en Google Play de Argentina), Siddique et al. 2025 (cabras, 97,8 % con fotos separadas al azar) y Freitas et al. 2023–2025 (ovejas, generaliza mal a granjas nuevas). No se encontró nada validado en Argentina. Hay datasets públicos de fotos, pero sin hematocrito ni origen declarado.
+- **Devolución de Martín a la versión 1** y cómo la toma la versión 2:
+  - *Estado del arte:* StopVerme y SheepEye ya existen, y que no estén en Argentina no justifica empezar de cero. → El objetivo pasa a ser adaptarlas y validarlas acá: fila "Esta propuesta" en la Tabla 2 con lo que resuelve, y sección 3.2 con qué se reutiliza de cada desarrollo y un plan alternativo si los autores no comparten modelos ni datos.
+  - *Protocolo de captura:* colores de la tarjeta que no dependan de la impresora, el material ni el desgaste, y descarte automático de fotos borrosas, sobreexpuestas o sin la conjuntiva. → Tarjetas impresas por lotes, medidas con espectrofotómetro y con los valores y un número de serie en un QR. Como no se puede asumir que la cuiden, la app verifica la tarjeta en cada foto (antigüedad, testigo de luz que se decolora con el sol, coherencia entre parches y daños visibles) y pide cambiarla; los umbrales salen de una prueba de envejecimiento. Además, control de calidad de cada foto (foco, exposición, reflejos, tarjeta y conjuntiva visibles).
+  - *Viabilidad:* estimar el ahorro de antiparasitarios, los costos y el tiempo de trabajo. → Sección 4: conviene cuando el precio de 1,6 a 2,3 dosis por animal y temporada supera el costo de unos 13 minutos de revisión.
+- **También se sumó** lo pendiente de la revisión: grado 3 según la categoría y la condición corporal, HPG, coprocultivo y test de reducción del conteo de huevos, temporada de riesgo (noviembre a abril, según el INTA), bienestar animal, cronograma de 12 meses y meta de sensibilidad ≥ 90 % contra hematocrito ≤ 19 %, con intervalos de confianza.
+- **Supuestos a confirmar:** 4 desparasitaciones por temporada (en la entrevista) y 1 minuto por animal y revisión (en la prueba piloto).
+- **Alternativas evaluadas:** guardia nocturna contra perros y zorros (la siguiente si la granja tuvo ataques) y vigilancia de gripe aviar en la laguna. Descartadas: cámara de tiempo al sol (los animales buscan la sombra solos y el pronóstico de ITH ya es gratis) y conteo por cámara (en una granja chica alcanza un registro; desde 2026 bovinos y ciervos llevan caravana electrónica).
+
+## Ejemplos de trabajos finales (edición 2024)
+
+Los pasó la cátedra (el formulario también los enlaza). Están en `tp-final/ejemplos/`, solo en local: son trabajos de exalumnos y el repo es público.
+
+| Carpeta | Trabajo | Propuesta | Presentación | Qué tiene |
+|---|---|---|---|---|
+| `malezas-deep-learning` | Control de malezas con IA | 3 págs | 9 slides | Lo mínimo: introducción, objetivo general, objetivos específicos y conclusión. |
+| `pso-distribucion-cultivos` | Distribución de cultivos con *particle swarm optimization* | 4 págs | 10 slides | Suma metodología y resultados esperados. De a dos. |
+| `iot-resina` | Sistema IoT para extraer resina | 4 págs | 16 slides | Suma requerimientos y especificaciones técnicas. |
+| `tomate-vision` | Enfermedades en hojas de tomate con una CNN | 5 págs | 16 slides | Dataset de Kaggle (3.500 imágenes), meta de precisión (> 98 %) y referencias. De a dos. |
+| `vacas-calidad-leche` | Comportamiento de las vacas para predecir la calidad de la leche | 5 págs | 13 págs (PDF) | Objetivos por etapa: cliente, entorno, diseño, validación y documentación. |
+| `laboratorios-rurales-inteligentes` | Laboratorios rurales inteligentes | 13 págs | 12 págs (PDF) | En LaTeX, con índice, citas y metodologías detalladas. |
+| `suelo-drones-hiperespectrales` | Estado del suelo con drones hiperespectrales | 14 págs (informe) | 14 slides | Más ensayo que propuesta: problemas del suelo por sistema y tipos de datos (sensores, satélites, drones). |
+
+✎ **Esqueleto común:** título e integrantes → introducción (el problema y su contexto) → objetivo general → objetivos específicos → metodología (pasos) → resultados esperados → conclusión → referencias (opcional). La mayoría ocupa de 3 a 5 páginas y plantea la solución, sin resolverla.
+
 ## Recomendaciones (clase 1)
 
 - Arrancar **antes de la mitad de la cursada** (clase 3–4) para aprovechar las rondas de feedback con Martín.
