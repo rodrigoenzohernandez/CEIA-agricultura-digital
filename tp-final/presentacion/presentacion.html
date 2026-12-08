@@ -1,0 +1,749 @@
+<!doctype html>
+<!--
+  Fuente de tp-final/PRESENTACIÓN-HERNANDEZ-1.pdf (16 slides de 1280 × 720).
+  Contenido: tp-final/TF-HERNANDEZ-3.docx. Figuras: word/media del .docx, en img/.
+  Para regenerar el PDF, desde esta carpeta:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer \
+    --print-to-pdf="../PRESENTACIÓN-HERNANDEZ-1.pdf" "file://$PWD/presentacion.html"
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Desparasitación selectiva de ovejas y cabras con visión por computadora</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root {
+    --bg: #fcfcfb; --ink: #0b0b0b; --text: #2b2b29; --text-2: #52514e; --muted: #898781;
+    --hair: #e1e0d9; --base: #c3c2b7; --tint: #f3f2ee;
+    --acc: #a51c30; --acc-tint: #f8ecee; --acc-soft: #e9b7bf;
+    --s1: #2a78d6; --s2: #eb6834;
+    --f1: #c8232c; --f2: #e2574a; --f3: #ef948a; --f4: #f6c4bd; --f5: #fbeeea;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--bg); }
+  body {
+    font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+    color: var(--text); font-size: 18px; line-height: 1.4;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    counter-reset: slide;
+  }
+  b, strong { font-weight: 600; color: var(--ink); }
+  sup.c { font-size: .6em; vertical-align: .62em; line-height: 0; margin-left: .04em; }
+  .slide {
+    position: relative; width: 1280px; height: 720px; overflow: hidden;
+    padding: 44px 60px 58px; background: var(--bg);
+    display: flex; flex-direction: column;
+    break-after: page; counter-increment: slide;
+  }
+  .slide::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 6px;
+    background: linear-gradient(90deg, var(--f1) 0 20%, var(--f2) 20% 40%, var(--f3) 40% 60%, var(--f4) 60% 80%, var(--f5) 80% 100%);
+  }
+  .kicker { font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--acc); margin-bottom: 8px; }
+  h1 { font-size: 34px; line-height: 1.15; font-weight: 700; color: var(--ink); letter-spacing: -.01em; text-wrap: balance; }
+  .content { flex: 1; min-height: 0; margin-top: 26px; }
+  .footer {
+    position: absolute; left: 60px; right: 60px; bottom: 20px;
+    display: flex; justify-content: space-between; font-size: 12px; color: var(--muted);
+  }
+  .footer .n::after { content: counter(slide); }
+  .src { font-size: 12px; line-height: 1.35; color: var(--muted); }
+  figure img { display: block; width: 100%; border-radius: 6px; }
+  figcaption { font-size: 12.5px; line-height: 1.35; color: var(--text-2); margin-top: 8px; }
+  .cols { display: grid; gap: 44px; height: 100%; }
+  .box { background: var(--tint); border-radius: 10px; padding: 18px 22px; }
+  .box-acc { background: var(--acc-tint); border-left: 4px solid var(--acc); border-radius: 0 10px 10px 0; padding: 14px 20px; }
+  .label { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--text-2); margin-bottom: 10px; }
+  ul.list { list-style: none; }
+  ul.list li { position: relative; padding-left: 20px; margin-bottom: 9px; }
+  ul.list li::before { content: ""; position: absolute; left: 2px; top: .5em; width: 7px; height: 7px; border-radius: 50%; background: var(--acc); }
+  .num { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--acc); color: #fff; font-size: 14px; font-weight: 700; }
+
+  /* 1 · Portada */
+  .cover { padding: 0; flex-direction: row; }
+  .cover-text { flex: 1; padding: 56px 56px 44px 64px; display: flex; flex-direction: column; }
+  .cover .logo { width: 230px; margin-bottom: auto; mix-blend-mode: multiply; }
+  .cover h1 { font-size: 46px; line-height: 1.1; margin-top: 6px; }
+  .cover-sub { font-size: 21px; line-height: 1.35; color: var(--text-2); margin-top: 18px; max-width: 640px; }
+  .cover-meta { margin-top: auto; font-size: 16px; color: var(--text-2); line-height: 1.55; border-top: 1px solid var(--hair); padding-top: 16px; }
+  .cover-meta .author { font-size: 20px; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+  .cover-photo { position: relative; width: 520px; height: 720px; flex: none; }
+  .cover-photo .crop { position: absolute; inset: 0; background-repeat: no-repeat; background-size: auto 720px; background-position: left top; }
+  .cover-photo::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 90px; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.55)); }
+  .cover-photo figcaption { z-index: 1; position: absolute; left: 16px; right: 16px; bottom: 14px; margin: 0; color: #fff; font-size: 12px; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
+
+  /* 2 · Problema */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0 10px; }
+  .stat { background: var(--tint); border-radius: 10px; padding: 16px 16px 14px; }
+  .stat b { display: block; font-size: 38px; line-height: 1; font-weight: 700; color: var(--acc); letter-spacing: -.02em; margin-bottom: 8px; white-space: nowrap; }
+  .stat span { display: block; font-size: 15px; line-height: 1.3; color: var(--text-2); }
+  .herd-row { display: grid; grid-template-columns: 128px 1fr; align-items: center; gap: 10px; margin-top: 14px; }
+  .herd-row .who b { display: block; font-size: 16px; }
+  .herd-row .who span { font-size: 13.5px; color: var(--text-2); line-height: 1.25; display: block; }
+  .herd { display: flex; gap: 2px; }
+  .herd svg { width: 38px; height: 28px; }
+  .herd-note { grid-column: 2; font-size: 14px; color: var(--text-2); line-height: 1.3; margin-top: -4px; }
+  .legend { display: flex; gap: 20px; align-items: center; font-size: 13px; color: var(--text-2); margin-top: 14px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend svg { width: 26px; height: 19px; }
+
+  /* 3 · FAMACHA */
+  table { border-collapse: collapse; width: 100%; }
+  .scale th { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: left; padding: 0 8px 8px; border-bottom: 1px solid var(--base); }
+  .scale td { padding: 12px 8px; border-bottom: 1px solid var(--hair); font-size: 17px; vertical-align: middle; }
+  .scale td:first-child { white-space: nowrap; font-weight: 700; color: var(--ink); font-size: 18px; }
+  .sw { display: inline-block; width: 38px; height: 26px; border-radius: 5px; vertical-align: middle; margin-right: 10px; box-shadow: inset 0 0 0 1px rgba(11,11,11,.12); }
+  .chip { display: inline-block; font-size: 13.5px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+  .chip.yes { background: var(--acc); color: #fff; }
+  .chip.maybe { border: 1.5px solid var(--acc); color: var(--acc); padding: 2px 9px; }
+  .chip.no { border: 1.5px solid var(--base); color: var(--text-2); padding: 2px 9px; }
+
+  /* 4 · Límites (gráfico) */
+  .chart-title { font-size: 16px; font-weight: 600; color: var(--ink); }
+  .chart-sub { font-size: 13px; color: var(--text-2); margin-top: 2px; }
+  .bars { position: relative; margin-top: 18px; }
+  .bars .grid { position: absolute; top: 0; bottom: 24px; left: 140px; right: 64px; }
+  .bars .axis { position: relative; margin: 0 64px 0 140px; height: 24px; }
+  .bars .axis em { position: absolute; top: 5px; transform: translateX(-50%); font-style: normal; font-size: 12px; color: var(--muted); }
+  .bars .grid i { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--hair); }
+  .bars .grid i:first-child { background: var(--base); }
+  .bgroup { position: relative; margin-bottom: 22px; }
+  .bgroup .gname { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 6px; padding-left: 140px; }
+  .brow { display: grid; grid-template-columns: 140px 1fr 64px; align-items: center; height: 38px; margin-bottom: 2px; }
+  .brow .bl { font-size: 15px; color: var(--text-2); }
+  .brow .track { position: relative; height: 36px; }
+  .brow .bar { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 0 4px 4px 0; }
+  .brow .bv { position: absolute; top: 50%; transform: translateY(-50%); margin-left: 8px; font-size: 16px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+  .brow.sens .bar { background: var(--s1); }
+  .brow.spec .bar { background: var(--s2); }
+  .key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }
+
+  /* 5 · Antecedentes */
+  .tbl th { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: left; padding: 0 12px 8px; border-bottom: 1px solid var(--base); }
+  .tbl td { font-size: 15.5px; line-height: 1.32; padding: 9px 12px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+  .tbl td:first-child b { display: block; }
+  .tbl td:first-child { color: var(--text-2); font-size: 13.5px; }
+  .tbl td:first-child b { font-size: 16px; }
+  .tbl tr.ours td { background: var(--acc-tint); border-bottom: none; }
+  .tbl tr.ours td:first-child { border-left: 4px solid var(--acc); }
+
+  /* 8 · Verificación */
+  .checks { list-style: none; }
+  .checks li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; margin-bottom: 12px; font-size: 15.5px; line-height: 1.33; }
+  .checks li b { display: block; font-size: 16px; }
+  .tick { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--acc); position: relative; }
+  .tick::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid var(--acc); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+
+  /* 9 · Modelo */
+  .flow-notes { display: grid; grid-template-columns: repeat(6, 156px); column-gap: 44px; padding-left: 3px; margin-top: 12px; }
+  .flow-notes div { font-size: 14.5px; line-height: 1.35; color: var(--text); border-top: 3px solid; padding-top: 8px; }
+  .chips4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: auto; }
+  .chips4 div { background: var(--tint); border-radius: 10px; padding: 10px 14px; font-size: 13.5px; line-height: 1.33; }
+  .chips4 b { display: block; font-size: 14px; margin-bottom: 2px; }
+
+  /* 10 · Decisión */
+  .mda { display: grid; grid-template-columns: 270px 36px 1fr 36px 320px; align-items: stretch; }
+  .mda .arrow { display: flex; align-items: center; justify-content: center; color: var(--base); font-size: 26px; }
+  .stage { border-radius: 12px; padding: 18px 20px; background: var(--tint); }
+  .stage h3 { font-size: 26px; font-weight: 700; color: var(--acc); margin-bottom: 10px; letter-spacing: -.01em; }
+  .stage p, .stage li { font-size: 17px; line-height: 1.4; }
+  .stage .chip { font-size: 15px; }
+  .rule { display: grid; grid-template-columns: 84px 1fr; gap: 12px; align-items: start; padding: 14px 0; border-bottom: 1px solid var(--hair); }
+  .rule:last-of-type { border-bottom: none; }
+  .rule .g { font-size: 20px; font-weight: 700; color: var(--ink); white-space: nowrap; padding-top: 2px; }
+  .rule .what { font-size: 16.5px; line-height: 1.4; }
+  .rule .what .chip { margin-bottom: 4px; }
+
+  /* 11 · Evaluación */
+  .hero { font-size: 64px; line-height: 1; font-weight: 700; color: var(--acc); letter-spacing: -.03em; }
+  .ci { position: relative; margin-top: 10px; }
+  .ci-row { display: grid; grid-template-columns: 92px 1fr; align-items: center; height: 40px; }
+  .ci-row .who { font-size: 14px; color: var(--text-2); line-height: 1.2; }
+  .ci-row .who b { font-size: 15px; display: block; }
+  .ci-track { position: relative; height: 40px; }
+  .ci-int { position: absolute; top: 15px; height: 10px; border-radius: 5px; background: var(--acc-soft); }
+  .ci-pt { position: absolute; top: 12px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 0 2px var(--bg); }
+  .ci-lab { position: absolute; top: -2px; font-size: 12px; color: var(--text-2); transform: translateX(-50%); white-space: nowrap; }
+  .ci-axis { position: relative; margin-left: 92px; height: 18px; border-top: 1px solid var(--base); }
+  .ci-axis em { position: absolute; top: 3px; transform: translateX(-50%); font-style: normal; font-size: 12px; color: var(--muted); }
+  .ci-goal { position: absolute; top: 0; bottom: 18px; width: 0; border-left: 2px dashed var(--ink); }
+  .ci-goal span { position: absolute; top: -18px; left: 4px; font-size: 12px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+
+  /* 12 · Viabilidad */
+  .eq { display: flex; align-items: flex-start; gap: 14px; margin-top: 4px; }
+  .eq .term { text-align: center; }
+  .eq .v { display: block; font-size: 32px; line-height: 1.1; font-weight: 700; color: var(--ink); letter-spacing: -.02em; white-space: nowrap; }
+  .eq .res .v { color: var(--acc); }
+  .eq small { display: block; font-size: 13px; line-height: 1.25; color: var(--text-2); margin: 4px auto 0; max-width: 170px; }
+  .eq .op { font-size: 26px; line-height: 1.35; color: var(--muted); }
+  .calc { display: grid; grid-template-columns: auto auto auto auto 1fr; align-items: baseline; column-gap: 10px; }
+  .calc .big { font-size: 30px; font-weight: 700; color: var(--ink); letter-spacing: -.02em; white-space: nowrap; }
+  .calc .op { font-size: 24px; color: var(--muted); }
+  .calc .res { font-size: 30px; font-weight: 700; color: var(--acc); white-space: nowrap; }
+  .calc small { display: block; font-size: 13px; color: var(--text-2); line-height: 1.25; margin-top: 2px; letter-spacing: 0; font-weight: 400; }
+  .t5 th { font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); text-align: right; padding: 0 10px 8px; border-bottom: 1px solid var(--base); line-height: 1.25; vertical-align: bottom; }
+  .t5 th:first-child, .t5 td:first-child { text-align: left; }
+  .t5 td { font-size: 20px; padding: 10px; border-bottom: 1px solid var(--hair); text-align: right; font-variant-numeric: tabular-nums; }
+  .t5 td:first-child { font-weight: 600; color: var(--ink); }
+
+  /* 13 · Cronograma */
+  .gantt { position: relative; display: grid; grid-template-columns: 440px repeat(12, 1fr); }
+  .gantt .m { font-size: 13px; color: var(--text-2); text-align: center; padding-bottom: 8px; border-bottom: 1px solid var(--base); position: relative; z-index: 1; }
+  .gantt .m small { display: block; font-size: 11px; color: var(--muted); }
+  .gantt .task { font-size: 16.5px; line-height: 1.3; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--hair); grid-column: 1; display: flex; align-items: center; min-height: 76px; position: relative; z-index: 1; }
+  .gantt .lane { grid-column: 2 / -1; position: relative; border-bottom: 1px solid var(--hair); z-index: 1; }
+  .gantt .gbar { position: absolute; top: 50%; height: 22px; margin-top: -11px; border-radius: 4px; background: var(--acc); }
+  .season { position: absolute; top: 0; bottom: 0; background: var(--acc-tint); z-index: 0; }
+  .season span { position: absolute; bottom: -24px; left: 0; right: 0; text-align: center; font-size: 12.5px; font-weight: 600; color: var(--acc); }
+
+  /* 16 · Referencias */
+  .refs { columns: 2; column-gap: 40px; font-size: 12.4px; line-height: 1.32; color: var(--text); }
+  .refs p { break-inside: avoid; margin-bottom: 6px; padding-left: 14px; text-indent: -14px; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="wool">
+      <circle cx="11" cy="17" r="7"/><circle cx="16" cy="10" r="6.5"/><circle cx="24" cy="8.5" r="7"/>
+      <circle cx="32" cy="10" r="6.5"/><circle cx="36" cy="17" r="6.5"/><circle cx="31" cy="23" r="6.5"/>
+      <circle cx="23" cy="24.5" r="7"/><circle cx="14" cy="23" r="6.5"/><ellipse cx="24" cy="16.5" rx="12" ry="8"/>
+    </g>
+    <g id="sheep-t">
+      <rect x="15" y="25" width="3.2" height="8.5" rx="1.6" fill="#3a3a37"/><rect x="28" y="25" width="3.2" height="8.5" rx="1.6" fill="#3a3a37"/>
+      <use href="#wool" fill="#a51c30"/>
+      <ellipse cx="42" cy="15.5" rx="5" ry="4.2" fill="#3a3a37"/><ellipse cx="39.5" cy="11.2" rx="2.8" ry="1.4" transform="rotate(-30 39.5 11.2)" fill="#3a3a37"/>
+    </g>
+    <g id="sheep-u">
+      <rect x="15" y="25" width="3.2" height="8.5" rx="1.6" fill="#a9a79f"/><rect x="28" y="25" width="3.2" height="8.5" rx="1.6" fill="#a9a79f"/>
+      <use href="#wool" fill="#a9a79f" stroke="#a9a79f" stroke-width="4"/>
+      <use href="#wool" fill="#fcfcfb"/>
+      <ellipse cx="42" cy="15.5" rx="5" ry="4.2" fill="#a9a79f"/><ellipse cx="39.5" cy="11.2" rx="2.8" ry="1.4" transform="rotate(-30 39.5 11.2)" fill="#a9a79f"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- 1 · Portada -->
+<section class="slide cover">
+  <div class="cover-text">
+    <img class="logo" src="img/logo-fiuba.png" alt="UBA, Facultad de Ingeniería">
+    <div class="kicker">Trabajo final integrador · Agricultura Digital</div>
+    <h1>Desparasitación selectiva de ovejas y cabras con visión por computadora</h1>
+    <p class="cover-sub">Adaptar y validar en la Argentina las apps que estiman el grado FAMACHA<sup class="c">©</sup> con fotos de celular, y completarlas donde no alcanzan</p>
+    <div class="cover-meta">
+      <div class="author">Ing. Rodrigo Hernández</div>
+      <div>Especialización en Inteligencia Artificial (CEIA) · FIUBA</div>
+      <div>Mentor: Martín Horn · 8 de diciembre de 2026</div>
+    </div>
+  </div>
+  <figure class="cover-photo">
+    <div class="crop" style="background-image:url(img/figura-2-granja.jpg)"></div>
+    <figcaption>Cabra con caravana en la Granja Don Mario. Foto del autor, 16/12/2025.</figcaption>
+  </figure>
+</section>
+
+<!-- 2 · El problema -->
+<section class="slide">
+  <div class="kicker">El problema</div>
+  <h1><i>Haemonchus</i> causa anemia, y las drogas que lo controlan pierden eficacia</h1>
+  <div class="content">
+    <div class="cols" style="grid-template-columns: 1fr 520px;">
+      <div style="display:flex; flex-direction:column">
+        <p>Los nematodes gastrointestinales son el principal problema sanitario de ovejas y cabras. En el centro y el norte del país predomina <i>Haemonchus contortus</i>: se alimenta de sangre en el abomaso y causa anemia, pérdida de peso y, en los casos graves, la muerte. En la Patagonia es poco frecuente.</p>
+        <p style="margin-top:12px">Durante décadas se desparasitó a toda la majada según un calendario fijo, y eso <b>seleccionó parásitos resistentes</b>. Eficacia de las drogas en la Argentina:</p>
+        <div class="stats">
+          <div class="stat"><b>&gt;&nbsp;99&nbsp;%</b><span>derquantel + abamectina en ovejas adultas y cabras</span></div>
+          <div class="stat"><b>79–86&nbsp;%</b><span>la misma combinación en corderos de una majada resistente</span></div>
+          <div class="stat"><b>&lt;&nbsp;30&nbsp;%</b><span>moxidectina en esa misma majada</span></div>
+        </div>
+        <p class="src" style="margin-top:auto">Cerutti et al. (2018); Rossanigo y Page (2017); Romero y Boero (2001). En cabras del centro-oeste, la ivermectina y los benzimidazoles, las drogas más usadas, mostraron muy baja eficacia (Anziani et al., 2010, citado en Rossanigo y Page, 2017).</p>
+      </div>
+      <div class="box">
+        <div class="label">La alternativa: tratamiento selectivo</div>
+        <div class="herd-row">
+          <div class="who"><b>Por calendario</b><span>se trata a toda la majada</span></div>
+          <div class="herd">
+            <svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg>
+          </div>
+          <div class="herd-note">Sobreviven los pocos parásitos que resisten, se reproducen y transmiten esa capacidad.</div>
+        </div>
+        <div class="herd-row">
+          <div class="who"><b>Selectivo</b><span>solo a los que lo necesitan</span></div>
+          <div class="herd">
+            <svg viewBox="0 0 48 34"><use href="#sheep-u"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-u"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-u"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-u"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-u"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-u"/></svg><svg viewBox="0 0 48 34"><use href="#sheep-u"/></svg>
+          </div>
+          <div class="herd-note">Los parásitos de los no tratados y las larvas del pasto forman un <b>refugio</b> de parásitos sensibles que diluye la resistencia.</div>
+        </div>
+        <div class="legend">
+          <span><svg viewBox="0 0 48 34"><use href="#sheep-t"/></svg>desparasitado</span>
+          <span><svg viewBox="0 0 48 34"><use href="#sheep-u"/></svg>sin tratar</span>
+        </div>
+        <p style="margin-top:16px; font-size:16px">Se usan menos drogas, la resistencia avanza más despacio y las drogas sirven por más tiempo. Además, los ovinos en los grados FAMACHA<sup class="c">©</sup> 3 a 5 eliminaban cinco veces más huevos que el resto (2.921 contra 584 HPG): tratarlos a ellos reduce la contaminación del pasto.</p>
+        <p class="src" style="margin-top:8px">Van Wyk y Bath (2002); Zajac et al. (2016); Morales et al. (2010).</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 3 · FAMACHA -->
+<section class="slide">
+  <div class="kicker">El método actual</div>
+  <h1>FAMACHA<sup class="c">©</sup>: el color de la conjuntiva estima la anemia de cada animal</h1>
+  <div class="content">
+    <div class="cols" style="grid-template-columns: 560px 1fr; gap: 40px;">
+      <div>
+        <figure>
+          <img src="img/figura-1-conjuntiva.jpg" alt="Seis fotos de la conjuntiva de cabras junto a la tarjeta FAMACHA">
+          <figcaption>Conjuntiva del párpado inferior de cabras junto a la tarjeta FAMACHA<sup class="c">©</sup>, fotos de celular. Fuente: Siddique et al. (2025), figura 1, licencia CC BY 4.0.</figcaption>
+        </figure>
+        <p style="margin-top:16px; font-size:15.5px">Se compara el color de la conjuntiva con una tarjeta de cinco colores. Validado en 847 ovejas y 537 cabras de 39 granjas de EE. UU. (Kaplan et al., 2004) y en 575 cabras lecheras del noroeste argentino (Suárez et al., 2014).</p>
+      </div>
+      <div>
+        <table class="scale">
+          <thead><tr><th>Grado</th><th>Color</th><th>Hematocrito</th><th>Decisión habitual</th></tr></thead>
+          <tbody>
+            <tr><td><span class="sw" style="background:var(--f1)"></span>1</td><td>Rojo intenso</td><td>≥&nbsp;28&nbsp;%</td><td><span class="chip no">No tratar*</span></td></tr>
+            <tr><td><span class="sw" style="background:var(--f2)"></span>2</td><td>Rojo rosado</td><td>23–27&nbsp;%</td><td><span class="chip no">No tratar*</span></td></tr>
+            <tr><td><span class="sw" style="background:var(--f3)"></span>3</td><td>Rosado</td><td>18–22&nbsp;%</td><td><span class="chip maybe">Según el animal**</span></td></tr>
+            <tr><td><span class="sw" style="background:var(--f4)"></span>4</td><td>Rosado pálido</td><td>13–17&nbsp;%</td><td><span class="chip yes">Tratar</span></td></tr>
+            <tr><td><span class="sw" style="background:var(--f5)"></span>5</td><td>Blanco</td><td>≤&nbsp;12&nbsp;%</td><td><span class="chip yes">Tratar</span></td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:13.5px; color:var(--text-2); margin-top:10px; line-height:1.35">* Salvo diarrea o mala condición corporal. ** Cría, hembra preñada o en lactancia, mala condición corporal o más del 10&nbsp;% de la majada en los grados 4 y 5.</p>
+        <div class="box-acc" style="margin-top:16px; font-size:15.5px">Solo sirve donde <i>Haemonchus</i> es el parásito principal: mide anemia, no detecta a los parásitos que causan diarrea o adelgazamiento.</div>
+        <p class="src" style="margin-top:10px">Colores ilustrativos. Nombres de los colores: Soares Filho (2017); hematocrito: Van Wyk y Bath (2002); decisión: Zajac et al. (2016).</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 4 · Límites de la lectura manual -->
+<section class="slide">
+  <div class="kicker">El método actual</div>
+  <h1>A ojo, FAMACHA<sup class="c">©</sup> es subjetiva y obliga a elegir: tratar de más o dejar anémicos sin tratar</h1>
+  <div class="content">
+    <div class="cols" style="grid-template-columns: 1fr 400px; gap: 56px;">
+      <div>
+        <div class="chart-title">Dos criterios de tratamiento sobre las mismas cabras</div>
+        <div class="chart-sub">Cabras lecheras del noroeste argentino; anemia = hematocrito de 19&nbsp;% o menos (Suárez et al., 2014)</div>
+        <div style="margin-top:12px; font-size:13px; color:var(--text-2)"><span class="key" style="background:var(--s1)"></span>Sensibilidad &nbsp;&nbsp; <span class="key" style="background:var(--s2)"></span>Especificidad</div>
+        <div class="bars">
+          <div class="grid">
+            <i style="left:0"></i><i style="left:25%"></i><i style="left:50%"></i><i style="left:75%"></i><i style="left:100%"></i>
+          </div>
+          <div class="bgroup">
+            <div class="gname">Tratar los grados 3 a 5</div>
+            <div class="brow sens"><span class="bl">Sensibilidad</span><span class="track"><span class="bar" style="width:100%"></span><span class="bv" style="left:100%">100&nbsp;%</span></span></div>
+            <div class="brow spec"><span class="bl">Especificidad</span><span class="track"><span class="bar" style="width:13.2%"></span><span class="bv" style="left:13.2%">13,2&nbsp;%</span></span></div>
+          </div>
+          <div class="bgroup">
+            <div class="gname">Tratar solo los grados 4 y 5</div>
+            <div class="brow sens"><span class="bl">Sensibilidad</span><span class="track"><span class="bar" style="width:77.3%"></span><span class="bv" style="left:77.3%">77,3&nbsp;%</span></span></div>
+            <div class="brow spec"><span class="bl">Especificidad</span><span class="track"><span class="bar" style="width:79.6%"></span><span class="bv" style="left:79.6%">79,6&nbsp;%</span></span></div>
+          </div>
+          <div class="axis"><em style="left:0">0&nbsp;%</em><em style="left:25%">25&nbsp;%</em><em style="left:50%">50&nbsp;%</em><em style="left:75%">75&nbsp;%</em><em style="left:100%">100&nbsp;%</em></div>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px; font-size:16px">
+        <p><b>Sensibilidad:</b> de los animales anémicos, qué porcentaje detecta. Si es baja, quedan anémicos sin tratar.</p>
+        <p><b>Especificidad:</b> de los sanos, qué porcentaje reconoce como sanos. Si es baja, se trata a animales que no lo necesitan.</p>
+        <p>Tratar desde el grado 3 no dejó pasar ningún anémico, pero trató a casi todos los sanos. Tratar desde el 4 cuidó a los sanos, pero dejó sin tratar a casi uno de cada cuatro anémicos.</p>
+        <p>Además, la lectura es subjetiva: depende de quien evalúa y está expuesta a sesgos (Siddique et al., 2025).</p>
+        <div class="box-acc"><b>Una medición objetiva del color podría mejorar ese equilibrio.</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 5 · Lo que ya existe -->
+<section class="slide">
+  <div class="kicker">Estado del arte</div>
+  <h1>Ya hay apps que estiman FAMACHA<sup class="c">©</sup> con el celular, pero ninguna validada en la Argentina</h1>
+  <div class="content" style="margin-top:22px">
+    <table class="tbl">
+      <colgroup><col style="width:18%"><col style="width:26%"><col style="width:30%"><col style="width:26%"></colgroup>
+      <thead><tr><th>Trabajo</th><th>Especie y datos</th><th>Resultado</th><th>Límite</th></tr></thead>
+      <tbody>
+        <tr><td><b>Freitas et al. (2023)</b>Brasil</td><td>Ovejas: 1.156 fotos de 422 animales de tres granjas</td><td>Probado en una granja no vista, detectó entre el 5,5 y el 44,4&nbsp;% de los grados 4 y ningún grado 5</td><td>Generaliza mal a granjas nuevas</td></tr>
+        <tr><td><b>SheepEye</b>Freitas et al. (2024, 2025), Brasil</td><td>Ovejas de tres granjas</td><td>Recorta la conjuntiva con U-Net (IoU de 0,68 en prueba) y clasifica con VGG19</td><td>Solo distingue anémica de no anémica; prototipo web, necesita internet</td></tr>
+        <tr><td><b>Siddique et al. (2025)</b>EE. UU.</td><td>Cabras: 4.700 fotos de 75 animales, una granja y un celular</td><td>Red convolucional con 97,8&nbsp;% de exactitud y prototipo de app para Android</td><td>Fotos separadas al azar: el resultado es optimista</td></tr>
+        <tr><td><b>StopVerme</b>Embrapa y UFC, Brasil</td><td>Ovejas: 201 animales comparados con el hematocrito; la app se probó en 65 establecimientos</td><td>En campo: sensibilidad 72&nbsp;%, especificidad 42&nbsp;% y exactitud 68&nbsp;%; falla sobre todo en los grados 4 y 5</td><td>Solo indica tratar o no tratar; no está disponible en la Argentina</td></tr>
+        <tr class="ours"><td><b>Esta propuesta</b>Argentina</td><td>Ovejas y cabras de una granja piloto (se propone la Granja Don Mario), con hematocrito, más los datos que compartan los trabajos anteriores</td><td>Esperado: grado FAMACHA<sup class="c">©</sup> (1 a 5) y decisión de tratar, validados contra el hematocrito, por granja y por celular</td><td><b>Resuelve:</b> validación local, cabras, grados 4 y 5, distintos celulares y uso sin internet</td></tr>
+      </tbody>
+    </table>
+    <p class="src" style="margin-top:12px">StopVerme: Bichos de Campo (2026); Pinheiro et al. (2026). Una nota de prensa de septiembre de 2026 informa que la app diagnosticó la verminosis en el 82&nbsp;% de las muestras, sin aclarar la métrica ni la referencia (Rodrigues, 2026). No está en la tienda de Google Play de la Argentina (consulta del 24/11/2026).</p>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 6 · Objetivo -->
+<section class="slide">
+  <div class="kicker">Objetivo</div>
+  <h1>No empezar de cero: adaptar y validar lo que ya existe, y completarlo donde no alcanza</h1>
+  <div class="content" style="display:flex; flex-direction:column; gap:20px; margin-top:22px">
+    <div class="box-acc" style="font-size:17px; line-height:1.4"><b>Objetivo general:</b> adaptar y validar en condiciones productivas argentinas las herramientas existentes que estiman el grado FAMACHA<sup class="c">©</sup> con fotos de celular, y completarlas donde no alcanzan, para recomendar a qué ovejas y cabras desparasitar en las zonas del país donde predomina <i>Haemonchus</i>, con un caso piloto en una granja.</div>
+    <div class="cols" style="grid-template-columns: 1fr 380px; gap: 36px; height:auto">
+      <div>
+        <div class="label">Qué se reutiliza de cada desarrollo (mediante acuerdos con sus autores)</div>
+        <ul class="list" style="font-size:15.5px; line-height:1.36">
+          <li><b>StopVerme:</b> el protocolo de captura y, si se acuerda con Embrapa, la app y su modelo, para validarla sin cambios y adaptarla en lugar de reemplazarla.</li>
+          <li><b>SheepEye:</b> la arquitectura (U-Net + VGG19) y los pesos: punto de partida del recorte y línea de base.</li>
+          <li><b>Siddique et al.:</b> 4.700 fotos de cabras con grado corregido por hematocrito y la app con TensorFlow Lite: preentrenar para cabras.</li>
+          <li><b>Freitas et al. (2023):</b> la evaluación que deja una granja afuera.</li>
+          <li><b>Roboflow Universe:</b> fotos con grados F1 a F5 y la conjuntiva marcada (CC BY 4.0), para preentrenar el recorte; no tienen hematocrito.</li>
+        </ul>
+        <p style="font-size:15px; line-height:1.36; margin-top:12px; padding-top:12px; border-top:1px solid var(--hair)"><b>Plan alternativo:</b> si los autores no comparten sus modelos ni sus datos, se entrena con los conjuntos públicos y las fotos locales, con las mismas arquitecturas publicadas.</p>
+      </div>
+      <div class="box">
+        <div class="label">Qué agrega esta propuesta</div>
+        <ul class="list" style="font-size:15.5px; line-height:1.36">
+          <li>Validación con hematocrito en condiciones argentinas</li>
+          <li>Cabras, además de ovejas</li>
+          <li>Los cinco grados, no solo tratar o no tratar</li>
+          <li>Tarjeta de color calibrada que la app verifica</li>
+          <li>Control de calidad de cada foto</li>
+          <li>Uso en el celular sin internet</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 7 · Protocolo de captura -->
+<section class="slide">
+  <div class="kicker">Metodología · Protocolo de captura</div>
+  <h1>Una tarjeta de color calibrada junto al ojo corrige las diferencias de luz y de celular</h1>
+  <div class="content">
+    <div class="cols" style="grid-template-columns: 600px 1fr; gap: 44px;">
+      <div>
+        <figure>
+          <img src="img/figura-3-tarjeta.jpg" alt="Maqueta de la tarjeta de referencia de color">
+          <figcaption>Maqueta de la tarjeta de referencia propuesta, de unos 8,5 × 5,4&nbsp;cm. Diseño propio (Figura 3 de la propuesta).</figcaption>
+        </figure>
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 6px 20px; margin-top:14px; font-size:14px; line-height:1.3">
+          <div><b>N1–N6, neutros:</b> balance de blancos</div>
+          <div><b>R1–R5:</b> el rango de color de la conjuntiva</div>
+          <div><b>T, testigo de luz:</b> se decolora con el sol antes que el resto</div>
+          <div><b>Regla:</b> controla la distancia</div>
+          <div style="grid-column: 1 / -1"><b>QR:</b> lote, número de serie y valores medidos de cada parche</div>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:18px; justify-content:space-between">
+        <div>
+          <div class="label">Cómo se toma la foto</div>
+          <ul class="list" style="font-size:16.5px; line-height:1.38">
+            <li>Tres personas, o dos con un soporte: una sujeta al animal y sostiene la tarjeta junto al ojo, otra expone la conjuntiva y la tercera saca la foto a distancia fija, enseguida, porque la mucosa se enrojece.</li>
+            <li>Luz natural de día, sin sombra sobre el ojo y sin flash. Cuando el celular lo permite, la app fija la exposición y el balance de blancos y desactiva el HDR.</li>
+            <li>Los dos ojos, de tres a cinco fotos por ojo, con la caravana del animal.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <div class="label">Que la tarjeta no dependa de la impresora</div>
+          <p style="font-size:16px; line-height:1.38">Se imprimen por lotes en una imprenta, sobre plástico mate (el brillo produce reflejos). Cada lote se mide con un espectrofotómetro: esos valores, no los del diseño, son la referencia, y van en el QR. No reemplaza a la tarjeta FAMACHA<sup class="c">©</sup>: solo calibra el color.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 8 · Verificación -->
+<section class="slide">
+  <div class="kicker">Metodología · Protocolo de captura</div>
+  <h1>Nada asegura que la tarjeta se cuide en el campo: la app la verifica en cada foto</h1>
+  <div class="content" style="display:flex; flex-direction:column; gap:16px">
+    <div class="cols" style="grid-template-columns: 1fr 1fr; gap: 40px; height:auto">
+      <div>
+        <div class="label">La tarjeta: cuatro comprobaciones</div>
+        <ul class="checks">
+          <li><span class="tick"></span><span><b>Antigüedad</b>El QR identifica cada tarjeta: la app registra cuándo la vio por primera vez y pide cambiarla a los 12 meses de uso.</span></li>
+          <li><span class="tick"></span><span><b>Testigo de luz</b>Si la tarjeta quedó al sol, el parche T pierde color antes que los de referencia, como los indicadores de luz de los museos.</span></li>
+          <li><span class="tick"></span><span><b>Coherencia entre parches</b>La luz y el celular afectan a todos los parches, y la corrección lo absorbe; el sol y la suciedad, no. Si un parche queda lejos del valor de su lote, la tarjeta no sirve.</span></li>
+          <li><span class="tick"></span><span><b>Daños visibles</b>Manchas, raspones o gotas dentro de un parche, y que la tarjeta esté plana (forma de la grilla).</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="label">La foto: control de calidad</div>
+        <ul class="checks">
+          <li><span class="tick"></span><span><b>Nítida</b>Varianza del laplaciano.</span></li>
+          <li><span class="tick"></span><span><b>Bien expuesta</b>Porcentaje de píxeles saturados.</span></li>
+          <li><span class="tick"></span><span><b>Sin reflejos fuertes</b>Sobre la mucosa húmeda.</span></li>
+          <li><span class="tick"></span><span><b>Tarjeta y conjuntiva a la vista</b>Todos los parches visibles, y el recorte encuentra la conjuntiva con suficiente área y confianza.</span></li>
+        </ul>
+        <p style="font-size:14px; color:var(--text-2); line-height:1.35; margin-top:4px">Un amarilleo parejo de toda la tarjeta no lo detecta ninguna comprobación sola: lo cubren el testigo, la antigüedad y el veterinario, que la fotografía junto a una del mismo lote guardada a oscuras.</p>
+      </div>
+    </div>
+    <div class="box-acc" style="margin-top:auto; font-size:15.5px; line-height:1.38">Si algo falla, la app <b>rechaza la foto y dice por qué</b>: repetirla, limpiar la tarjeta o cambiarla. Los umbrales salen de una prueba de envejecimiento de tarjetas durante la temporada, y la proporción de fotos rechazadas se registra como una métrica más.</div>
+    <p class="src" style="margin-top:-6px">Antecedente: un sistema autorizado por la FDA para leer tiras de orina con el celular ya bloquea la foto si su tarjeta de color está sucia, con sombras o fuera de foco (FDA, 2023). Indicadores de luz: Bacci et al. (2003).</p>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 9 · Modelo -->
+<section class="slide">
+  <div class="kicker">Metodología · Modelo</div>
+  <h1>De la foto al grado, partiendo de los modelos que ya existen</h1>
+  <div class="content" style="display:flex; flex-direction:column">
+    <figure>
+      <img src="img/figura-4-flujo.jpg" alt="Flujo: foto, calidad, recorte, color, grado y decisión" style="border-radius:0; mix-blend-mode:multiply">
+    </figure>
+    <div class="flow-notes">
+      <div style="border-color:#c8763a">Luz natural y tarjeta; de tres a cinco fotos por ojo.</div>
+      <div style="border-color:#7e5bb5">Descarta las fotos que no sirven antes de procesarlas.</div>
+      <div style="border-color:#4a78b5">U-Net de SheepEye (IoU de 0,68) o polígonos públicos, ajustada con fotos locales.</div>
+      <div style="border-color:#4e9a4a">Transformación de color por mínimos cuadrados con los valores medidos; el error que queda verifica la tarjeta.</div>
+      <div style="border-color:#b3962b">Primero, los modelos existentes sin cambios (validación externa); después, transferencia de aprendizaje, o MobileNet o EfficientNet.</div>
+      <div style="border-color:#b5566a">Tratar o no, registro por animal y aviso de la próxima revisión.</div>
+    </div>
+    <p class="src" style="margin-top:10px">Figura 4 de la propuesta (elaboración propia): flujo de la herramienta, de la foto a la decisión.</p>
+    <div class="chips4">
+      <div><b>Datos y etiquetas</b>Los externos solo preentrenan; la evaluación es siempre contra el hematocrito local (anemia: ≤&nbsp;19&nbsp;%).</div>
+      <div><b>Grados ordenados</b>Confundir un 4 con un 5 es menos grave que confundirlo con un 1.</div>
+      <div><b>Línea de base</b>Rasgos de color simples con un clasificador clásico, para medir cuánto aporta la red.</div>
+      <div><b>Despliegue</b>TensorFlow Lite (LiteRT): el modelo corre en el celular, sin internet.</div>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 10 · Decisión -->
+<section class="slide">
+  <div class="kicker">Medir → decidir → actuar</div>
+  <h1>La foto termina en una decisión: desparasitar o no a ese animal</h1>
+  <div class="content">
+    <div class="mda">
+      <div class="stage">
+        <h3>Medir</h3>
+        <p>Fotos de los dos ojos, con el número de caravana.</p>
+        <p style="margin-top:10px">Cada ojo se resume con la mediana de sus fotos, y decide <b>el peor de los dos ojos</b>.</p>
+        <p style="margin-top:10px">Cada sesión calcula qué porcentaje de la majada está en los grados 4 y 5.</p>
+      </div>
+      <div class="arrow">→</div>
+      <div class="stage" style="background:none; border:1.5px solid var(--hair)">
+        <h3>Decidir</h3>
+        <div class="rule"><span class="g">4 o 5</span><span class="what"><span class="chip yes">Tratar</span></span></div>
+        <div class="rule"><span class="g">3</span><span class="what"><span class="chip maybe">Tratar si…</span><br>es una cría, una hembra preñada o en lactancia, tiene mala condición corporal o más del 10&nbsp;% de la majada está en 4 y 5. La app pide la categoría y la condición corporal.</span></div>
+        <div class="rule"><span class="g">1 o 2</span><span class="what"><span class="chip no">No tratar</span><br>salvo diarrea o mala condición corporal, que la app pregunta.</span></div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="stage">
+        <h3>Actuar</h3>
+        <p>Registra la decisión por animal y avisa la próxima revisión:</p>
+        <ul class="list" style="margin-top:8px">
+          <li>cada 2 semanas de noviembre a abril, la temporada de riesgo;</li>
+          <li>cada semana si más del 10&nbsp;% está en 4 y 5;</li>
+          <li>cada 3 o 4 semanas el resto del año, y más seguido cerca de los partos.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box-acc" style="margin-top:22px; font-size:16.5px; line-height:1.4">Principio visto en la materia: <b>toda alerta debe ir asociada a una medida de manejo posible.</b> En este caso, la medida es desparasitar o no a cada animal y decidir cuándo volver a revisarlo.</div>
+  </div>
+  <p class="src" style="position:absolute; left:60px; right:60px; bottom:40px">Reglas: Zajac et al. (2016). Temporada de riesgo en clima templado-cálido y húmedo: INTA (s. f.). La elección de la droga y la dosis sigue siendo una decisión del veterinario.</p>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 11 · Evaluación -->
+<section class="slide">
+  <div class="kicker">Metodología · Evaluación</div>
+  <h1>Meta: detectar al menos el 90&nbsp;% de los animales anémicos</h1>
+  <div class="content" style="display:flex; flex-direction:column; gap:16px; margin-top:22px">
+    <div class="cols" style="grid-template-columns: 1fr 500px; gap: 44px; height:auto">
+      <div>
+        <div class="label">Cómo se evalúa</div>
+        <ul class="list" style="font-size:16.5px; line-height:1.4">
+          <li><b>Referencia:</b> en un subconjunto de sesiones, un veterinario extrae sangre para medir el hematocrito, toma muestras para el HPG y registra el grado FAMACHA<sup class="c">©</sup> manual.</li>
+          <li><b>Particiones:</b> por animal (ninguna foto de un animal de prueba se usa para entrenar), por granja (se prueba en una que el modelo no vio) y por celular, con al menos tres de distinta gama.</li>
+          <li><b>Métricas:</b> sensibilidad y especificidad de la decisión de tratar frente al hematocrito, con intervalos de confianza del 95&nbsp;%; matriz de confusión por grado; kappa ponderado con el veterinario, y proporción de fotos rechazadas.</li>
+          <li><b>Comparación:</b> contra el FAMACHA<sup class="c">©</sup> manual del veterinario en los mismos animales, contra los modelos existentes sin ajustar y contra StopVerme, si se consigue acceso.</li>
+        </ul>
+      </div>
+      <div>
+        <div style="display:flex; align-items:center; gap:18px">
+          <div class="hero">≥&nbsp;90&nbsp;%</div>
+          <div style="font-size:15px; line-height:1.35">de sensibilidad (hematocrito ≤&nbsp;19&nbsp;%), con una especificidad al menos igual a la de tratar a ojo los grados 4 y 5 en los mismos animales</div>
+        </div>
+        <p style="font-size:13.5px; color:var(--text-2); margin-top:6px">Referencia: StopVerme logró en campo 72&nbsp;% de sensibilidad y 42&nbsp;% de especificidad (Pinheiro et al., 2026).</p>
+        <div style="margin-top:16px" class="chart-title">¿Cuántos anémicos hacen falta?</div>
+        <div class="chart-sub">Intervalo de confianza del 95&nbsp;% para una sensibilidad del 90&nbsp;% (Clopper-Pearson)</div>
+        <div class="ci" style="margin-top:22px">
+          <div class="ci-row"><div class="who"><b>9 de 10</b></div>
+            <div class="ci-track">
+              <span class="ci-int" style="left:11%; width:88.4%"></span><span class="ci-pt" style="left:80%"></span>
+              <span class="ci-lab" style="left:11%">55,5&nbsp;%</span><span class="ci-lab" style="left:99.4%">99,7&nbsp;%</span>
+            </div></div>
+          <div class="ci-row"><div class="who"><b>27 de 30</b></div>
+            <div class="ci-track">
+              <span class="ci-int" style="left:47%; width:48.8%"></span><span class="ci-pt" style="left:80%"></span>
+              <span class="ci-lab" style="left:47%">73,5&nbsp;%</span><span class="ci-lab" style="left:95.8%">97,9&nbsp;%</span>
+            </div></div>
+          <div class="ci-axis"><em style="left:0">50&nbsp;%</em><em style="left:20%">60&nbsp;%</em><em style="left:40%">70&nbsp;%</em><em style="left:60%">80&nbsp;%</em><em style="left:80%">90&nbsp;%</em><em style="left:100%">100&nbsp;%</em></div>
+        </div>
+        <p style="font-size:14px; margin-top:6px">Se buscan <b>al menos 30 animales anémicos</b>, sumando toda la temporada y, si hace falta, una segunda granja o datos externos con hematocrito.</p>
+      </div>
+    </div>
+    <div class="box-acc" style="margin-top:auto; font-size:15px; line-height:1.38"><b>Prueba en la granja, en modo sombra:</b> el veterinario decide cada tratamiento con el método habitual y la app solo registra lo que habría recomendado, así ningún animal anémico queda sin tratar. Se miden las dosis frente al año anterior, el tiempo por animal, las fotos rechazadas, la salud de la majada (peso, muertes y HPG) y la opinión del personal.</div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 12 · Viabilidad -->
+<section class="slide">
+  <div class="kicker">Viabilidad operativa y económica</div>
+  <h1>Conviene cuando 1,6 a 2,3 dosis por animal valen más que 13 minutos de revisión</h1>
+  <div class="content" style="margin-top:24px">
+    <div class="cols" style="grid-template-columns: 1fr 440px; gap: 48px;">
+      <div style="display:flex; flex-direction:column; gap:18px">
+        <div class="box">
+          <div class="label">Ahorro de antiparasitarios, por animal y temporada</div>
+          <div class="eq">
+            <div class="term"><span class="v">4</span><small>desparasitaciones por calendario</small></div><span class="op">×</span>
+            <div class="term"><span class="v">41–58&nbsp;%</span><small>menos tratamientos</small></div><span class="op">=</span>
+            <div class="term res"><span class="v">1,6–2,3</span><small>dosis ahorradas</small></div>
+          </div>
+          <p class="src" style="margin-top:10px">Con FAMACHA<sup class="c">©</sup> manual: −58&nbsp;% de tratamientos en granjas de Sudáfrica (rango de 38 a 80&nbsp;%; Van Wyk y Bath, 2002) y −41&nbsp;% de antihelmíntico en cabras de San Luis, con la misma carga de parásitos al final (Rossanigo y Page, 2017).</p>
+        </div>
+        <div class="box">
+          <div class="label">Trabajo, por animal y temporada</div>
+          <div class="eq">
+            <div class="term"><span class="v">13</span><small>revisiones, una cada 2 semanas de noviembre a abril</small></div><span class="op">×</span>
+            <div class="term"><span class="v">1&nbsp;min</span><small>por animal, foto incluida</small></div><span class="op">=</span>
+            <div class="term res"><span class="v">13&nbsp;min</span><small>de revisión</small></div>
+          </div>
+        </div>
+        <p style="font-size:14.5px; color:var(--text-2); line-height:1.36"><b>Supuestos a confirmar:</b> 4 desparasitaciones por temporada (en la entrevista) y 1 minuto por animal (en la prueba piloto). Quedan fuera de la cuenta los animales que no se pierden por anemia y las drogas que siguen funcionando por más años.</p>
+      </div>
+      <div style="display:flex; flex-direction:column">
+        <table class="t5">
+          <thead><tr><th>Animales</th><th>Dosis ahorradas<br>por temporada</th><th>Horas de revisión<br>por temporada</th></tr></thead>
+          <tbody>
+            <tr><td>20</td><td>33 a 46</td><td>4,3</td></tr>
+            <tr><td>50</td><td>82 a 116</td><td>10,8</td></tr>
+            <tr><td>100</td><td>164 a 232</td><td>21,7</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:14px; color:var(--text-2); margin-top:10px; line-height:1.35">La relación no depende del tamaño de la majada; los costos fijos (tarjeta y capacitación) pesan más en las chicas.</p>
+        <div style="margin-top:22px; font-size:15px; line-height:1.4">
+          <p><b>Costos para quien la adopta:</b> el celular (suele tenerlo), la tarjeta cada 12 meses y la capacitación en FAMACHA<sup class="c">©</sup>. La app es gratuita, y el hematocrito y los análisis los paga el proyecto, solo durante la validación.</p>
+          <p style="margin-top:8px"><b>Favorecen la adopción</b> las majadas medianas o grandes, las drogas caras o con resistencia comprobada, las zonas con mucho <i>Haemonchus</i> y el personal que ya maneja a los animales seguido.</p>
+          <p style="margin-top:8px"><b>Aporta poco</b> en majadas muy chicas sin resistencia y donde <i>Haemonchus</i> es poco frecuente, como la Patagonia.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 13 · Cronograma -->
+<section class="slide">
+  <div class="kicker">Cronograma tentativo</div>
+  <h1>Doce meses, con la captura de fotos en la temporada de riesgo</h1>
+  <div class="content" style="margin-top:30px">
+    <div class="gantt">
+      <div class="season" style="left:calc(440px + (100% - 440px) * 3 / 12); width:calc((100% - 440px) * 6 / 12)"><span>Temporada de riesgo: noviembre a abril</span></div>
+      <div class="m" style="text-align:left; padding-left:0">Etapa</div>
+      <div class="m">ago<small>1</small></div><div class="m">sep<small>2</small></div><div class="m">oct<small>3</small></div><div class="m">nov<small>4</small></div><div class="m">dic<small>5</small></div><div class="m">ene<small>6</small></div>
+      <div class="m">feb<small>7</small></div><div class="m">mar<small>8</small></div><div class="m">abr<small>9</small></div><div class="m">may<small>10</small></div><div class="m">jun<small>11</small></div><div class="m">jul<small>12</small></div>
+
+      <div class="task">Confirmación de la granja piloto, relevamiento, diagnóstico parasitológico y acuerdos con los autores</div>
+      <div class="lane"><span class="gbar" style="left:0; width:calc(200% / 12)"></span></div>
+      <div class="task">Validación externa de los modelos existentes; tarjetas calibradas; app de captura con control de calidad</div>
+      <div class="lane"><span class="gbar" style="left:calc(100% / 12); width:calc(200% / 12)"></span></div>
+      <div class="task">Captura con hematocrito, prueba en modo sombra en la granja y envejecimiento de tarjetas</div>
+      <div class="lane"><span class="gbar" style="left:calc(300% / 12); width:calc(600% / 12)"></span></div>
+      <div class="task">Ajuste del modelo y evaluación por animal, por granja y por celular</div>
+      <div class="lane"><span class="gbar" style="left:calc(600% / 12); width:calc(500% / 12)"></span></div>
+      <div class="task">Análisis económico con datos reales, documentación y publicación del conjunto de datos</div>
+      <div class="lane"><span class="gbar" style="left:calc(1000% / 12); width:calc(200% / 12)"></span></div>
+    </div>
+    <p style="font-size:15px; color:var(--text-2); margin-top:44px">Si la granja piloto no se confirma, hay que conseguir otra <b>antes de noviembre</b> para no perder la temporada de riesgo.</p>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 14 · Granja piloto -->
+<section class="slide">
+  <div class="kicker">Caso piloto</div>
+  <h1>Se propone la Granja Don Mario, todavía sin confirmación formal</h1>
+  <div class="content" style="display:flex; flex-direction:column; gap:18px; margin-top:22px">
+    <div class="cols" style="grid-template-columns: 590px 1fr; gap: 36px; height:auto">
+      <figure>
+        <img src="img/figura-2-granja.jpg" alt="Cabra con caravana, ovejas con corderos y un cabrito en la Granja Don Mario">
+        <figcaption>Cabra con caravana, ovejas con corderos y un cabrito en la Granja Don Mario. Fotos del autor, 16 de diciembre de 2025.</figcaption>
+      </figure>
+      <div style="display:flex; flex-direction:column; gap:12px; font-size:15.5px; line-height:1.38">
+        <p>Granja educativa y de turismo rural en Ministro Rivadavia (Almirante Brown, Buenos Aires). Abre todos los días y recibe visitas escolares; tiene ovejas y cabras, además de vacas, cerdos, aves y ciervos.</p>
+        <div class="box-acc"><b>Estado:</b> se habló con uno de los dueños, pero falta el acuerdo por escrito. Formalizarlo es el primer objetivo específico y el primer paso del relevamiento.</div>
+        <p style="font-size:14px; color:var(--text-2)">Al ser una granja educativa, es probable que tenga pocos animales, de edades y orígenes diversos: el modelo se apoya en los datos de trabajos previos y la granja sirve sobre todo para validar.</p>
+      </div>
+    </div>
+    <div>
+    <div class="label">La granja tiene que cumplir tres requisitos</div>
+    <div class="cols" style="grid-template-columns: 1fr 1fr 1fr 1.25fr; gap: 14px; height:auto">
+      <div class="box" style="padding:14px 16px"><span class="num">1</span><p style="font-size:14.5px; line-height:1.35; margin-top:8px">Que el HPG y el coprocultivo confirmen que <i>Haemonchus</i> es el parásito principal.</p></div>
+      <div class="box" style="padding:14px 16px"><span class="num">2</span><p style="font-size:14.5px; line-height:1.35; margin-top:8px">Que acepte revisiones cada dos semanas en la temporada de riesgo y extracciones de sangre por un veterinario.</p></div>
+      <div class="box" style="padding:14px 16px"><span class="num">3</span><p style="font-size:14.5px; line-height:1.35; margin-top:8px">Que los dueños den su consentimiento por escrito; el protocolo pasa por un comité de ética para el uso de animales.</p></div>
+      <div style="padding:2px 0 0 4px; font-size:14.5px; line-height:1.36"><b>Si no se confirma o no cumple,</b> el piloto pasa a otra granja con ovejas o cabras: una escuela agraria con majada propia o un productor de la zona, contactado por el veterinario o el INTA. Si la majada es chica, se suma una segunda.</div>
+    </div>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 15 · Conclusión -->
+<section class="slide">
+  <div class="kicker">Conclusión</div>
+  <h1>Una foto que termina en una decisión, validada en la Argentina</h1>
+  <div class="content" style="display:flex; flex-direction:column; margin-top:30px">
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 22px 40px">
+      <div style="display:grid; grid-template-columns: 26px 1fr; gap: 14px"><span class="num">1</span><p>El tratamiento selectivo frena la resistencia de <i>Haemonchus</i>, y FAMACHA<sup class="c">©</sup> es la forma más práctica de aplicarlo, pero la lectura a ojo es subjetiva.</p></div>
+      <div style="display:grid; grid-template-columns: 26px 1fr; gap: 14px"><span class="num">2</span><p>StopVerme y SheepEye ya la automatizan, pero no están validadas en la Argentina, no cubren bien a las cabras ni los grados graves, y la más avanzada no está disponible en el país.</p></div>
+      <div style="display:grid; grid-template-columns: 26px 1fr; gap: 14px"><span class="num">3</span><p>En lugar de empezar de cero, la propuesta las reutiliza y las completa: validación con hematocrito, una tarjeta calibrada que la app verifica y control de calidad de las fotos.</p></div>
+      <div style="display:grid; grid-template-columns: 26px 1fr; gap: 14px"><span class="num">4</span><p>El resultado es una decisión por animal (desparasitar o no, y cuándo revisarlo) y una estimación de en qué condiciones conviene adoptarla.</p></div>
+    </div>
+    <div class="box-acc" style="margin-top:30px; font-size:17px">La Granja Don Mario es el caso piloto propuesto, pero el objetivo es que la herramienta sirva a los productores de ovejas y cabras de las zonas del país donde predomina <i>Haemonchus</i>.</div>
+    <div style="margin-top:auto; display:flex; align-items:flex-end; justify-content:space-between">
+      <div><div style="font-size:40px; font-weight:700; color:var(--ink); letter-spacing:-.02em">¡Gracias!</div><div style="font-size:18px; color:var(--text-2)">¿Preguntas?</div></div>
+      <img src="img/logo-fiuba.png" alt="UBA, Facultad de Ingeniería" style="width:190px; mix-blend-mode:multiply">
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+<!-- 16 · Referencias -->
+<section class="slide">
+  <div class="kicker">Anexo</div>
+  <h1>Referencias</h1>
+  <div class="content" style="margin-top:20px">
+    <div class="refs">
+      <p>Bacci, M., Cucci, C., Dupont, A.-L., Lavédrine, B., Picollo, M. y Porcinai, S. (2003). Disposable indicators for monitoring lighting conditions in museums. <i>Environmental Science &amp; Technology</i>, 37, 5687–5694.</p>
+      <p>Bichos de Campo (2026, 9 de marzo). Mirame a los ojos: para vencer la resistencia a los tratamientos, en Brasil desarrollaron una app que detecta los parásitos en ovinos con sólo una foto de la mucosa ocular.</p>
+      <p>Cerutti, J., Cooper, L., Torrents, J., Suárez, G. y Anziani, O. S. (2018). Eficacia reducida de derquantel y abamectina en ovinos y caprinos con <i>Haemonchus</i> sp resistentes a lactonas macrocíclicas. <i>Revista Veterinaria</i>, 29(1), 22–25.</p>
+      <p>FDA (2023). 510(k) Decision Summary K222921: Minuteful-kidney test (Healthy.io).</p>
+      <p>Freitas, L. A. et al. (2023). Image analysis to automatically classify anemia based on Famacha score in sheep using ocular conjunctiva images. <i>Translational Animal Science</i>, 7(1), txad118.</p>
+      <p>Freitas, L. A. et al. (2024). SheepEye: a based-web app for real-time diagnosis of sheep anemia. <i>Translational Animal Science</i>, 8, txae144.</p>
+      <p>Freitas, L. A. et al. (2025). Detection of anemic sheep using ocular conjunctiva images and deep learning algorithms. <i>Livestock Science</i>, 294, 105669.</p>
+      <p>INTA (s. f.). Los parásitos gastrointestinales: su incidencia en el tambo ovino. Proyecto Lechero del INTA.</p>
+      <p>Kaplan, R. M., Burke, J. M., Terrill, T. H. et al. (2004). Validation of the FAMACHA<sup class="c">©</sup> eye color chart for detecting clinical anemia in sheep and goats on farms in the southern United States. <i>Veterinary Parasitology</i>, 123(1–2), 105–120.</p>
+      <p>Morales, G., Guillen, A. T., Pinho, A. et al. (2010). Clasificación por el método Famacha y su relación con el valor de hematocrito y recuento de h.p.g. de ovinos criados en condiciones de pastoreo. <i>Zootecnia Tropical</i>, 28(4), 545–555.</p>
+      <p>Pinheiro, C. A., Alves, F. S. F., de Paula Júnior, I. C. et al. (2026). Aplicativo móvel digital para identificação da anemia clínica auxiliar no controle seletivo da hemoncose em ovinos infectados naturalmente: fase de otimização. <i>Eventos Técnicos &amp; Científicos</i>, 4, 17. Embrapa Caprinos e Ovinos.</p>
+      <p>Rodrigues, L. (2026, 6 de septiembre). IA criada no Ceará detecta 82% de parasitas e evita prejuízo no rebanho. <i>Diário do Nordeste</i>.</p>
+      <p>Romero, J. R. y Boero, C. A. (2001). Epidemiología de la gastroenteritis verminosa de los ovinos en las regiones templadas y cálidas de la Argentina. <i>Analecta Veterinaria</i>, 21(1), 21–37.</p>
+      <p>Rossanigo, C. y Page, W. (2017). Evaluación de FAMACHA<sup class="c">©</sup> en el control de nematodes gastrointestinales en cabras de San Luis (Argentina). <i>RIA</i>, 43(3), 239–246.</p>
+      <p>Siddique, A., Khan, S., Terrill, T. H. et al. (2025). Smart farming with AI: enhancing anemia detection in small ruminants. <i>Veterinary Parasitology</i>, 338, 110525. Licencia CC BY 4.0.</p>
+      <p>Soares Filho, G. (2017). Método de FAMACHA para ovinos. AgroBrasília 2017, Ministério da Agricultura, Pecuária e Abastecimento.</p>
+      <p>Suárez, V. H., Fondraz, M., Viñabal, A. E. y Salatin, A. O. (2014). Validación del método FAMACHA<sup class="c">©</sup> para detectar anemia en caprinos lecheros en los valles templados del noroeste argentino. <i>Revista de Medicina Veterinaria</i>, 95(2), 4–11.</p>
+      <p>Van Wyk, J. A. y Bath, G. F. (2002). The FAMACHA<sup class="c">©</sup> system for managing haemonchosis in sheep and goats by clinically identifying individual animals for treatment. <i>Veterinary Research</i>, 33(5), 509–529.</p>
+      <p>Zajac, A., Petersson, K. y Burdett, H. (2016). Why and how to do FAMACHA<sup class="c">©</sup> scoring. University of Rhode Island, USDA SARE.</p>
+      <p style="margin-top:10px; color:var(--text-2)">Lista completa, con DOI y enlaces: propuesta TF-HERNANDEZ-3.</p>
+    </div>
+  </div>
+  <div class="footer"><span>Desparasitación selectiva con visión por computadora · R. Hernández</span><span class="n"></span></div>
+</section>
+
+</body>
+</html>

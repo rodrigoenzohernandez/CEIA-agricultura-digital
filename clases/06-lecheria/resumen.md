@@ -634,7 +634,7 @@ Otra complejidad y otra diferencia con la ganadería: hay muchos animales de **d
 - **Lola:** en medicina digital vieron **robots que operan**; ella habla de cosas más básicas, como cocinar o la jardinería (03:29:45). **Alejandro:** se dice lo mismo del **plomero**, "hasta que las casas empiecen a ser modulares" y venga un módulo que se saca y se pone.
 - **"Estamos en el punto más alto de incertidumbre de la historia de la humanidad"** (03:31:01): los CIO y gerentes de **Silicon Valley** creen que hay un **16 % de probabilidad** de una catástrofe mundial que podría exterminar a la humanidad en los **próximos 50 años**: "una bala en un tambor de seis". **Rocío:** "No nos vayamos con un mensaje apocalíptico."
 - **Cierre** (03:32:26): Lola les pidió a los dos las presentaciones (Rocío cambió algunas fechas; Alejandro, un par de cosas) y los despidió con un "esperemos en marzo volver a vernos". **Martín va a estar contestando por los trabajos.**
-- **Próxima clase:** martes 01/12, ganadería (según el cronograma, con Fiorella Cazzulli).
+- **Próxima clase:** martes 01/12, ganadería (según el cronograma, con Fiorella Cazzuli).
 
 ## Correcciones de la transcripción automática
 

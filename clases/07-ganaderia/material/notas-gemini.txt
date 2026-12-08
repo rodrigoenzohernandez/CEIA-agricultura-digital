@@ -1,0 +1,127 @@
+dic 1, 2026
+Agricultura Digital (7/8) - a255b26
+Invitado lola.llaneza@gmail.com gtiscornia@inia.org.uy ggarciainza@gmail.com Agricultura Digital - CEIA 25Co2026
+Archivos adjuntos Agricultura Digital (7/8) - a255b26
+Registros de la reunión Transcripción Grabación 
+
+
+Resumen
+Revisión de trabajos y exposición de ganadería y presentación de tecnología Baqueiano.
+
+Revisión de trabajos prácticos
+Gabriel Quiroga informó el envío final de su trabajo y Martín otorgó cuatro correcciones puntuales aportando valor a las devoluciones.
+
+Introducción a la ganadería
+Fiorella Cazzuli detalló los sistemas pastoriles de producción ganadera, destacando los desafíos ambientales, económicos y tecnológicos del sector.
+
+Presentación de Baqueiano
+Martín Palacios presentó una herramienta tecnológica basada en bastón lector y aplicación móvil para optimizar la gestión y trazabilidad del ganado.
+
+
+Próximos pasos
+[Lucas Didone] Entregar Informe: Entregar el informe y la presentación final del trabajo tras la clase.
+[Tomas Moretti] Entregar Informe: Entregar el informe y la presentación final del trabajo tras la clase.
+[Los estudiantes] Preparar trabajo: Completar el trabajo final de la materia tras la clase.
+[lse posgrados] Compartir presentación: Distribuir la nueva presentación de Fiorella Cazzuli entre los estudiantes.
+[lse posgrados] Compartir presentación: Distribuir la presentación de Martin Palacios entre los alumnos.
+[El grupo] Preparar presentación: Finalizar las exposiciones pendientes para la próxima clase del martes.
+
+
+Detalles
+Revisión y Entrega de Trabajos Prácticos: Gabriel Quiroga informó que envió la segunda versión, considerada la final, y que está terminando la presentación para su envío. Martín otorgó cuatro correcciones puntuales y demostró haber investigado el tema más allá del informe, lo cual aportó valor a las devoluciones. lse posgrados señaló que Martín mantiene un enfoque riguroso e investiga los temas para ofrecer una retroalimentación completa (00:00:54).
+
+Distribución de Exámenes y Experiencias con las Devoluciones: lse posgrados distribuyó el examen correspondiente y destacó que las respuestas fueron correctas, sin dudas planteadas por el grupo. Lucas Didone compartió su experiencia positiva al entregar el trabajo la semana anterior y recibir el retorno el mismo día, proyectando entregar el informe y la presentación tras la clase (00:03:38).
+
+Evaluación General de la Materia y Perspectivas de los Estudiantes: Lucas Didone, Tomas Moretti y lse posgrados reflexionaron sobre el cierre de la materia, valorando el contenido como un panorama general introductorio y novedoso para sus perfiles profesionales. Gabriel Quiroga comentó que resulta entretenido cambiar temporalmente de área de especialización (00:13:19).
+
+Diseño del Programa Académico y Red de Contactos: lse posgrados destacó el diseño del programa y la generosidad de las personas involucradas en su coordinación. Asimismo, lse posgrados incentivó a los estudiantes a contactar a los docentes y expositores si desean desarrollar iniciativas vinculadas a los temas de interés (00:14:44).
+
+Resultados de Exámenes y Presentación de Terminología: lse posgrados dio la bienvenida a Fiorella Cazzuli a la última clase de ganadería y mencionó que el examen dio resultados perfectos, sin dudas pendientes. Posteriormente, lse posgrados compartió un enlace con los resultados de la actividad de terminología para su revisión grupal (00:16:21).
+
+Presentación de la Expositora Invitada: Fiorella Cazzuli se presentó indicando que trabaja en INIA, se desempeña como empresaria ganadera y asesora a productores, con base en Tacuarembó. Además, solicitó a los asistentes realizar preguntas durante la exposición para mantener la interacción y evitar la monotonía (00:19:29).
+
+Introducción a la Ganadería Vacuna a Pasto: Fiorella Cazzuli delimitó el enfoque de la charla hacia la ganadería vacuna de carne a pasto, abordando las generalidades y las oportunidades tecnológicas disponibles. Aclaró que, aunque existen nociones sobre el engorde a corral, el eje central de la presentación es el sistema pastoril (00:20:37).
+
+Contenido y Estructura de la Exposición sobre Ganadería: Fiorella Cazzuli detalló la agenda de la presentación, la cual incluyó la importancia de la ganadería, la producción ganadera en la región, el ciclo de vida y los sistemas de producción, el manejo del ganado, la importancia ambiental y las tecnologías disponibles. Señaló su radicación en el centro norte del bioma Pampa (00:21:38).
+
+Importancia Económica y Ambiental de la Ganadería en Argentina: Fiorella Cazzuli indicó que en Argentina la contribución de la ganadería al PIB directo se sitúa entre el 1% y el 2%, generando impactos en la balanza comercial, el empleo local y la seguridad alimentaria. Señaló como desafíos ambientales la deforestación, el cambio de uso del suelo, el consumo de agua y las emisiones de gases de efecto invernadero, registrando existencias totales de 51 millones de cabezas bovinas (00:22:41).
+
+Métricas de Producción, Faena y Consumo en Argentina: Fiorella Cazzuli detalló que la faena anual estimada para 2025 alcanza los 14 millones de cabezas, destinando aproximadamente un cuarto de la producción a la exportación. El consumo per cápita es de unos 50 kg anuales, el peso vivo a faena promedia los 470 kg, y las principales categorías faenadas son los novillos y los terneros (00:23:58).
+
+Distinción de Categorías Bovinas y Distribución Geográfica en Argentina: Ante la consulta de Gabriel Quiroga sobre la diferencia entre novillos y terneros, Fiorella Cazzuli indicó que la distinción principal radica en la edad y el tamaño del animal. Respecto al comercio exterior, China representa el 63% de las exportaciones, complementado por Estados Unidos y la Unión Europea (00:24:59).
+
+Regionalización de la Producción Ganadera Argentina: Fiorella Cazzuli explicó la distribución geográfica de la ganadería en Argentina, destacando la región pampiana central con grandes extensiones e intensidad productiva, el noreste con ganadería extensiva y semiextensiva, el noreste enfocado en cría, la zona centro con esquemas intensivos y semiextensivos, y la Patagonia con ganadería extensiva (00:26:05).
+
+Comparativa con el Sector Ganadero de Uruguay: Fiorella Cazzuli contrastó la situación con Uruguay, donde la ganadería aporta entre el 6% y el 8% del PIB y se destina a la exportación entre el 70% y el 80% de lo producido. Asimismo, mencionó que en Uruguay se debaten políticas públicas sobre la conservación del campo natural en paralelo con el crecimiento de la forestación (00:27:12).
+
+Análisis del Aumento del Monte Nativo en Uruguay: Fiorella Cazzuli y lse posgrados analizaron el incremento del monte nativo en Uruguay, aclarando que este fenómeno derivó de la exclusión temporal del pastoreo en áreas destinadas a la forestación comercial y no constituyó una política ganadera planificada (00:28:22).
+
+Estrategias de Exportación y Raíces Culturales de la Ganadería: lse posgrados y Fiorella Cazzuli conversaron sobre el consumo interno y la estrategia de un país agroexportador que diversifica mercados externos para sostener la economía (00:30:29). Además, destacaron que la ganadería moldeó la cultura local desde la introducción del ganado en 1611 por Randarias, con expresiones culturales como la fiesta de la Patria Gaucha en Tacuarembó (00:31:34).
+
+Sistemas de Trazabilidad Bovina: Fiorella Cazzuli explicó que Uruguay implementó la trazabilidad individual obligatoria mediante caravanas electrónicas en 2006, siendo pionero mundial, mientras que Argentina inició la implementación obligatoria y progresiva en enero del presente año. La caravana electrónica tiene validez legal, mientras que la visual se emplea para el manejo operativo en el predio (00:32:56).
+
+Caracterización del Bioma Pampa y Uso del Suelo: Fiorella Cazzuli presentó datos sobre el bioma Pampa y el uso del suelo, indicando que el 72% de Argentina cuenta con vegetación natural, de la cual el 17% corresponde a bosques y el 55% a vegetación natural herbácea y arbustiva. Además, señaló que Argentina perdió 13 millones de hectáreas de vegetación natural entre 1985 y 2024, afectando principalmente al monte nativo (00:34:55).
+
+Impacto Ambiental y Cambios de Uso del Suelo: En respuesta a una pregunta de Gabriel Quiroga sobre la pérdida de vegetación, Fiorella Cazzuli aclaró que el principal impacto ambiental en la región es el cambio de uso del suelo destinado a actividades menos amigables con el entorno, diferenciándolo de los procesos de desertificación propios de otras zonas (00:36:04).
+
+Evolución Histórica del Uso del Suelo en la Región: Fiorella Cazzuli expuso gráficos que muestran cómo el uso del suelo en el bioma Pampa evolucionó en detrimento del campo natural, coexistiendo con áreas agrícolas destinadas a la soja, el trigo y la colza, y un porcentaje menor de monte nativo (00:40:37).
+
+Curva Forrajera y Balance Forrajero: Fiorella Cazzuli explicó la curva forrajera y el balance forrajero como el cálculo de resta entre la oferta de pasto utilizable y los requerimientos nutricionales según los animales del predio (00:41:41). Señaló que en invierno se registra la menor producción de pasto, generando un déficit que requiere ajustes operativos (00:42:41).
+
+Dependencia Climática de la Producción Pastoril: Fiorella Cazzuli enfatizó que el clima determina la producción ganadera pastoril al regir el crecimiento del pasto, principal alimento del ganado al aire libre (00:43:39). Explicó que esta dependencia climática y la variabilidad estacional convierten la gestión forrajera en una tarea compleja (00:45:44).
+
+Limitantes Operativas y Desafíos de la Actividad Ganadera: Fiorella Cazzuli enumeró otras limitantes operativas como las fluctuaciones en los precios de la carne, la lejanía de centros poblados con deficiencias en conectividad, la escasez de recursos humanos capacitados, la debilidad de la cadena agroindustrial primaria y los desafíos en el bienestar animal durante el embarque hacia los frigoríficos (00:46:43).
+
+Ciclo de Vida Bovina y Desarrollo de Machos: Fiorella Cazzuli detalló el ciclo vacuno, indicando que tras la gestación de nueve meses nace el ternero, el cual mama hasta el destete realizado aproximadamente a los seis meses de edad (00:48:50). Explicó que los machos castrados transitan la recría como novillitos y la etapa adulta como novillos antes de llegar a la faena comercial (00:49:57).
+
+Ciclo de Vida y Reproducción de las Hembras Bovinas: Fiorella Cazzuli describió el desarrollo de las hembras desde la ternera hasta la baquillona en la etapa de recría, pasando por el entore o inseminación alrededor de los dos años para dar origen a las vacas preñadas que reinician el ciclo productivo (00:51:08) (00:55:35).
+
+Bases Forrajeras, Crecimiento y Engorde de Machos: Fiorella Cazzuli explicó que los machos reciben bases forrajeras mejoradas con pasturas plantadas como raigrás, avena, trébol y alfalfa, logrando ganancias diarias de peso moderadas a altas. Detalló que la recría prioriza el crecimiento muscular, mientras que el engorde implica la deposición de grasa, resultando energéticamente más costoso antes de la salida al frigorífico (00:52:09).
+
+Manejo de Hembras y Objetivos del Subsistema de Cría: Fiorella Cazzuli señaló que las hembras se crían típicamente sobre campo natural con ganancias de peso menores, buscando cumplir el objetivo principal del subsistema de cría de obtener un ternero por vaca cada año (00:54:28) (00:56:43). Las vacas que no se preñan durante el periodo de entore deben ser derivadas al subsistema de invernada o engorde (00:57:54).
+
+Tipos de Sistemas de Producción Ganadera Pastoril: Fiorella Cazzuli clasificó los principales sistemas ganaderos pastoriles en criador, invernador o de recría, de ciclo completo y de ciclo incompleto, destacando que el sistema criador se basa en la producción y venta anual de terneros en otoño sin la compra externa de animales, exceptuando la adquisición de toros (00:58:59).
+
+Sistemas de producción ganadera: Fiorella Cazzuli explica que el sistema de cría se centra en vacas de cría ubicadas en suelos menos productivos con un alto porcentaje de campo natural, siendo un proceso biológicamente menos eficiente. El sistema invernador tradicional es poco productivo pero seguro debido a sus bajos costos, mientras que el invernador moderno destaca por ser eficiente pero altamente dependiente de las relaciones de precio al comprar y vender categorías como terneros, novillitos, novillos y vacas (01:00:02). El ciclo completo abarca todas las etapas desde la producción de terneros hasta la venta de novillos y vacas de descarte gordos en suelos de productividad media (01:01:08). Por su parte, el ciclo incompleto opera de manera similar, pero comercializa animales recriados listos para ingresar a un corral o feedlot en lugar de venderlos directamente al frigorífico (01:02:18).
+
+El rol y manejo de los toros: Gabriel Quiroga consulta sobre la cría y selección de los toros, a lo que Fiorella Cazzuli responde que, aunque aportan la mitad de la genética, no son los protagonistas diarios de la empresa ganadera. En la monta natural se utiliza una proporción de tres toros por cada cien vacas. Los toros trabajan activamente solo dos o tres meses al año, mientras que el resto del tiempo se dedican a pasear y comer, a menos que el establecimiento se dedique a generar y vender toros bajo la denominación de cabaña (01:03:19). Dado que representan una proporción reducida frente a las hembras, se les destina un riguroso enfoque genético para asegurar las características deseadas en la descendencia (01:04:19).
+
+Infraestructura y manejo del ganado: Fiorella Cazzuli detalla la división del campo en potreros o lotes y la ubicación centralizada de las instalaciones con casas y mangas para optimizar los tiempos de traslado de los animales (01:05:29). Las instalaciones incluyen corrales, tubos por donde pasan los animales en fila, cepos para inmovilizar al ganado durante tratamientos como curar bicheras o revisar dientes, embarcaderos para la subida a los camiones, estribos para la comodidad operativa y lectores de trazabilidad para escanear caravanas electrónicamente mediante códigos de barras (01:06:37). El manejo operativo se basa en el comportamiento natural de los herbívoros, aprovechando el temor hacia los humanos para guiarlos hacia adelante desde atrás, enfatizando el bienestar animal para evitar un miedo excesivo que provoque carreras descontroladas o accidentes laborales (01:08:36) (01:10:55).
+
+Sostenibilidad ambiental y emisiones de metano: Fiorella Cazzuli analiza la relevancia del medio ambiente impulsada por las exigencias de los mercados externos de exportación en Uruguay y Argentina. Se discute la problemática del metano generado por la eructación del ganado, señalando que, aunque las vacas emiten metano, la proporción es considerablemente inferior al impacto de industrias basadas en petróleo (01:12:14). Uruguay y Argentina parten de una base sólida de sostenibilidad al basarse en sistemas pastoriles y campos naturales a cielo abierto (01:13:20). Bajo el acuerdo de París de 2015, Uruguay se comprometió a reducir un 32% de las emisiones de metano por kilo de carne producida para el año 2025. Asimismo, se destaca la importancia de conservar el campo natural y el monte nativo para preservar la biodiversidad, incluyendo aves migratorias, lombrices y microfauna que indican la buena salud del ecosistema (01:14:45).
+
+Tecnologías de proceso y destete temporario: Fiorella Cazzuli resalta la importancia de las tecnologías de proceso simples y económicas frente a los insumos costosos, enfocándose en la fase de cría con la técnica del destete temporario (01:16:53). Este procedimiento consiste en colocar una tablilla nasal con pequeños Puntos o pinches al ternero en el cepo de las mangas durante un periodo de entre once y catorce días, impidiendo que mame al pie de la madre (01:17:52). Interrumpir la lactación por este lapso elimina el estímulo del amamantamiento que inhibe la reproducción, generando una cascada hormonal que permite a la vaca entrar en celo y preñarse (01:18:47). Si el proceso supera los catorce días, se produce un destete definitivo no deseado (01:19:49). Aplicar esta técnica incrementa la tasa de preñez entre diez y treinta puntos porcentuales en comparación con no utilizar la tablilla (01:20:50).
+
+Seguimiento de la productividad forjera mediante teledetección: Fiorella Cazzuli explica que el sistema de seguimiento de la productividad forjera de campo natural se utiliza en todas las fases y sistemas pastoriles mediante herramientas satelitales (01:21:53). A través de la teledetección y el parámetro NDVI, los satélites capturan la refractancia de la luz entre el rojo cercano y el rojo lejano para determinar la cantidad de forraje disponible y calcular la tasa de crecimiento diario de la base forrajera. Esta tasa de crecimiento está determinada por la radiación solar absorbida y la eficiencia con la que se transforma en materia seca, proporcionando información que antes no estaba disponible de forma generalizada (01:22:55).
+
+Herramientas web para la gestión y trazabilidad de valor: Fiorella Cazzuli menciona que existen herramientas web y aplicaciones para la gestión que permiten ingresar datos sobre el peso inicial y final de los animales y el alimento para proyectar la ganancia de peso (01:24:07). Como aspiración para el agregado de valor, se busca integrar la información de trazabilidad mediante caravanas para que un consumidor en mercados internacionales como Europa o Corea del Sur pueda escanear un corte de carne, como la colita de cuadril, en la góndola y visualizar gráficos con indicadores ambientales que demuestren el cuidado del pastizal y la biodiversidad (01:25:12).
+
+Conectividad rural y limitaciones de infraestructura digital: Fiorella Cazzuli advierte sobre las limitaciones de infraestructura digital en el ámbito rural, citando un informe del INTA en Argentina que revela que el 40% de los parajes rurales relevados carecen de acceso a internet. Además, persiste una brecha urbano-rural y una fuerte limitación de equipamiento, ya que el 62% de los hogares de parajes rurales y el 75% de los hogares rurales dispersos carecen de dispositivos adecuados para aprovechar la conectividad, factores críticos a considerar al proponer soluciones tecnológicas (01:26:16).
+
+Implementación de alambrados virtuales: Fiorella Cazzuli señala que el alambrado virtual, inicialmente en fase experimental en Australia, ya se encuentra operativo en Uruguay en la Estanzuela en Colonia, y en fase de experimentación en algunos lugares de Argentina. Esta tecnología reemplaza los costosos alambres eléctricos y la mano de obra para el consumo preciso de forraje mediante el uso de collares en los animales. Tras un proceso de amaestramiento, el collar emite un sonido o vibración de advertencia antes de aplicar un estímulo eléctrico si el animal intenta cruzar el límite virtual establecido, permitiendo mantener al ganado únicamente en las áreas asignadas según su categoría (01:27:41).
+
+Evolución de los registros de producción y automatización con inteligencia artificial: Fiorella Cazzuli aborda la toma de registros de producción, indicando que históricamente representaba una pesadilla para los asesores debido a la falta de digitalización por parte de los productores pequeños y familiares (01:29:05). Actualmente, herramientas como Fildata o María permiten automatizar procesos mediante el uso de inteligencia artificial y aplicaciones de mensajería como WhatsApp, donde el productor puede enviar audios o datos diarios, como las precipitaciones o las transacciones de compraventa, simplificando la gestión económica y productiva sin depender de cuadernos de campo físicos (01:30:18).
+
+Reflexiones sobre la aceleración tecnológica y cierre de la sesión: lse posgrados y Fiorella Cazzuli conversan con los participantes sobre la velocidad exponencial con la que avanza la tecnología y la irrupción de nuevas aplicaciones basadas en inteligencia artificial, mencionando ejemplos internacionales de monitoreo del bienestar animal mediante escaneo facial en porcinos (01:32:33). Finalmente, lse posgrados despide a Fiorella Cazzuli, recuerda la disponibilidad de los expositores para futuras consultas y organiza un receso hasta las nueve de la mañana antes de continuar con la siguiente temática (01:33:38) (01:37:11).
+
+Presentación de la Tecnología Baqueiano para la Ganadería: Martín Palacios presentó Baqueiano, una empresa tecnológica uruguaya con quince años de trayectoria, enfocada en un bastón lector de caravanas electrónicas y una aplicación móvil desarrollada durante cuatro años para optimizar la gestión y trazabilidad del ganado en la manga (01:38:12).
+
+Desafíos Operativos y la Oportunidad en el Trabajo de la Manga: Martín Palacios explicó que los productores ganaderos operan en entornos complejos con costos cambiantes, precios fluctuantes y variaciones climáticas que afectan el forraje, lo que hace crucial la toma de decisiones (02:02:54). El trabajo en la manga representa una oportunidad única al tener a los animales de frente por breves momentos, aunque existen cuellos de botella por la falta de datos rápidos y el uso predominante de planillas de papel (02:04:30).
+
+Eficiencia en el Registro de Datos y Control de Historiales: Martín Palacios señaló que el uso del lector y la aplicación permite duplicar la velocidad de registro en comparación con el papel y evita el tedio de pasar datos en limpio posteriormente (02:07:31). Esto facilita el acceso inmediato a historiales de los animales, permitiendo calcular fácilmente la ganancia de peso entre periodos de pesaje (02:08:58).
+
+Gestión de Tratamientos Sanitarios y Tiempos de Espera: Martín Palacios detalló que el sistema ayuda a garantizar la aplicación correcta de tratamientos sanitarios, como garrapaticidas, y a cumplir estrictamente con los tiempos de espera exigidos por el ministerio antes de la venta para faena o consumo de leche (02:10:26).
+
+Funcionamiento Técnico de RFID: Martín Palacios indicó que el sistema aprovecha las caravanas electrónicas con chips pasivos de RFID que contienen un número único por animal. El bastón lector emite ondas a corta distancia de veinte a cuarenta centímetros para identificar instantáneamente a cada animal al presionar un botón (02:13:12).
+
+Configuración de Tareas y Conectividad del Sistema: Martín Palacios explicó que antes de iniciar el trabajo en la manga, la aplicación se comunica por Bluetooth con el bastón para configurar la tarea específica a realizar, como pesajes o diagnósticos de actividad ovárica (02:15:53). Cuando se utiliza una balanza electrónica conectada por Bluetooth, el peso se transmite automáticamente al bastón sin necesidad de registros manuales (02:18:50).
+
+Análisis de Datos Reproductivos y Funciones de Alerta: Martín Palacios mencionó que la aplicación permite revisar resúmenes de sesiones de trabajo, como diagnósticos de gestación combinados con datos históricos sobre el toro utilizado en la inseminación (02:21:23). Asimismo, mediante la función de alertas configuradas desde la aplicación, el bastón avisa en tiempo real al identificar animales que cumplen con ciertos criterios, como terneros que superan un peso determinado (02:22:47).
+
+Novedades en Controles Sanitarios y Arquitectura Tecnológica: Martín Palacios anunció el lanzamiento de un control sanitario específico para productos como garrapaticidas que verifica automáticamente los tiempos de espera oficiales y advierte si un animal tiene impedimentos para salir del establecimiento (02:25:36). La infraestructura combina hardware y software propios con tecnología de conectividad Bluetooth, bases de datos locales sin conexión y sincronización con Google Cloud (02:26:59).
+
+Recepción del Mercado y Perspectivas Futuras con Inteligencia Artificial: Martín Palacios destacó la excelente receptividad del producto por parte de numerosos productores y veterinarios, principalmente en Uruguay y con creciente presencia en Argentina (02:28:41). Asimismo, conversando con lse posgrados, Martín Palacios resaltó la rápida evolución del sector ganadero y la incorporación proyectada de inteligencia artificial para el próximo año, incluyendo el registro de datos mediante comandos de voz (02:30:24).
+
+
+Revisa las notas de Gemini para asegurarte de que sean precisas. Obtén sugerencias y descubre cómo Gemini toma notas
+Cómo es la calidad de estas notas específicas? Responde una breve encuesta para darnos tu opinión; por ejemplo, cuán útiles te resultaron las notas.

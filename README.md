@@ -18,7 +18,7 @@ Materia optativa de la Especialización en Inteligencia Artificial (UBA).
 | 4 | 10/11 | Santiago Ferrando | Vegetal extensivo (II): forestal | [resumen](clases/04-forestal/resumen.md) | *(falta el link)* |
 | 5 | 17/11 | Sebastián Mazzilli · invitado: Pedro Lafluf | Vegetal extensivo (I): anuales · Monitoreo agrícola digital (SIMA) | [resumen](clases/05-extensivos-anuales/resumen.md) | *(falta el link)* |
 | 6 | 24/11 | Rocío Martínez · invitado: Alejandro Palladino | Lechería · Tecnología en el tambo | [resumen](clases/06-lecheria/resumen.md) | *(falta el link)* |
-| 7 | 01/12 | Fiorella Cazzulli | Ganadería | | |
+| 7 | 01/12 | Fiorella Cazzuli · invitado: Martín Palacios | Ganadería · Tecnología en la manga (Baqueano) | [resumen](clases/07-ganaderia/resumen.md) | *(falta el link)* |
 | 8 | 08/12 | Martín Horn | Trabajo práctico final | | |
 
 Las clases 2 y 3 se invirtieron para que coincidan los expositores: horticultura se dio el 27/10 y fruticultura pasó al 03/11.

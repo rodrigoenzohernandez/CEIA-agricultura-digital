@@ -34,6 +34,7 @@
 | 1 | 24/11 | [TF-HERNANDEZ-1.docx](TF-HERNANDEZ-1.docx) |
 | 2 | 27/11, no se subió (la reemplaza la 3) | [TF-HERNANDEZ-2.docx](TF-HERNANDEZ-2.docx) ([PDF](TF-HERNANDEZ-2.pdf)) |
 | 3 | 01/12, falta subirla (plazo 01/12) | [TF-HERNANDEZ-3.docx](TF-HERNANDEZ-3.docx) ([PDF](TF-HERNANDEZ-3.pdf)) |
+| Presentación 1 | 01/12, falta subirla (plazo 04/12, después de que aprueben la propuesta; se expone el 08/12) | [PRESENTACIÓN-HERNANDEZ-1.pdf](PRESENTACIÓN-HERNANDEZ-1.pdf): 16 slides, armadas con [presentacion/presentacion.html](presentacion/presentacion.html); [guion con tiempos](presentacion/guion.md) |
 
 - **Caso piloto:** Granja Don Mario (Ministro Rivadavia, Almirante Brown), granja educativa con ovejas, cabras y otras especies. Se habló con uno de los dueños, pero no hay confirmación formal y la entrevista no se hizo. Desde la versión 3, formalizar el acuerdo es el primer objetivo específico y el primer paso del relevamiento. La granja tiene que cumplir tres requisitos: *Haemonchus* confirmado como parásito principal, revisiones quincenales con extracciones de sangre y consentimiento por escrito. Si no se confirma, el piloto pasa a otra granja (una escuela agraria con majada o un productor de la zona); si la majada es chica, se suma una segunda.
 - **Versión 3, otros cambios:** el comité de ética para el uso de animales en la prueba en la granja, y el 82 % que le atribuye a StopVerme una nota de prensa de septiembre de 2026, sin aclarar la métrica ni la referencia, junto al 72 % de sensibilidad en campo.
@@ -112,6 +113,20 @@ Lola va a mandar ejemplos de trabajos finales anteriores en un mail aparte.
   - en el campo, el hardware falla por las condiciones: a un alumno las vacas le comieron los cables del prototipo.
 - ✎ Para la propuesta de FAMACHA: las cámaras de condición corporal existen hace 10 años y no se adoptaron porque nadie sabe qué hacer con el dato. Conviene que la foto termine en una decisión concreta: desparasitar o no a ese animal.
 
+## Proceso y consejos (clase 7)
+
+- Estado de los TP: Gabriel mandó la versión 2 ("supongo que la final, por la fecha") y estaba terminando la presentación. Martín le hizo cuatro correcciones puntuales y se notó que investigó por fuera del informe: le nombró cosas que Gabriel había leído y no había puesto. Lucas tuvo la devolución el mismo día que entregó y, después de esta clase, mandaba el informe y la presentación; Tomás, igual.
+- Lola: Martín es "reserio" y lo que no sabe lo investiga para dar una devolución completa. Ariel lo eligió porque se parece a él.
+- No hubo novedades de formato ni de plazos. Cierre de Lola: "nos vemos el martes que viene para cerrar con la presentación de ustedes" (08/12).
+- Fiorella y Martín Palacios dejaron su mail en las presentaciones, que Lola va a mandar. Docentes y expositores siguen disponibles después de la materia.
+- Fiorella: "lo bueno, si simple, dos veces bueno": las tecnologías de proceso, baratas y fáciles de explicar, son las que se adoptan. Y el 40 % de los parajes rurales no tiene internet: lo que se proponga va a servir en algunos lugares y en otros no.
+- Martín Palacios (Baqueano): en la manga las manos están ocupadas, así que el registro tiene que ser de un botón o por voz. El mayor beneficio no es la velocidad, sino no pasar en limpio y tener el dato a mano para decidir.
+- ✎ Para la propuesta de FAMACHA:
+  - los antiparasitarios también tienen tiempo de espera: la app puede registrar cada desparasitación y avisar si el animal todavía no puede ir a faena o si no se puede usar su leche, como el control de garrapaticidas que lanza Baqueano;
+  - que funcione sin conexión, con una base local que se sincronice después, como la de Baqueano;
+  - FAMACHA es una tecnología de proceso, como el destete temporario: barata, fácil de explicar y con un resultado seguro;
+  - la revisión se hace con el animal sujeto y las manos ocupadas: pocos toques, y la voz para registrar el grado.
+
 ## Ideas
 
 <!-- Anotar acá ideas que surjan en cada clase, con referencia a la clase -->
@@ -129,3 +144,5 @@ Lola va a mandar ejemplos de trabajos finales anteriores en un mail aparte.
 - (Clase 5, propias) Normalizar los insumos que cargan los productores contra el registro oficial (principio activo, concentración); estimar el rendimiento por zona tomando solo lo sembrado y usar el radar Sentinel-1 cuando hay nubes; clasificar cultivos de primera, de segunda y de servicio con series satelitales; modelar la dispersión de la chicharrita y las royas con los monitoreos de la región; indicadores de degradación del suelo (pH, cationes, balance de nutrientes) para acreditar un manejo sostenible.
 - (Clase 6, casos de la clase) Alertas de enfermedad con collares (menos de 400 minutos de rumia al día 3–4 posparto → hipocalcemia subclínica); pesaje con dos cámaras para la curva de engorde en feedlot (Emmanuel, con Bioter); predicción del consumo de materia seca a 7 días con los datos del mixer (Facundo, Feed Manager); integrar los 4 o 5 programas del tambo con un LLM para preguntar en lenguaje natural; consumo individual por reconocimiento facial en el comedero; reglas para las puertas apartadoras.
 - (Clase 6, propias) Anomalías en las series de rumia y actividad contra la línea de base de cada vaca; clasificar qué enfermedad es combinando el collar, la producción y la conductividad eléctrica del robot; visión para el bienestar (perching, barro, espera en el corral); balance entre la oferta de pasto (drones, NDVI) y la demanda del rodeo para decidir suplementos y reservas.
+- (Clase 7, casos de la clase) Un alambrado virtual más barato, "que todo el mundo lo use" (el pedido de Fiorella a la edición anterior; hoy hay collares en prueba en INIA La Estanzuela); registros por audio de WhatsApp con IA para productores chicos (FieldData); trazabilidad hasta la góndola con los indicadores ambientales del campo; seguimiento forrajero satelital (NDVI → tasa de crecimiento) para ajustar la carga; asistente en la manga con alertas por criterio, resúmenes por toro y registro por voz (Baqueano); control de los tiempos de espera de los garrapaticidas; bienestar de cerdos por reconocimiento facial (la app inglesa que recordó Lola).
+- (Clase 7, propias) Pronosticar el balance forrajero por categoría para decidir cuánto vender en otoño o cuánto suplementar; predecir qué vacas van a fallar en el entore o responden mejor al destete temporario; visión en el tubo (condición corporal, bicheras, peso estimado, lectura de la caravana visual) mientras el bastón identifica al animal; detectar machucamientos en la canal y rastrear el embarque con la caravana; anomalías en la ganancia diaria entre pesadas; pasar audios a registros estructurados con un LLM; bioacústica de aves como indicador de biodiversidad; intensidad de metano por kilo de carne de cada establecimiento.
